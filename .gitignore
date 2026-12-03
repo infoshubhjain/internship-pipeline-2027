@@ -1,0 +1,4 @@
+*.aux
+*.log
+qu**/preview.png
+__pycache__/

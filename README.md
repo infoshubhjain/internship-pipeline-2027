@@ -1,0 +1,21 @@
+# Summer 2027 internship pipeline
+
+One row per live role in `leads.csv`. Keep contact research in `contacts.csv` and drafts in `outreach/`. Never guess an email address or mark a role as sponsorship-friendly unless its employer says so. A blank sponsorship field means unverified, not approved.
+
+## Workflow
+
+1. Verify the opening on the employer's site and check class-year, location, dates, and work authorization.
+2. Tailor the current master resume without adding unsupported claims. Keep the PDF one page and check its rendered text.
+3. Apply on the employer's site. Record the date and application confirmation.
+4. Reach out to one relevant person through a verified professional channel. Drafts are for Shubh's review and are never sent automatically.
+5. Follow up once after 5–7 business days if there is no response. Avoid repeated messages to multiple people at the same company.
+
+The `status` column starts at `ready_to_apply`; update it to `applied` only after submission.
+
+## Files
+
+- `leads.csv`: companies, roles, sources, status, work-authorization notes
+- `contacts.csv`: public professional profiles and provenance
+- `outreach/`: company-specific message drafts
+- `Shubh_Jain_Quadrillion_SWE_Intern_Resume.pdf`: first tailored application resume
+
