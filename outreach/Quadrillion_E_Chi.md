@@ -7,15 +7,15 @@
 
 Hi E,
 
-I’m a UIUC CS sophomore applying for Quadrillion’s Summer 2027 engineering internship. I’m interested in the agent engineering work behind Qualia, especially how agents run experiments over long horizons without losing track of evidence.
+I’m a UIUC CS sophomore applying for Quadrillion’s Summer 2027 engineering internship. Your move from research on language models for trading to building Qualia stood out to me because my own work has crossed financial backtesting and agent evaluation.
 
-I helped implement and run GroundWorks, a study of how agents handle changed requirements and tool results across 1,040 paired evaluations. I also built Python research tooling at QuantHQ and code-retrieval tools in Mnemostack. The internship reads like a chance to work on the reliability problems I’ve been studying, this time in a product researchers use.
+At QuantHQ, I reran a 6,788-signal backtest after finding survivorship conditioning behind an apparent edge. In GroundWorks, I helped implement and run 1,040 paired evaluations to test whether agents' claims matched changing task and tool evidence. Qualia's focus on traceable research results is the part of the product I most want to help build.
 
-I’m preparing my application through the careers page. If you’re open to it, I’d appreciate a brief conversation about what the agent engineering team needs from an intern.
+Your site directs applicants to the careers page, and I'm using that route. If you're open to it, I'd appreciate a brief conversation about what the agent engineering team needs from an intern.
 
 Shubh Jain  
 https://infoshubhjain.github.io/
 
 **Short public-channel version:**
 
-Hi E, I’m a UIUC CS sophomore applying for your Summer 2027 engineering internship. I helped build GroundWorks, an evaluation of agent failures across 1,040 paired interactions, and have built Python research and code-retrieval tools. Qualia’s long-running research agents are exactly the kind of reliability problem I want to work on. I’d love to hear what your agent engineering team needs from an intern. https://infoshubhjain.github.io/
+Hi E, I’m a UIUC CS sophomore applying for your Summer 2027 engineering internship. I helped run GroundWorks' 1,040 paired agent evaluations and corrected a misleading 6,788-signal backtest at QuantHQ. Qualia's traceable experiment results connect those two interests. If you have a moment, I'd love to know what your Agent Engineering team needs most from an intern. https://infoshubhjain.github.io/

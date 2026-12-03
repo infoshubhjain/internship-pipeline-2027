@@ -8,7 +8,7 @@ Hi Trenton,
 
 I saw your point that designing a benchmark for what matters is harder than improving a score on one. That resonates with my work on GroundWorks at UIUC: we tested five agents on paired multi-turn tasks, changing requirements and tool results to see when an agent's claims stopped matching the evidence.
 
-I'm applying for Quadrillion's Summer 2027 engineering internship. I'm especially interested in the boundary between an agent completing an experiment and correctly interpreting what happened. If you have 15 minutes, I'd value your perspective on how your team evaluates that in Qualia.
+I'm applying for Quadrillion's Summer 2027 engineering internship. Lemma's focus on learning when to change research direction raises a question I've been thinking about: how do you test whether an agent changed course for a good reason rather than because it misread an experiment? If you have 15 minutes, I'd value your perspective.
 
 Best,  
 Shubh Jain  

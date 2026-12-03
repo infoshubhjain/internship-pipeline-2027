@@ -18,4 +18,5 @@ The `status` column starts at `ready_to_apply`; update it to `applied` only afte
 - `contacts.csv`: public professional profiles and provenance
 - `outreach/`: company-specific message drafts
 - `Shubh_Jain_Quadrillion_SWE_Intern_Resume.pdf`: first tailored application resume
+- `quadrillion/RESEARCH_2026-12-02.md`: detailed first-company research, competition correction, contacts, and source links
 
