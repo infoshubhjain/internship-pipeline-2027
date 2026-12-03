@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/itamarf
+COMPANY: Qodo
+PERSON: Itamar Friedman
+TYPE: speculative
+SUBJECT: Multi-agent code review and GroundWorks evals
+============================================================
+
+Hi Itamar,
+
+Qodo's multi-agent approach to code integrity, review plus testing plus remediation across the SDLC, is where agent reliability gets solved in practice. My research is GroundWorks at UIUC: perturbation-based agent evaluation, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Qodo consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

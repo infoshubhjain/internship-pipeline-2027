@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/ankrgyl
+COMPANY: Braintrust
+PERSON: Ankur Goyal
+TYPE: speculative
+SUBJECT: Eval-driven development and GroundWorks agent evaluation
+============================================================
+
+Hi Ankur,
+
+Your First Round interview point about evals being how teams avoid shipping regressions stuck with me, because that's exactly what we measured in GroundWorks at UIUC: agents that pass the original task but fail after a plausible mid-task perturbation. We built 30 perturbation operators and ran 1,040 paired evaluations across five agents; the paper is submitted to ICLR 2027 and I'm a fourth author.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering roles. Braintrust's evals-plus-observability loop is the product philosophy closest to my research. If you're open to it, I'd enjoy a short conversation about where the team sees the biggest eval gaps for agents.
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

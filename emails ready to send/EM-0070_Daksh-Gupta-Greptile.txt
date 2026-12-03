@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/dakshg
+COMPANY: Greptile
+PERSON: Daksh Gupta
+TYPE: speculative
+SUBJECT: Codebase context and Mnemostack's retrieval layer
+============================================================
+
+Hi Daksh,
+
+Greptile reviewing 1%+ of all GitHub PRs daily with full codebase context is the validation layer AI-generated code actually needs. My adjacent build is Mnemostack: dependency-aware code retrieval with tree-sitter chunking, FAISS HNSW + BM25 fusion, call-graph BFS, exposed as eight MCP tools with 150+ tests.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Greptile consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

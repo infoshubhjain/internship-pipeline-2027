@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/amitbendov
+COMPANY: Gong
+PERSON: Amit Bendov
+TYPE: speculative
+SUBJECT: Revenue agents and eval-driven AI quality
+============================================================
+
+Hi Amit,
+
+Gong's revenue agents working alongside people, with context, permissions, and oversight, is applied agent design at enterprise scale. My research is GroundWorks at UIUC: perturbation-based agent evaluation showing where agents' accounts diverge from recorded evidence (1,040 paired evaluations, ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. If there's a fit at Gong, I'd be glad to talk; I'll also apply through formal channels.
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

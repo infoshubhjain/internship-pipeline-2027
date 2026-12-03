@@ -1,0 +1,19 @@
+TO: https://www.linkedin.com/in/ethansunshine
+COMPANY: Quadrillion Labs
+PERSON: Ethan Sunshine
+TYPE: formal_internship
+SUBJECT: Research workflows at Quadrillion
+============================================================
+
+Hi Ethan,
+
+Your description of Qualia evolving from a notebook tool into a command center for many agents caught my attention. I've worked on both sides of that problem: Python research pipelines at QuantHQ and GroundWorks, where we tested whether agents kept their claims grounded when tasks or tool results changed.
+
+I'm a UIUC CS student applying for Quadrillion's Summer 2027 engineering internship. I'm curious what has been hardest about making research workflows dependable as Qualia grew. If you're open to a short conversation, I'd appreciate hearing how the engineering team approaches it.
+
+https://infoshubhjain.github.io/
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

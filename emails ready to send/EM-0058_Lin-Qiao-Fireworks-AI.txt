@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/lin-qiao-22248b4
+COMPANY: Fireworks AI
+PERSON: Lin Qiao
+TYPE: speculative
+SUBJECT: Specialized inference and the research engine I built
+============================================================
+
+Hi Lin,
+
+Fireworks' conviction that intelligence will be specialized and served on open models is the infrastructure bet I respect most. My relevant work is Alpha Engine at QuantHQ: a deterministic multi-asset research engine (22 analyzers, 25+ data sources, no-lookahead backtesting, CLI/HTTP/MCP surfaces, 1,009 tests). Serving reliable, fast inference for specialized workloads is the same discipline at a different layer.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Fireworks consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

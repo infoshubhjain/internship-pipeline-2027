@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/pranav-uppiliappan/
+COMPANY: MochaCare
+PERSON: Pranav Uppiliappan
+TYPE: speculative
+SUBJECT: Care-management agents and agent workflow design
+============================================================
+
+Hi Pranav,
+
+MochaCare's agentic care management is a domain where agent reliability is a care-quality issue, not just a metric. My closest work is GroundWorks at UIUC: we studied how agents' claims drift from recorded evidence when requirements and tool outcomes change mid-task: 30 perturbation operators, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would MochaCare consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

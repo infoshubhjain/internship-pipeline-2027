@@ -1,0 +1,17 @@
+TO: krrish@berri.ai
+COMPANY: LiteLLM (Berri AI)
+PERSON: Krrish Dholakia
+TYPE: speculative
+SUBJECT: Meter proxy and LiteLLM's gateway controls
+============================================================
+
+Hi Krrish,
+
+Your YC page mentions krrish@berri.ai for provider integrations, so I'm writing here directly. I built Meter, a FastAPI LLM cost-governance proxy with a reservation/ledger system, SSE parsing, circuit breaker, and a security audit, essentially the same problem LiteLLM's gateway solves (cost tracking, guardrails, load balancing across 140+ providers) at smaller scope. Reading LiteLLM's architecture was genuinely useful when I designed the reservation flow.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would the Berri AI team consider a student engineer this summer? Happy to share the Meter codebase and tests.
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

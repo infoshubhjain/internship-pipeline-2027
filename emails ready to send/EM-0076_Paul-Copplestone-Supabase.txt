@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/paulcopplestone
+COMPANY: Supabase
+PERSON: Paul Copplestone
+TYPE: speculative
+SUBJECT: Supabase backend and the adaptive platform I deployed
+============================================================
+
+Hi Paul,
+
+Supabase making Postgres the default backend for a new generation of apps is a good bet, and the Turso acquisition extends that to the edge. My closest production work deployed exactly this stack: an adaptive learning platform on Supabase (Postgres, auth, realtime) plus a seven-agent FastAPI backend on Cloud Run and Vercel.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Supabase consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

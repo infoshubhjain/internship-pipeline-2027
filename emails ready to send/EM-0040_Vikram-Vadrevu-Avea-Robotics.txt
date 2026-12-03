@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/vikramvadrevu/
+COMPANY: Avea Robotics
+PERSON: Vikram Vadrevu
+TYPE: speculative
+SUBJECT: Human-in-the-loop robots and applied CV
+============================================================
+
+Hi Vikram,
+
+Avea keeping humans in the loop for industrial tasks is the pragmatic version of robotics AI: the model proposes, the human disposes, and the telemetry improves both. My CV-adjacent work is AstraSign, a real-time ASL/speech translator using React/TypeScript, FastAPI, MediaPipe, TensorFlow.js, Whisper, and Gemini, plus Llama Naturals/REVAMP, a DistilBERT compliance classifier across 15 FDA/FTC categories.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Avea consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

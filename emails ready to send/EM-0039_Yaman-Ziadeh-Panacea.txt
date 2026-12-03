@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/yaman-ziadeh/
+COMPANY: Panacea
+PERSON: Yaman Ziadeh
+TYPE: speculative
+SUBJECT: FDA regulatory AI and document pipelines
+============================================================
+
+Hi Yaman,
+
+Panacea making FDA regulatory work AI-native is a document-understanding problem with compliance stakes, the kind where an incorrect extraction can matter years later. My relevant experience: Python data pipelines at MegaSVS (1,000+ records, validation, exception reporting) and document-adjacent agent work in GroundWorks at UIUC (ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Panacea consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

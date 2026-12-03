@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/isamlambert
+COMPANY: PlanetScale
+PERSON: Sam Lambert
+TYPE: speculative
+SUBJECT: Vitess at scale and pipeline reliability
+============================================================
+
+Hi Sam,
+
+PlanetScale being built by the Vitess creators means the hard scaling problems are home turf. My adjacent experience is building reliable data pipelines: Alpha Engine at QuantHQ (22 analyzers, 25+ sources, 1,009 tests) and CRM migration pipelines at MegaSVS.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would PlanetScale consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

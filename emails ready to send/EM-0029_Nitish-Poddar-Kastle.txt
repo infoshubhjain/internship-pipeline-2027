@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/nitish-poddar/
+COMPANY: Kastle
+PERSON: Nitish Poddar
+TYPE: speculative
+SUBJECT: Mortgage agents and reliable document workflows
+============================================================
+
+Hi Nitish,
+
+Kastle putting agents on mortgage servicing is a domain where a wrong answer has real cost, which is why the workflow reliability matters more than the model. My relevant experience: at MegaSVS I lead migration of 1,000+ HubSpot records into a Supabase-backed CRM with validation and exception reporting; and in GroundWorks at UIUC I studied how agents' claims drift from recorded evidence under perturbation (1,040 paired evals, ICLR 2027 submission).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Kastle consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/tanya-verma-130a23124/
+COMPANY: Tinfoil
+PERSON: Tanya Verma
+TYPE: speculative
+SUBJECT: Encrypted inference and the security work in Meter
+============================================================
+
+Hi Tanya,
+
+Tinfoil's verifiable-privacy approach to AI inference is the security layer the whole industry will need. My relevant project is Meter, a FastAPI LLM cost-governance proxy where I implemented a reservation/ledger system, SSE parsing, circuit breaker, and a security audit, with Docker + GitHub Actions throughout. The unsexy version of "trustworthy AI infra" is exactly the kind of work I like.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Tinfoil consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

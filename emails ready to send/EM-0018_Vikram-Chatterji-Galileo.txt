@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/vikram-chatterji
+COMPANY: Galileo
+PERSON: Vikram Chatterji
+TYPE: speculative
+SUBJECT: GroundWorks agent evals and Galileo's eval platform
+============================================================
+
+Hi Vikram,
+
+Congrats on the Cisco outcome. Galileo's eval/observability platform reaching that scale validates the category. My work sits right in it: GroundWorks at UIUC is a perturbation-based agent evaluation study: 30 operators mutating requirements and tool outcomes mid-task, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering roles. Now that Galileo is part of Cisco, I'm curious whether eval engineering roles route through Cisco careers or if the Galileo team still hires independently. Either way I'd love to connect.
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

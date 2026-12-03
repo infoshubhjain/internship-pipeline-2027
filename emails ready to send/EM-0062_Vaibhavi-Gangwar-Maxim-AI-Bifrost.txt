@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/vaibhavi-gangwar
+COMPANY: Maxim AI (Bifrost)
+PERSON: Vaibhavi Gangwar
+TYPE: speculative
+SUBJECT: Bifrost gateway and Meter's LLM proxy
+============================================================
+
+Hi Vaibhavi,
+
+Bifrost as an open-source AI gateway for LLMs, MCPs, and agents is directly adjacent to a project I built: Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting, SSE parsing, circuit breaker, and security audit. Routing, governance, and cost control at the gateway layer is exactly the problem space.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Maxim/Bifrost consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/farazmsiddiqi/
+COMPANY: Bluejay
+PERSON: Faraz Siddiqi
+TYPE: speculative
+SUBJECT: Voice/chat agent testing and GroundWorks evals
+============================================================
+
+Hi Faraz,
+
+Bluejay testing voice and chat agents is the agent-QA category I know best from research. In GroundWorks at UIUC we built perturbation-based evaluations for agents: 30 operators that mutate requirements, tool outcomes, and conversation state mid-task; 1,040 paired evaluations across five agents; ~47% failure on perturbed scenarios; ICLR 2027 submission (fourth author). Voice agents add the audio layer, but the "does the agent's claim match what happened" problem is identical.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Bluejay consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

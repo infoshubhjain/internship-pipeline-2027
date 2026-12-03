@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/alexatallah
+COMPANY: OpenRouter
+PERSON: Alex Atallah
+TYPE: speculative
+SUBJECT: LLM routing infrastructure and a cost-governance proxy I built
+============================================================
+
+Hi Alex,
+
+OpenRouter processing trillions of tokens weekly across hundreds of models is a wild scale for a company that started as "a platform to aggregate LLMs." I built Meter, a FastAPI LLM cost-governance proxy: reservation/ledger system, SSE parsing, circuit breaker, security audit, Docker + GitHub Actions. Routing, fallback, and per-request cost accounting are exactly the layer I spent a semester hardening.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Now that OpenRouter is part of Stripe, I'm curious whether engineering roles route through Stripe's org or if there's still a standalone team to talk to. Either way, I'd love to hear how you think about reliability at the routing layer.
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

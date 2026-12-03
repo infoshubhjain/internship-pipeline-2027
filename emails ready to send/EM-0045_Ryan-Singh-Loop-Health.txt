@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/ryanpreetsingh/
+COMPANY: Loop Health
+PERSON: Ryan Singh
+TYPE: speculative
+SUBJECT: Insurtech platform and backend experience
+============================================================
+
+Hi Ryan,
+
+Loop Health's technology-first insurance for Indian employees is a backend-heavy insurtech problem: policy data, claims, integrations. My backend experience: FastAPI services (Meter LLM proxy, adaptive-learning platform with seven-agent orchestration, Supabase/Postgres data layer) and Python pipeline work at MegaSVS.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Loop Health consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/george-fraser-a0219230
+COMPANY: Fivetran
+PERSON: George Fraser
+TYPE: speculative
+SUBJECT: Reliable data pipelines and Alpha Engine
+============================================================
+
+Hi George,
+
+Fivetran making data movement invisible is the unglamorous infrastructure everything else depends on, and the dbt merger extends that to transformation. My relevant work is deterministic pipelines: Alpha Engine at QuantHQ (22 analyzers, 25+ sources with failover, no-lookahead backtesting, 1,009 tests) and CRM migration pipelines at MegaSVS.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Fivetran consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

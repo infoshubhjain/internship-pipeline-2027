@@ -1,0 +1,19 @@
+TO: https://x.com/echinaceous
+COMPANY: Quadrillion Labs
+PERSON: E Chi
+TYPE: formal_internship
+SUBJECT: GroundWorks researcher interested in Qualia's agent engineering internship
+============================================================
+
+Hi E, I'm a UIUC CS student applying for Quadrillion's Summer 2027 engineering internship. Your move from research on language models for trading to building Qualia stood out to me because my own work has crossed financial backtesting and agent evaluation.
+
+At QuantHQ, I reran a 6,788-signal backtest after finding survivorship conditioning behind an apparent edge. In GroundWorks, I helped implement and run 1,040 paired evaluations to test whether agents' claims matched changing task and tool evidence. Qualia's focus on traceable research results is the part of the product I most want to help build.
+
+Your site directs applicants to the careers page, and I'm using that route. If you're open to it, I'd appreciate a brief conversation about what the agent engineering team needs from an intern.
+
+https://infoshubhjain.github.io/
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

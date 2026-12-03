@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/joshkim599/
+COMPANY: Vena Vitals
+PERSON: Josh Kim
+TYPE: speculative
+SUBJECT: Continuous BP wearable and applied CV/sensor work
+============================================================
+
+Hi Josh,
+
+Vena Vitals putting clinical-grade BP monitoring in a wearable sticker is a sensor-fusion problem, where the hard part is extracting a reliable signal from noisy physiology. My applied ML work is AstraSign (real-time ASL/speech translation with MediaPipe, TensorFlow.js, Whisper, Gemini) and a DistilBERT compliance classifier across 15 FDA/FTC categories at Llama Naturals.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Vena Vitals consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/nikunj-bajaj-10476824
+COMPANY: TrueFoundry
+PERSON: Nikunj Bajaj
+TYPE: speculative
+SUBJECT: MCP gateway and Meter's LLM proxy
+============================================================
+
+Hi Nikunj,
+
+TrueFoundry's LLM + MCP + Agent gateway as a single governed control plane is the enterprise version of what I built small: Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting, dual-protocol SSE parsing, circuit breaker, and security audit.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would TrueFoundry consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

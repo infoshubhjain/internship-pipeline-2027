@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/tonyhb
+COMPANY: Inngest
+PERSON: Tony Holdstock-Brown
+TYPE: speculative
+SUBJECT: Event-driven durable functions for agents
+============================================================
+
+Hi Tony,
+
+Inngest making event-driven durable functions a building block is the right primitive for agent workflows that span retries, timers, and long-running tasks. My adjacent work is Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting, SSE parsing, and a circuit breaker, plus GroundWorks at UIUC studying how agents fail mid-task (ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Inngest consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

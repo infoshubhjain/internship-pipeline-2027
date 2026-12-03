@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/nair
+COMPANY: Multifactor
+PERSON: Vivek Nair
+TYPE: speculative
+SUBJECT: Agent credentials and the Meter proxy I built
+============================================================
+
+Hi Vivek,
+
+Multifactor's bet that agents need real credential infrastructure, not shared passwords, is the layer I keep running into. I built Meter, a FastAPI LLM cost-governance proxy with a reservation/ledger system under concurrency, dual-protocol SSE usage parsing, circuit breaker, and security audit. Your framing of revocable one-click access for agents is the auth-side version of the same problem.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Multifactor consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

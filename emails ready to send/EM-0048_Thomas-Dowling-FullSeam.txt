@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/thomas-dowling-2a3aabb7/
+COMPANY: FullSeam
+PERSON: Thomas Dowling
+TYPE: speculative
+SUBJECT: Accounting agents and reliable document workflows
+============================================================
+
+Hi Thomas,
+
+FullSeam putting agents on corporate accounting is a domain where "mostly right" isn't good enough. A miscategorized invoice or a missed reconciliation has real cost. My relevant work: at MegaSVS I lead migration of 1,000+ HubSpot records into a Supabase-backed CRM with validation and exception reporting; and in GroundWorks at UIUC I studied how agents' claims drift from recorded evidence under perturbation (ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would FullSeam consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

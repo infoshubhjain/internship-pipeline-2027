@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/guypo
+COMPANY: Tessl
+PERSON: Guy Podjarny
+TYPE: speculative
+SUBJECT: AI-native specs and agent skills
+============================================================
+
+Hi Guy,
+
+Tessl's spec-centric development and the new agent-skills platform are bets on structure beating prompt cleverness, which matches how I work: my Mnemostack project encodes repo structure (tree-sitter AST chunking, call-graph BFS) so an agent retrieves grounded context instead of guessing. Specs plus retrieval is a stronger pair than either alone.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Tessl consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

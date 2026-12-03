@@ -1,0 +1,17 @@
+TO: founders@helonic.com
+COMPANY: Helonic
+PERSON: Milind Sagaram
+TYPE: speculative
+SUBJECT: Helonic's drawing analysis and a Summer 2027 internship
+============================================================
+
+Hi Milind,
+
+The 193-pages-444-issues demo is a compelling way to show what drawing review actually costs teams. My relevant background is document-understanding pipelines: at MegaSVS I lead Python pipelines migrating 1,000+ CRM records with validation and exception reporting, and in GroundWorks at UIUC I studied how AI systems' claims drift from recorded evidence under perturbation (ICLR 2027 submission, fourth author). Cross-discipline consistency checking is exactly the kind of problem where silent errors are expensive.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Helonic consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

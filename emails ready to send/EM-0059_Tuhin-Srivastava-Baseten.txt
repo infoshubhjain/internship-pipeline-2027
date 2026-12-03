@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/tuhin-srivastava
+COMPANY: Baseten
+PERSON: Tuhin Srivastava
+TYPE: speculative
+SUBJECT: Production inference and Meter's usage accounting
+============================================================
+
+Hi Tuhin,
+
+Baseten making dedicated deployments and runtime performance the product is the unglamorous layer that decides whether AI ships. My adjacent build is Meter, a FastAPI LLM cost-governance proxy: reservation/ledger accounting under concurrency, dual-protocol SSE usage parsing, circuit breaker, security audit. Usage metering and reliability under load are the same problems you solve for customers.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Baseten consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

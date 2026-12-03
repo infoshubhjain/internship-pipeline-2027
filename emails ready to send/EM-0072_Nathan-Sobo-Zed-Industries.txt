@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/nathan-sobo-92b46720
+COMPANY: Zed Industries
+PERSON: Nathan Sobo
+TYPE: speculative
+SUBJECT: Zed's AI agent and the retrieval context problem
+============================================================
+
+Hi Nathan,
+
+Zed's bet that an editor should be fast, open, and multiplayer-native is rare discipline, and the built-in agent plus on-device next-edit model is a smart direction. My adjacent work is Mnemostack: dependency-aware code retrieval (tree-sitter, FAISS HNSW + BM25, call-graph BFS, eight MCP tools, 150+ tests).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Zed consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

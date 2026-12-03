@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/aditya-sabharwal-a2454a1ab/
+COMPANY: GovGuard
+PERSON: Aditya Sabharwal
+TYPE: speculative
+SUBJECT: FOIA automation and the data pipelines I built at MegaSVS
+============================================================
+
+Hi Aditya,
+
+GovGuard starting with FOIA is a sharp wedge. It's a workflow where the document handling is genuinely hard, not just the LLM call. At Mega Service Solutions I've been building Python pipelines migrating 1,000+ HubSpot CRM records into a Supabase-backed CRM: field mappings, validation rules, exception reporting. The lesson that transfers to FOIA is that the pipeline's reliability matters more than the model's cleverness.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would the GovGuard team consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

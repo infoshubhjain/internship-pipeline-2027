@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/mattmcclernan
+COMPANY: Augment Code
+PERSON: Matt McClernan
+TYPE: speculative
+SUBJECT: Context Engine and the retrieval layer I built
+============================================================
+
+Hi Matt,
+
+Augment's Context Engine was the product I kept comparing my own work to: a neural context system for large codebases is exactly what Mnemostack approximates differently, with tree-sitter parsing, FAISS HNSW + BM25 fusion, call-graph BFS, and eight MCP tools with 150+ tests. Post-Harness, I'm curious how the agentic coding roadmap looks for the Augment team.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would the Augment/Harness org consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

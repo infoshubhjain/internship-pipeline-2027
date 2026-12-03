@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/lekevin2/
+COMPANY: Clad Labs
+PERSON: Kevin Le
+TYPE: speculative
+SUBJECT: AI coding IDE and the retrieval layer I built
+============================================================
+
+Hi Kevin,
+
+Clad Labs' Chad IDE is the AI-coding-editor bet I find most interesting as a fellow UIUC CS student: the IDE is where agent context either works or doesn't. My most relevant project is Mnemostack: dependency-aware code retrieval using tree-sitter, FAISS HNSW, SQLite FTS5/BM25, reciprocal-rank fusion, and two-hop call-graph BFS, exposed as eight MCP tools with 150+ tests. It's literally the retrieval layer an AI IDE needs.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Clad Labs consider a student engineer this summer? I'd love to compare notes on what retrieval quality actually requires.
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

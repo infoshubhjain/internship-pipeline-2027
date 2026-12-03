@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/harish-p-agarwal
+COMPANY: Nori
+PERSON: Harish Agarwal
+TYPE: speculative
+SUBJECT: Nori's health agent and the adaptive platform I built
+============================================================
+
+Hi Harish,
+
+Nori 2.0 as a personal health agent is a nice step from dashboard to agent. My closest build is an adaptive learning platform with a seven-agent FastAPI backend (Bayesian Knowledge Tracing, OpenAI API, Supabase/Postgres, deployed on Cloud Run + Vercel). Orchestrating agents that each own a slice of state and have to stay consistent is the same pattern your health agent needs across wearables, labs, and nutrition.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Nori consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

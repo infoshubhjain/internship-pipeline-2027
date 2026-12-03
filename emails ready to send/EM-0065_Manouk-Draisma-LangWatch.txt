@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/manoukdraisma
+COMPANY: LangWatch
+PERSON: Manouk Draisma
+TYPE: speculative
+SUBJECT: Scenario agent simulations and GroundWorks evals
+============================================================
+
+Hi Manouk,
+
+LangWatch's Scenario framework for agent simulations is the testing layer agents actually need: multi-turn scenarios that catch the quiet wrong answers dashboards miss. My research sits right there: GroundWorks at UIUC, 30 perturbation operators mutating requirements and tool outcomes mid-task, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would LangWatch consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

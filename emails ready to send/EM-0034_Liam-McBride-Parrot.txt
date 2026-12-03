@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/ljmcb/
+COMPANY: Parrot
+PERSON: Liam McBride
+TYPE: speculative
+SUBJECT: Vertical AI agents and full-stack product work
+============================================================
+
+Hi Liam,
+
+Parrot bringing an agentic OS to auto repair is vertical AI done right: pick a workflow with real money attached and own it end to end. My product-engineering background is ScrollEat, a React Native/Expo + FastAPI + PostgreSQL app with recommendation scoring, group voting, and SQLAlchemy/Alembic migrations, plus RecallRush where I PM'd five student developers on a Next.js/Supabase adaptive study app.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Parrot consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

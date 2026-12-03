@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/jcw148
+COMPANY: Poolside
+PERSON: Jason Warner
+TYPE: speculative
+SUBJECT: Laguna models and the retrieval layer I built
+============================================================
+
+Hi Jason,
+
+Poolside's Laguna S 2.1 as an open-weight model for agentic coding and 1M-token context is a serious bet on model quality mattering more than scale alone. My adjacent work is Mnemostack: dependency-aware code retrieval using tree-sitter, FAISS HNSW, SQLite FTS5/BM25, reciprocal-rank fusion, and two-hop call-graph BFS, exposed as eight MCP tools with 150+ tests.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Poolside consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

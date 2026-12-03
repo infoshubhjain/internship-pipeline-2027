@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/etanginsberg
+COMPANY: Martian
+PERSON: Etan Ginsberg
+TYPE: speculative
+SUBJECT: Model routing and Meter's cost-governance proxy
+============================================================
+
+Hi Etan,
+
+Martian's router plus the interpretability lab is a rare combination: you optimize which model handles a request and research why models behave as they do. My adjacent build is Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting, dual-protocol SSE parsing, and a circuit breaker. Routing for cost/latency and understanding model behavior are the same stack.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Martian consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

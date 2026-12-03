@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/evanameyer/
+COMPANY: Mod AI
+PERSON: Evan Meyer
+TYPE: speculative
+SUBJECT: AP automation and the CRM data migration I lead
+============================================================
+
+Hi Evan,
+
+Mod AI automating invoice/AP processing is a data-pipeline problem before it's an AI problem. Invoices arrive in every format imaginable and the extraction has to be reliable. At Mega Service Solutions I lead three engineers migrating 1,000+ HubSpot CRM records into a Supabase-backed CRM: field mappings, validation, exception reporting. Same muscle: making messy real-world records usable by a system.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Mod AI consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/samar-abbas-381997
+COMPANY: Temporal Technologies
+PERSON: Samar Abbas
+TYPE: speculative
+SUBJECT: Durable execution for agents and Meter's reliability design
+============================================================
+
+Hi Samar,
+
+Durable execution is exactly the reliability primitive agents need: retries without duplicates, timers, and recovery as programming primitives. My adjacent build is Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting, SSE usage parsing, a circuit breaker, and a security audit. I also studied agent failure modes in GroundWorks at UIUC (1,040 paired evaluations, ~47% failure under perturbation, ICLR 2027 submission).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Temporal consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

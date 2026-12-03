@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/adamktilton/
+COMPANY: Driver
+PERSON: Adam Tilton
+TYPE: speculative
+SUBJECT: Codebase context and the retrieval system I built
+============================================================
+
+Hi Adam,
+
+Driver's bet that codebase context is the bottleneck for coding agents matches what I ran into building Mnemostack: a dependency-aware code-retrieval system using tree-sitter parsing, FAISS HNSW vector search, SQLite FTS5/BM25, reciprocal-rank fusion, and two-hop call-graph BFS, exposed as eight MCP tools with 150+ tests. The hard part wasn't embeddings; it was keeping retrieval precise enough that an agent's edits stayed grounded.
+
+I'm a UIUC CS student (Class of 2028), and Driver was on my list precisely because we work on the same layer from different angles. Would you be open to a short chat about what the team's hiring plans look like for Summer 2027?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/himanshu-m-2a8329ab/
+COMPANY: BlueHill Payments
+PERSON: Himanshu Minocha
+TYPE: speculative
+SUBJECT: Payments SaaS and full-stack product work
+============================================================
+
+Hi Himanshu,
+
+BlueHill consolidating client management, communication, and payments for agencies is a real full-stack SaaS problem. My background is product engineering: RecallRush (Next.js/TypeScript/Supabase adaptive study app where I managed five student developers), ScrollEat (React Native/Expo + FastAPI + PostgreSQL), and a FastAPI LLM cost-governance proxy called Meter with 1,009-test-scale rigor at QuantHQ.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would BlueHill consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

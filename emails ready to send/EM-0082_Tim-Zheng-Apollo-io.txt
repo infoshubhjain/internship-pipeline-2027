@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/tim-zheng
+COMPANY: Apollo.io
+PERSON: Tim Zheng
+TYPE: speculative
+SUBJECT: Apollo's AI GTM system and agent workflows
+============================================================
+
+Hi Tim,
+
+Apollo combining data, intelligence, and execution in one GTM loop is a strong systems bet. My relevant experience is orchestrating multi-agent backends: a seven-agent FastAPI system with Bayesian Knowledge Tracing for an adaptive learning platform, plus LLM cost-governance work in Meter.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. If there's a fit on the engineering side at Apollo, I'd be glad to talk. I'll also apply through formal channels.
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

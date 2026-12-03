@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/nikola-borisov
+COMPANY: DeepInfra
+PERSON: Nikola Borisov
+TYPE: speculative
+SUBJECT: Owning the inference stack and Alpha Engine's data pipelines
+============================================================
+
+Hi Nikola,
+
+DeepInfra owning the stack from GPU hardware to API layer is the kind of vertical integration that pays off at scale. My relevant experience is building deterministic data pipelines: Alpha Engine at QuantHQ (22 analyzers, 25+ data sources with failover, 1,009 tests) and Python ETL at MegaSVS. Reliable inference is a pipeline problem before it's a model problem.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would DeepInfra consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

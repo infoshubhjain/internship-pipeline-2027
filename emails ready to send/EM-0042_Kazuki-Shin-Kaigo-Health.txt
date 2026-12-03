@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/kazuki-shin/
+COMPANY: Kaigo Health
+PERSON: Kazuki Shin
+TYPE: speculative
+SUBJECT: AI outpatient care and agent workflows
+============================================================
+
+Hi Kazuki,
+
+Kaigo's care agents handling outreach and monitoring for older adults is agentic AI where the cost of a wrong action is a missed appointment or worse. My closest work is GroundWorks at UIUC: perturbation-based agent evaluation, where agents that finish the original task but fail after plausible mid-task changes (1,040 paired evals, ~47% failure, ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Kaigo consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

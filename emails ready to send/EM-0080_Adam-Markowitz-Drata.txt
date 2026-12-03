@@ -1,0 +1,17 @@
+TO: https://linkedin.com/in/markowitzadam
+COMPANY: Drata
+PERSON: Adam Markowitz
+TYPE: speculative
+SUBJECT: Agentic trust management and document evidence pipelines
+============================================================
+
+Hi Adam,
+
+Drata's agentic trust-management direction, AI mapping policies to controls with human approval, is compliance automation done right. My relevant background is document-heavy pipelines: at MegaSVS I lead Python pipelines migrating 1,000+ records with field mappings, validation, and exception reporting.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Drata consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

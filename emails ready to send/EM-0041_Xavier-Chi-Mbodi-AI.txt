@@ -1,0 +1,17 @@
+TO: https://www.linkedin.com/in/xavierchi/
+COMPANY: Mbodi AI
+PERSON: Xavier Chi
+TYPE: speculative
+SUBJECT: Robot learning and applied CV work
+============================================================
+
+Hi Xavier,
+
+Mbodi's robots learning to operate like humans is imitation learning plus a lot of unglamorous data plumbing. My applied ML work includes AstraSign (real-time ASL/speech translation: MediaPipe, TensorFlow.js, Whisper, Gemini, ElevenLabs) and Llama Naturals/REVAMP (DistilBERT compliance classifier, 15 FDA/FTC categories). Both are "make a model reliable on real inputs" problems.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Mbodi consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain
