@@ -12,12 +12,12 @@ restarting. Read this first, then the CSVs.
 | `candidate_profile.md` | — | Verified profile from the Dec 2, 2026 full CV |
 | `project_industry_mapping.md` | — | Project → industry/employer mapping |
 | `outreach_template.md` | — | Voice, structure, and rules for outreach |
-| `companies.csv` | 1,555 | 1,460 tracker-derived + ~95 hand-researched (12 merged into existing rows) |
-| `contacts.csv` | 64 | All contacts have a verified public LinkedIn URL or published email |
+| `companies.csv` | 1,541 | 1,445 tracker-derived (deduped) + ~96 hand-researched |
+| `contacts.csv` | 85 | All contacts have a verified public LinkedIn URL or published email |
 | `opportunities.csv` | 6,200 | 5,018 SWE tracker + 1,182 international tracker rows |
-| `outreach_emails.csv` | 48 | 8 formal-internship emails + 40 speculative; all `not_sent` |
-| `outreach_tracker.csv` | 64 | One row per contact, all `not_contacted` |
-| `research_sources.csv` | 10 | SRC-001..010 with URLs, dates, quality |
+| `outreach_emails.csv` | 69 | 8 formal-internship + 61 speculative; all `not_sent` |
+| `outreach_tracker.csv` | 85 | One row per contact, all `not_contacted` |
+| `research_sources.csv` | 11 | SRC-001..011 with URLs, dates, quality |
 | `companies_base.csv`, `company_research.csv`, `contacts_research.csv` | — | Intermediate inputs to `merge_research.py` |
 | `build_seed.py` | — | Regenerates opportunities/companies_base from the two trackers |
 | `gen_company_research.py` | — | Source of truth for hand-researched company rows → `company_research.csv` |
@@ -67,22 +67,42 @@ fill; tracker fields (listing counts, priorities) are preserved.
   Oxford Rhodes), GovGuard P26.
 - **SRC-010 (existing outreach/):** 9 drafts migrated into contacts +
   emails (Quadrillion ×4 routes, Wajo, Corello, Circleback, CTGT, Pure).
+- **SRC-011 (batch-2 LinkedIn/YC/news verification, Dec 2):** founder
+  contacts for Multifactor (Vivek Nair), Nori (Harish Agarwal), Sava
+  (Nimit Maru), Helonic (Milind Sagaram + founders@helonic.com), LangChain
+  (Harrison Chase), Poolside (Jason Warner), Magic (Eric Steinberger),
+  Augment (Matt McClernan), Tessl (Guy Podjarny), Fireworks (Lin Qiao),
+  Baseten (Tuhin Srivastava), DeepInfra (Nikola Borisov), Comet (Gideon
+  Mendels + published email), Maxim/Bifrost (Vaibhavi Gangwar), HoneyHive
+  (Mohak Sharma), Future AGI (Nikhil Pareek), LangWatch (Manouk Draisma),
+  Openlayer (Gabriel Bayomi), Martian (Etan Ginsberg), Unify (Daniel
+  Lenton), OpenAI (Ian Webster via Promptfoo acquisition).
+  **Status corrections found:** Augment→Harness, Traceloop→ServiceNow,
+  Promptfoo→OpenAI, HoneyHive→Elastic, Articulate→Helonic, Maxim→Bifrost;
+  Athina founders departed to Gooseworks (new company row added);
+  Beyang Liu→Amp; Igor Ostrovsky→Harness. LangChain $300M@$3B (Nov 2026);
+  DeepInfra $153.6M total.
 
 ## Known gaps / next batches
 
-1. **Contacts missing for:** Nori (Harish Agarwal), Sava (Nimit Maru),
-   Flick (Ray Wang), Multifactor (Vivek Nair), Articulate (Milind Sagaram),
-   Quicket Solutions (Burner/Singh), Parallel Bio (Robert DiFazio),
-   V-Flow (paul sobotka), ReSchedule (Taylor Fairbank). Founders are named
-   in research notes; LinkedIn URLs not yet captured. Search
-   `site:linkedin.com/in <name> <company>` or the YC directory.
-2. **Second founders** at GovGuard, Mod AI, Kastle, Origin, Kaigo, Vena
-   Vitals, Glimmer, Revery have contact rows but no emails yet — write
-   differentiated follow-ups only if primary goes unanswered ~1 week.
-3. **Eval-niche companies** (Maxim, HoneyHive, Future AGI, Athina, LangWatch,
-   Openlayer, Martian, Unify, Traceloop, Promptfoo, Cleanlab, Comet) have
-   company rows but no verified contacts — find founders via YC directory /
-   LinkedIn before outreach.
+1. **Contacts missing for:** Flick (Ray Wang), Quicket Solutions
+   (Burner/Singh), Parallel Bio (Robert DiFazio), V-Flow (paul sobotka),
+   ReSchedule (Taylor Fairbank), Gooseworks (Shiv Sakhuja — LinkedIn known:
+   linkedin.com/in/shivsakhuja, contact row not yet added), Nori co-founder
+   Dave Zohrob, Sava co-founder Rush Sadiwala, Openlayer co-founders
+   Vikas Nair/Rishab Ramanathan, Martian co-CEO Shriyash Upadhyay,
+   Unify founding engineers. Second founders at GovGuard, Mod AI, Kastle,
+   Origin, Kaigo, Vena Vitals, Glimmer, Revery have contact rows but no
+   emails yet — write differentiated follow-ups only if primary goes
+   unanswered ~1 week.
+2. **Cleanlab** still lacks a verified founder contact (MIT spinout;
+   find current CEO via cleanlab.ai/about).
+3. **Devtools/infra/product/security niches** not yet swept: Greptile,
+   Graphite, Qodo, Tabnine, Supermaven, Cline, Aider, Zed, Temporal,
+   Inngest, Restate, LiveKit, Supabase, Neon, Turso, Convex, Upstash,
+   Intercom, Gong, Apollo, Clay, Attio, Mercury, Ramp, Brex, Navan, Wiz,
+   Snyk, Vanta, Drata — many likely already in tracker; check
+   `companies.csv` before adding.
 4. **Mid-size/emerging companies** beyond the eval niche: devtools
    (Greptile, Graphite, Qodo, Tabnine, Supermaven, Cline, Aider, Zed),
    infra (Temporal, Inngest, Restate, LiveKit, Supabase, Neon, Turso,

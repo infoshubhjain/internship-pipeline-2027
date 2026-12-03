@@ -471,6 +471,196 @@ FullSeam putting agents on corporate accounting is a domain where "mostly right"
 I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would FullSeam consider a student engineer this summer?""",
   "https://fullseam.com")
 
+# ============ BATCH 2: eval-niche + devtools + UIUC gap contacts ============
+e("CT-0065","Multifactor","Vivek Nair","linkedin_message","https://linkedin.com/in/nair",
+  "Agent credentials and the Meter proxy I built",
+  """Hi Vivek,
+
+Multifactor's bet that agents need real credential infrastructure, not shared passwords, is the layer I keep running into. I built Meter, a FastAPI LLM cost-governance proxy with a reservation/ledger system under concurrency, dual-protocol SSE usage parsing, circuit breaker, and security audit. Your framing of revocable one-click access for agents is the auth-side version of the same problem.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Multifactor consider a student engineer this summer?""",
+  "https://nair.me/")
+
+e("CT-0066","Nori","Harish Agarwal","linkedin_message","https://linkedin.com/in/harish-p-agarwal",
+  "Nori's health agent and the adaptive platform I built",
+  """Hi Harish,
+
+Nori 2.0 as a personal health agent is a nice step from dashboard to agent. My closest build is an adaptive learning platform with a seven-agent FastAPI backend (Bayesian Knowledge Tracing, OpenAI API, Supabase/Postgres, deployed on Cloud Run + Vercel). Orchestrating agents that each own a slice of state and have to stay consistent is the same pattern your health agent needs across wearables, labs, and nutrition.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Nori consider a student engineer this summer?""",
+  "https://www.linkedin.com/posts/harish-p-agarwal_nearly-a-year-ago-dave-zohrob-and-i-set-activity-7458495102429245440-1K4S")
+
+e("CT-0067","Sava Trust Company","Nimit Maru","linkedin_message","https://linkedin.com/in/nimit",
+  "Agentic trust administration and reliable document workflows",
+  """Hi Nimit,
+
+Sava's pitch that trust administration runs on paper, phone calls, and PDFs an engineer would rebuild is a great wedge. My relevant work is Python data pipelines at MegaSVS: migrating 1,000+ HubSpot CRM records into a Supabase-backed CRM with field mappings, validation, and exception reporting. Document-heavy regulated workflows are where that discipline matters most.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Sava consider a student engineer this summer?""",
+  "https://www.linkedin.com/posts/nimit_sava-trust-company-launch-activity-7521223559021498369-nUqz")
+
+e("CT-0068","Helonic","Milind Sagaram","email","founders@helonic.com",
+  "Helonic's drawing analysis and a Summer 2027 internship",
+  """Hi Milind,
+
+The 193-pages-444-issues demo is a compelling way to show what drawing review actually costs teams. My relevant background is document-understanding pipelines: at MegaSVS I lead Python pipelines migrating 1,000+ CRM records with validation and exception reporting, and in GroundWorks at UIUC I studied how AI systems' claims drift from recorded evidence under perturbation (ICLR 2027 submission, fourth author). Cross-discipline consistency checking is exactly the kind of problem where silent errors are expensive.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Helonic consider a student engineer this summer?""",
+  "https://www.linkedin.com/posts/milind-sagaram_193-pages-444-issues-this-was-the-result-activity-7420170894775398401-LbEg")
+
+e("CT-0069","LangChain","Harrison Chase","linkedin_message","https://www.linkedin.com/in/harrison-chase-961287118",
+  "LangSmith and perturbation-based agent evals",
+  """Hi Harrison,
+
+Congrats on the $300M raise. LangSmith owning the observe-eval loop for agents is the right layer, and it's where my research sits: GroundWorks at UIUC is a perturbation-based agent evaluation study. We built 30 operators that mutate requirements and tool outcomes mid-task, ran 1,040 paired evaluations across five agents, and found ~47% failure on perturbed scenarios. ICLR 2027 submission, fourth author.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would LangChain/LangSmith consider a student engineer this summer?""",
+  "https://www.linkedin.com/posts/harrison-chase-961287118_today-we-announced-that-langchain-raised-activity-7527045099000594432-wDjd")
+
+e("CT-0070","Poolside","Jason Warner","linkedin_message","https://linkedin.com/in/jcw148",
+  "Laguna models and the retrieval layer I built",
+  """Hi Jason,
+
+Poolside's Laguna S 2.1 as an open-weight model for agentic coding and 1M-token context is a serious bet on model quality mattering more than scale alone. My adjacent work is Mnemostack: dependency-aware code retrieval using tree-sitter, FAISS HNSW, SQLite FTS5/BM25, reciprocal-rank fusion, and two-hop call-graph BFS, exposed as eight MCP tools with 150+ tests.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Poolside consider a student engineer this summer?""",
+  "https://poolside.ai")
+
+e("CT-0071","Magic","Eric Steinberger","linkedin_message","https://linkedin.com/in/ericsteinb",
+  "Computer-use agents and eval environments",
+  """Hi Eric,
+
+Your computer-use team's goal of training models to interact with software tools the way people do is the long-horizon problem I find most interesting. My closest experience is GroundWorks at UIUC: we built perturbation operators that change requirements and tool outcomes mid-task, then ran 1,040 paired evaluations across five agents to check whether agents' claims still matched the recorded evidence (~47% failure on perturbed scenarios, ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Magic consider a student engineer this summer?""",
+  "https://magic.dev")
+
+e("CT-0072","Augment Code by Harness","Matt McClernan","linkedin_message","https://linkedin.com/in/mattmcclernan",
+  "Context Engine and the retrieval layer I built",
+  """Hi Matt,
+
+Augment's Context Engine was the product I kept comparing my own work to: a neural context system for large codebases is exactly what Mnemostack approximates differently, with tree-sitter parsing, FAISS HNSW + BM25 fusion, call-graph BFS, and eight MCP tools with 150+ tests. Post-Harness, I'm curious how the agentic coding roadmap looks for the Augment team.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would the Augment/Harness org consider a student engineer this summer?""",
+  "https://www.augmentcode.com")
+
+e("CT-0073","Tessl","Guy Podjarny","linkedin_message","https://linkedin.com/in/guypo",
+  "AI-native specs and agent skills",
+  """Hi Guy,
+
+Tessl's spec-centric development and the new agent-skills platform are bets on structure beating prompt cleverness, which matches how I work: my Mnemostack project encodes repo structure (tree-sitter AST chunking, call-graph BFS) so an agent retrieves grounded context instead of guessing. Specs plus retrieval is a stronger pair than either alone.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Tessl consider a student engineer this summer?""",
+  "https://tessl.io")
+
+e("CT-0074","Fireworks AI","Lin Qiao","linkedin_message","https://linkedin.com/in/lin-qiao-22248b4",
+  "Specialized inference and the research engine I built",
+  """Hi Lin,
+
+Fireworks' conviction that intelligence will be specialized and served on open models is the infrastructure bet I respect most. My relevant work is Alpha Engine at QuantHQ: a deterministic multi-asset research engine (22 analyzers, 25+ data sources, no-lookahead backtesting, CLI/HTTP/MCP surfaces, 1,009 tests). Serving reliable, fast inference for specialized workloads is the same discipline at a different layer.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Fireworks consider a student engineer this summer?""",
+  "https://fireworks.ai/about")
+
+e("CT-0075","Baseten","Tuhin Srivastava","linkedin_message","https://linkedin.com/in/tuhin-srivastava",
+  "Production inference and Meter's usage accounting",
+  """Hi Tuhin,
+
+Baseten making dedicated deployments and runtime performance the product is the unglamorous layer that decides whether AI ships. My adjacent build is Meter, a FastAPI LLM cost-governance proxy: reservation/ledger accounting under concurrency, dual-protocol SSE usage parsing, circuit breaker, security audit. Usage metering and reliability under load are the same problems you solve for customers.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Baseten consider a student engineer this summer?""",
+  "https://www.baseten.co")
+
+e("CT-0076","DeepInfra","Nikola Borisov","linkedin_message","https://linkedin.com/in/nikola-borisov",
+  "Owning the inference stack and Alpha Engine's data pipelines",
+  """Hi Nikola,
+
+DeepInfra owning the stack from GPU hardware to API layer is the kind of vertical integration that pays off at scale. My relevant experience is building deterministic data pipelines: Alpha Engine at QuantHQ (22 analyzers, 25+ data sources with failover, 1,009 tests) and Python ETL at MegaSVS. Reliable inference is a pipeline problem before it's a model problem.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would DeepInfra consider a student engineer this summer?""",
+  "https://deepinfra.com/about")
+
+e("CT-0077","Comet (Opik)","Gideon Mendels","email","gideon.mendels@comet.ml",
+  "Opik and GroundWorks agent evals",
+  """Hi Gideon,
+
+Opik becoming the default open-source LLM eval/tracing tool (150k+ builders) is a great outcome for the category. My closest work is GroundWorks at UIUC: perturbation-based agent evaluation, 30 operators mutating requirements and tool outcomes mid-task, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios. ICLR 2027 submission, fourth author.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Comet consider a student engineer this summer?""",
+  "https://www.linkedin.com/in/gideon-mendels")
+
+e("CT-0078","Maxim AI (Bifrost)","Vaibhavi Gangwar","linkedin_message","https://linkedin.com/in/vaibhavi-gangwar",
+  "Bifrost gateway and Meter's LLM proxy",
+  """Hi Vaibhavi,
+
+Bifrost as an open-source AI gateway for LLMs, MCPs, and agents is directly adjacent to a project I built: Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting, SSE parsing, circuit breaker, and security audit. Routing, governance, and cost control at the gateway layer is exactly the problem space.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Maxim/Bifrost consider a student engineer this summer?""",
+  "https://www.getmaxim.ai/llm-info")
+
+e("CT-0079","HoneyHive","Mohak Sharma","linkedin_message","https://linkedin.com/in/mohaks",
+  "Agent observability and GroundWorks evals",
+  """Hi Mohak,
+
+Congrats on the Elastic outcome. Your point that an agent can make the right decision and still fail because a tool returned bad data is the same failure mode we measured in GroundWorks at UIUC: agents finish the original task but fail after plausible mid-task perturbations. 30 operators, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering roles, including wherever the HoneyHive/Elastic agent-observability work lands. Would you be open to a short conversation?""",
+  "https://www.linkedin.com/posts/mohaks_honeyhive-is-joining-elastic-four-years-activity-7529325151306481664-6BoK")
+
+e("CT-0080","Future AGI","Nikhil Pareek","linkedin_message","https://linkedin.com/in/nikhil-pareek",
+  "Agent simulations and GroundWorks perturbation evals",
+  """Hi Nikhil,
+
+Future AGI's focus on simulations and testing at scale for agents is the eval-infrastructure niche I know best. In GroundWorks at UIUC we built 30 perturbation operators that change requirements and tool outcomes mid-task, then ran 1,040 paired evaluations across five agents: ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Future AGI consider a student engineer this summer?""",
+  "https://www.linkedin.com/company/futureagi")
+
+e("CT-0081","LangWatch","Manouk Draisma","linkedin_message","https://linkedin.com/in/manoukdraisma",
+  "Scenario agent simulations and GroundWorks evals",
+  """Hi Manouk,
+
+LangWatch's Scenario framework for agent simulations is the testing layer agents actually need: multi-turn scenarios that catch the quiet wrong answers dashboards miss. My research sits right there: GroundWorks at UIUC, 30 perturbation operators mutating requirements and tool outcomes mid-task, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would LangWatch consider a student engineer this summer?""",
+  "https://langwatch.ai/about-us")
+
+e("CT-0082","Openlayer","Gabriel Bayomi Tinoco Kalejaiye","linkedin_message","https://linkedin.com/in/gbayomi",
+  "AI governance and perturbation evals",
+  """Hi Gabriel,
+
+Openlayer's governance framing, testing before ship plus production monitoring plus audit-ready evidence, is the mature version of what evals need to become. My work is GroundWorks at UIUC: perturbation-based agent evaluation, 30 operators, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Openlayer consider a student engineer this summer?""",
+  "https://www.openlayer.com/about")
+
+e("CT-0083","Martian","Etan Ginsberg","linkedin_message","https://linkedin.com/in/etanginsberg",
+  "Model routing and Meter's cost-governance proxy",
+  """Hi Etan,
+
+Martian's router plus the interpretability lab is a rare combination: you optimize which model handles a request and research why models behave as they do. My adjacent build is Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting, dual-protocol SSE parsing, and a circuit breaker. Routing for cost/latency and understanding model behavior are the same stack.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Martian consider a student engineer this summer?""",
+  "https://withmartian.com")
+
+e("CT-0084","Unify","Daniel Lenton","linkedin_message","https://linkedin.com/in/daniellenton",
+  "Continual learning for agents and eval-driven iteration",
+  """Hi Daniel,
+
+Unify's pivot to continual learning, where every user interaction trains the model driving the agent, is a compelling flywheel. The hard part is knowing whether each update actually helped, which is the eval problem I worked on in GroundWorks at UIUC: perturbation-based agent evaluation, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Unify consider a student engineer this summer?""",
+  "https://www.ycombinator.com/companies/unify")
+
+e("CT-0085","OpenAI","Ian Webster","linkedin_message","https://linkedin.com/in/ianww",
+  "Promptfoo's eval work and OpenAI's agent evaluations",
+  """Hi Ian,
+
+Congrats on the OpenAI outcome. Promptfoo proving that 350k developers and half the Fortune 100 need systematic LLM evals and red teaming was a real validation of the category. My research is adjacent: GroundWorks at UIUC studies how agents' claims drift from recorded evidence under perturbation (1,040 paired evaluations, five agents, ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 opportunities. If there's any path into OpenAI's evals or safety engineering as a student, I'd be grateful for a pointer. I'll also apply through formal channels.""",
+  "https://www.linkedin.com/posts/ianww_2024-wrapped-for-promptfoo-started-the-activity-7282083813805961216-Fp5y")
+
 # ============ FOLLOW-UP TEMPLATE (stored as reference, not per-contact) ============
 FOLLOWUP = """Hi {first_name},
 
