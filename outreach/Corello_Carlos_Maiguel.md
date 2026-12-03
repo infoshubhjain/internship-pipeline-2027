@@ -1,17 +1,18 @@
 # Carlos Maiguel email draft
 
-**To:** carlos.maiguel@corello.ai  
-**Source:** https://cap.csail.mit.edu/members/jobs  
-**Subject:** UIUC CS student interested in Corello's engineering work
+**To:** carlos.maiguel@corello.ai
+**Source:** https://cap.csail.mit.edu/members/jobs
+**Subject:** Corello's scattered-data problem and a summer internship
 
 Hi Carlos,
 
-I saw Corello's founding engineer post. The mix of AI agents, knowledge graphs, and enterprise integrations stood out because I've worked on the messy part of connecting systems: at MegaSVS, I'm helping build Python migration pipelines to move more than 1,000 HubSpot and PandaDoc records into a Supabase-backed CRM. I also built an LLM API proxy with concurrency-safe budgets and worked on multi-turn agent evaluations at UIUC.
+Your conversation about manufacturers having years of data but much of the useful know-how still living in people's heads caught my attention. The integration problem felt familiar. At MegaSVS, I help build Python pipelines to move more than 1,000 HubSpot and PandaDoc records into a Supabase-backed CRM. The hard part is making data from different sources usable together without losing what each record means.
 
-I'm a sophomore, so the full-time founding engineer role isn't the right fit. If Corello has room for a Summer 2027 engineering intern, I'd like to help with integrations or evaluation work. Is that something you're considering?
+I saw Corello's founding engineer role, but I'm still a UIUC CS sophomore. Would you consider a Summer 2027 intern to help with integrations, data quality, or testing what Sophia can reliably answer from a manufacturer's records? I'd be glad to share my work.
 
-Best,  
-Shubh Jain  
+Best,
+Shubh Jain
 https://infoshubhjain.github.io/
 
+**Personalization source:** https://thecorridor.coqui.vc/episodes/c-014-carlos-maiguel (interview on Corello and Sophia).
 **Use note:** This is a speculative internship inquiry. The published opening is full-time, and neither internship availability nor sponsorship has been confirmed.

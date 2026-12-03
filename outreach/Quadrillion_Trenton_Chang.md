@@ -1,18 +1,19 @@
 # Trenton Chang email draft
 
-**To:** ctrenton@umich.edu  
-**Source:** https://trentonchang.org/  
-**Subject:** GroundWorks, Lemma, and Summer 2027 engineering
+**To:** ctrenton@umich.edu
+**Source:** https://trentonchang.org/
+**Subject:** A question about evaluating research agents
 
 Hi Trenton,
 
-I'm a UIUC CS sophomore and a coauthor on GroundWorks, an ICLR 2027 submission on agent failures when requirements or tool results change mid-task. I ran evaluations and analyzed where agents claimed success without enough evidence. Across five agents and 1,040 paired evaluations, the paper found failures on 47% of perturbed scenarios whose originals the agents completed.
+Your question about what it means for an agent to actually do research caught my attention. In GroundWorks, our UIUC team found that agents can finish the original task but fail after a plausible change to the conversation or a tool result. I ran evaluations and analyzed cases where their account of what happened no longer matched the evidence.
 
-I'm interested in Quadrillion's Summer 2027 engineering internship. Lemma's research workflow seems like a useful place to apply the same question: when an agent changes direction, what evidence shows it learned from an experiment rather than misread it? If this overlaps with your work, I'd be glad to share the paper and hear what you're testing at Quadrillion.
+I'm interested in Quadrillion's Summer 2027 engineering internship. Lemma seems to face a harder version of the same problem: an agent needs to decide whether a failed experiment rules out an idea or whether the experiment itself went wrong. How does your team evaluate that distinction? I'd enjoy talking about it and, if there's a fit, contributing to the engineering work this summer.
 
-Best,  
-Shubh Jain  
-GroundWorks: https://openreview.net/forum?id=AB5kRc0EkX  
+Best,
+Shubh Jain
+GroundWorks: https://openreview.net/forum?id=AB5kRc0EkX
 Portfolio: https://infoshubhjain.github.io/
 
+**Personalization source:** https://www.linkedin.com/in/trenton-chang (his post asking how agents do research).
 **Use note:** Trenton publishes this university address for research contact. It is not a company recruiting address. Apply through Quadrillion's role page as well.
