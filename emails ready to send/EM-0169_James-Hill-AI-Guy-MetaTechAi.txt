@@ -1,0 +1,13 @@
+To: hello@aiguyofficial.com
+Subject: MetaTechAi's practical AI implementations
+
+Hi James,
+
+Your focus on practical AI education plus done-for-you implementation through MetaTechAi is a useful pairing — implementation work needs engineers who can both build and explain. My relevant experience is applied LLM systems: agent backends, RAG, and workflow automation.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would you or MetaTechAi consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

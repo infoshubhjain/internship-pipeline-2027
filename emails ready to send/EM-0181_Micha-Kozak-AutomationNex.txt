@@ -1,0 +1,13 @@
+To: hello@kozakmichal.pl
+Subject: AutomationNex's n8n + Flowise SME automation
+
+Hi Michał,
+
+As Poland's official n8n ambassador building process automation for SMEs, your work sits exactly on the tooling I use most. My relevant experience is n8n-style workflow automation, LLM integration (OpenAI/Claude/Gemini), and process redesign.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would AutomationNex consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

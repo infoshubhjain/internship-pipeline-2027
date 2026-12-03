@@ -1,0 +1,13 @@
+To: contact@azanakram.com
+Subject: Azan's agentic AI systems practice
+
+Hi Azan,
+
+Your multi-agent systems, RAG pipelines, MCP servers, and voice agents work is squarely in my interest area. My relevant experience is agent backends, MCP-style tool use, and LLM integrations.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would you consider a student engineer for a scoped engagement this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

@@ -1,0 +1,13 @@
+To: abhi@abhiman.io
+Subject: Abhiman Labs' eval'd agent systems
+
+Hi Abhiman,
+
+Your insistence on evals, spend caps, and audit logs for every agent is the engineering rigor I care about. My relevant experience is agent systems with evaluation: GroundWorks at UIUC (ICLR 2027 submission) and production agent backends.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Abhiman Labs consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

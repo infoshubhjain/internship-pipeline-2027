@@ -1,0 +1,13 @@
+To: akhil@kamaan.ai
+Subject: Kamaan AI's AI-native operating systems
+
+Hi Akhil,
+
+Your AI-native OS approach for mid-sized companies — agents inside how work runs, human-approved decisions — is the architecture I find most interesting. My relevant experience is agent backends, orchestration, and workflow automation.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Kamaan AI consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

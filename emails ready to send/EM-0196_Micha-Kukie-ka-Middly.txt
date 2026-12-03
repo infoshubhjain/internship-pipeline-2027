@@ -1,0 +1,13 @@
+To: hello@middly.dev
+Subject: Middly's web/mobile product studio
+
+Hi Michał,
+
+Your Gdansk product studio's discovery-to-launch process for startup apps is a clean environment for a student engineer. My relevant experience is React/Next.js, NestJS, and mobile product work.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Middly consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

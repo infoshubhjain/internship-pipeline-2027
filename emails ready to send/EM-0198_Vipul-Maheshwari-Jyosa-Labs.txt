@@ -1,0 +1,13 @@
+To: hello@jyosalabs.ai
+Subject: Jyosa Labs' production LLM infrastructure
+
+Hi Vipul,
+
+Your engineer-led practice — vLLM/GPU optimization, multi-agent RAG, voice AI, fine-tuning — is the deepest applied-AI consulting profile I've come across. My relevant experience is LLM systems and agent backends.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Jyosa Labs consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

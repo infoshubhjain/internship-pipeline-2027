@@ -157,3 +157,9 @@ fill; tracker fields (listing counts, priorities) are preserved.
 - 12 new verified-email contacts; 73 new drafts (166 total); 26 email-channel files in `emails ready to send/`
 - Notable UIUC-affiliated: Uttkarsh Singh (fAlpha), Eric Mills (Permute), Yash Yardi (Jvala), Surya Sridharan (Operator), Aarush Bhardwaj (Plyxl), Pranav (MochaCare, prior batch)
 - Direct adjacency: LatentForce (LatentGraph MCP code-context), Agnost AI, Experiential Labs, Xulux (agent evals)
+
+## Batch 5 (2026-12-02): small consulting / dev studios / AI agencies
+- 94 new companies (301 research rows), 94 new contacts (294 total, CT-0201..CT-0294)
+- Focus: boutique AI consultancies, n8n/automation agencies, product studios, fractional CTOs
+- Email-first: 47 new verified/published email contacts; 71 new drafts (237 total); 73 email-channel files
+- Notable published-email contacts: Frederic Bauerfeind, Aviz Maeir, Mika Weissenberger, Kevin Gilbert, Steve Messina, Mihai Tugui, Kedar Gaikwad, Don Fournier, Akhil Chandna

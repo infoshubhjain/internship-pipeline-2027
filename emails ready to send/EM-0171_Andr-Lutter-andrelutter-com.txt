@@ -1,0 +1,13 @@
+To: hi@andrelutter.com
+Subject: André's AI workshops and agent builds
+
+Hi André,
+
+Your combination of AI workshops and hands-on agent/automation builds for companies is rare — most consultants do one or the other. My relevant experience is applied AI systems: agent backends, RAG pipelines, and workflow automation.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would you consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain
