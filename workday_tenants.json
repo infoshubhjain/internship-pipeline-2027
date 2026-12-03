@@ -1,0 +1,2174 @@
+{
+  "abb|wd3|external_career_page": {
+    "company": "ABB",
+    "datacenter": "wd3",
+    "site": "external_career_page",
+    "tenant": "abb"
+  },
+  "abglobal|wd1|abcampuscareers": {
+    "company": "Abglobal",
+    "datacenter": "wd1",
+    "site": "abcampuscareers",
+    "tenant": "abglobal"
+  },
+  "acehardware|wd1|external": {
+    "company": "Ace Hardware",
+    "datacenter": "wd1",
+    "site": "External",
+    "tenant": "acehardware"
+  },
+  "adobe|wd5|external_experienced": {
+    "company": "Adobe",
+    "datacenter": "wd5",
+    "site": "external_experienced",
+    "tenant": "adobe"
+  },
+  "aep|wd1|aepcareersite": {
+    "company": "American Electric Power",
+    "datacenter": "wd1",
+    "site": "AEPCareerSite",
+    "tenant": "aep"
+  },
+  "aero|wd5|external": {
+    "company": "Aero",
+    "datacenter": "wd5",
+    "site": "external",
+    "tenant": "aero"
+  },
+  "ag|wd3|airbus": {
+    "company": "Airbus",
+    "datacenter": "wd3",
+    "site": "airbus",
+    "tenant": "ag"
+  },
+  "aksteel|wd1|careers": {
+    "company": "Cleveland-Cliffs",
+    "datacenter": "wd1",
+    "site": "careers",
+    "tenant": "aksteel"
+  },
+  "allegion|wd5|careers": {
+    "company": "Allegion",
+    "datacenter": "wd5",
+    "site": "careers",
+    "tenant": "allegion"
+  },
+  "allegion|wd5|earlytalent_careers": {
+    "company": "Allegion",
+    "datacenter": "wd5",
+    "site": "earlytalent_careers",
+    "tenant": "allegion"
+  },
+  "alliance|wd3|nissanjobs": {
+    "company": "Nissan Global",
+    "datacenter": "wd3",
+    "site": "nissanjobs",
+    "tenant": "alliance"
+  },
+  "alliedsolutions|wd501|allied_external": {
+    "company": "Allied Solutions",
+    "datacenter": "wd501",
+    "site": "Allied_External",
+    "tenant": "alliedsolutions"
+  },
+  "allstate|wd5|sourcing_event": {
+    "company": "Allstate",
+    "datacenter": "wd5",
+    "site": "sourcing_event",
+    "tenant": "allstate"
+  },
+  "altera|wd1|altera": {
+    "company": "Altera",
+    "datacenter": "wd1",
+    "site": "altera",
+    "tenant": "altera"
+  },
+  "amat|wd1|external": {
+    "company": "Amat",
+    "datacenter": "wd1",
+    "site": "external",
+    "tenant": "amat"
+  },
+  "ambarella|wd108|ambarella": {
+    "company": "Ambarella",
+    "datacenter": "wd108",
+    "site": "ambarella",
+    "tenant": "ambarella"
+  },
+  "ameren|wd1|external": {
+    "company": "Ameren",
+    "datacenter": "wd1",
+    "site": "External",
+    "tenant": "ameren"
+  },
+  "americancentury|wd5|americancenturyinvestments": {
+    "company": "American Century Investments",
+    "datacenter": "wd5",
+    "site": "AmericanCenturyInvestments",
+    "tenant": "americancentury"
+  },
+  "americanfidelity|wd5|external": {
+    "company": "American Fidelity",
+    "datacenter": "wd5",
+    "site": "External",
+    "tenant": "americanfidelity"
+  },
+  "ameriprise|wd5|ameriprise": {
+    "company": "Ameriprise Financial",
+    "datacenter": "wd5",
+    "site": "Ameriprise",
+    "tenant": "ameriprise"
+  },
+  "amfam|wd1|amfamgroupinterncareers": {
+    "company": "American Family Insurance Group",
+    "datacenter": "wd1",
+    "site": "AmFamGroupInternCareers",
+    "tenant": "amfam"
+  },
+  "amfam|wd1|careers": {
+    "company": "American Family Insurance Group",
+    "datacenter": "wd1",
+    "site": "Careers",
+    "tenant": "amfam"
+  },
+  "amgen|wd1|careers": {
+    "company": "Amgen",
+    "datacenter": "wd1",
+    "site": "careers",
+    "tenant": "amgen"
+  },
+  "aoins|wd5|autoowners": {
+    "company": "Aoins",
+    "datacenter": "wd5",
+    "site": "autoowners",
+    "tenant": "aoins"
+  },
+  "aoins|wd5|concord": {
+    "company": "Auto-Owners Insurance",
+    "datacenter": "wd5",
+    "site": "concord",
+    "tenant": "aoins"
+  },
+  "aptiv|wd5|aptiv_careers": {
+    "company": "Aptiv",
+    "datacenter": "wd5",
+    "site": "aptiv_careers",
+    "tenant": "aptiv"
+  },
+  "archgroup|wd1|careers": {
+    "company": "Arch Capital Group",
+    "datacenter": "wd1",
+    "site": "careers",
+    "tenant": "archgroup"
+  },
+  "ardian|wd103|ardiancareers": {
+    "company": "Ardian",
+    "datacenter": "wd103",
+    "site": "ArdianCareers",
+    "tenant": "ardian"
+  },
+  "arrowstreetcapital|wd5|campus_careers": {
+    "company": "Arrowstreet Capital",
+    "datacenter": "wd5",
+    "site": "Campus_Careers",
+    "tenant": "arrowstreetcapital"
+  },
+  "asml|wd3|asmlext1": {
+    "company": "ASML",
+    "datacenter": "wd3",
+    "site": "asmlext1",
+    "tenant": "asml"
+  },
+  "aspentech|wd5|aspentech": {
+    "company": "AspenTech",
+    "datacenter": "wd5",
+    "site": "aspentech",
+    "tenant": "aspentech"
+  },
+  "assurant|wd1|assurant_careers": {
+    "company": "Assurant",
+    "datacenter": "wd1",
+    "site": "assurant_careers",
+    "tenant": "assurant"
+  },
+  "assurant|wd1|external_limited_posting": {
+    "company": "Assurant",
+    "datacenter": "wd1",
+    "site": "External_Limited_Posting",
+    "tenant": "assurant"
+  },
+  "astrazeneca|wd3|alexion": {
+    "company": "Alexion",
+    "datacenter": "wd3",
+    "site": "alexion",
+    "tenant": "astrazeneca"
+  },
+  "astreya|wd5|life-at-astreya-opportunities": {
+    "company": "Astreya",
+    "datacenter": "wd5",
+    "site": "life-at-astreya-opportunities",
+    "tenant": "astreya"
+  },
+  "athene|wd5|athene_careers": {
+    "company": "Athene",
+    "datacenter": "wd5",
+    "site": "athene_careers",
+    "tenant": "athene"
+  },
+  "autodesk|wd1|ext": {
+    "company": "Autodesk",
+    "datacenter": "wd1",
+    "site": "Ext",
+    "tenant": "autodesk"
+  },
+  "autodesk|wd1|uni": {
+    "company": "Autodesk",
+    "datacenter": "wd1",
+    "site": "uni",
+    "tenant": "autodesk"
+  },
+  "avav|wd1|avav": {
+    "company": "AeroVironment",
+    "datacenter": "wd1",
+    "site": "avav",
+    "tenant": "avav"
+  },
+  "aveva|wd3|aveva_careers": {
+    "company": "AVEVA",
+    "datacenter": "wd3",
+    "site": "AVEVA_careers",
+    "tenant": "aveva"
+  },
+  "avisbudget|wd1|abg_careers": {
+    "company": "Avis Budget Group",
+    "datacenter": "wd1",
+    "site": "abg_careers",
+    "tenant": "avisbudget"
+  },
+  "axiomspace|wd5|external_career_site": {
+    "company": "Axiom Space",
+    "datacenter": "wd5",
+    "site": "External_Career_Site",
+    "tenant": "axiomspace"
+  },
+  "bah|wd1|bah_jobs": {
+    "company": "Bah",
+    "datacenter": "wd1",
+    "site": "bah_jobs",
+    "tenant": "bah"
+  },
+  "baird|wd1|careers": {
+    "company": "Baird",
+    "datacenter": "wd1",
+    "site": "careers",
+    "tenant": "baird"
+  },
+  "bakerhughes|wd5|bakerhughes": {
+    "company": "Baker Hughes",
+    "datacenter": "wd5",
+    "site": "BakerHughes",
+    "tenant": "bakerhughes"
+  },
+  "barclays|wd3|external_career_site_barclays": {
+    "company": "Barclays",
+    "datacenter": "wd3",
+    "site": "External_Career_Site_Barclays",
+    "tenant": "barclays"
+  },
+  "basspro|wd1|careers": {
+    "company": "Basspro",
+    "datacenter": "wd1",
+    "site": "careers",
+    "tenant": "basspro"
+  },
+  "bcbsks|wd1|external": {
+    "company": "Blue Cross and Blue Shield of Kansas",
+    "datacenter": "wd1",
+    "site": "External",
+    "tenant": "bcbsks"
+  },
+  "bci|wd10|bci_careers": {
+    "company": "British Columbia Investment",
+    "datacenter": "wd10",
+    "site": "BCI_Careers",
+    "tenant": "bci"
+  },
+  "biibhr|wd3|external": {
+    "company": "Biogen",
+    "datacenter": "wd3",
+    "site": "external",
+    "tenant": "biibhr"
+  },
+  "blackstone|wd1|blackstone_campus_careers": {
+    "company": "Blackstone",
+    "datacenter": "wd1",
+    "site": "Blackstone_Campus_Careers",
+    "tenant": "blackstone"
+  },
+  "bmo|wd3|campus": {
+    "company": "Bmo",
+    "datacenter": "wd3",
+    "site": "campus",
+    "tenant": "bmo"
+  },
+  "bmo|wd3|external": {
+    "company": "BMO Financial Group",
+    "datacenter": "wd3",
+    "site": "External",
+    "tenant": "bmo"
+  },
+  "bmo|wd3|privileged": {
+    "company": "Bmo",
+    "datacenter": "wd3",
+    "site": "privileged",
+    "tenant": "bmo"
+  },
+  "bnl|wd1|externa": {
+    "company": "Brookhaven Lab",
+    "datacenter": "wd1",
+    "site": "externa",
+    "tenant": "bnl"
+  },
+  "boeing|wd1|external_careers": {
+    "company": "Boeing",
+    "datacenter": "wd1",
+    "site": "EXTERNAL_CAREERS",
+    "tenant": "boeing"
+  },
+  "bpinternational|wd3|bpearlycareers": {
+    "company": "BP",
+    "datacenter": "wd3",
+    "site": "bpEarlyCareers",
+    "tenant": "bpinternational"
+  },
+  "brevanhoward|wd3|bh_externalcareers": {
+    "company": "Brevanhoward",
+    "datacenter": "wd3",
+    "site": "bh_externalcareers",
+    "tenant": "brevanhoward"
+  },
+  "brunswick|wd1|search": {
+    "company": "Brunswick",
+    "datacenter": "wd1",
+    "site": "search",
+    "tenant": "brunswick"
+  },
+  "caa|wd1|careers": {
+    "company": "Creative Artists Agency",
+    "datacenter": "wd1",
+    "site": "Careers",
+    "tenant": "caa"
+  },
+  "caci|wd1|external": {
+    "company": "CACI",
+    "datacenter": "wd1",
+    "site": "external",
+    "tenant": "caci"
+  },
+  "cadence|wd1|external_careers": {
+    "company": "Cadence Design Systems",
+    "datacenter": "wd1",
+    "site": "External_Careers",
+    "tenant": "cadence"
+  },
+  "cai|wd5|computer_aid": {
+    "company": "CAI",
+    "datacenter": "wd5",
+    "site": "computer_aid",
+    "tenant": "cai"
+  },
+  "campingworld|wd5|jobs": {
+    "company": "Camping World",
+    "datacenter": "wd5",
+    "site": "Jobs",
+    "tenant": "campingworld"
+  },
+  "capgroup|wd1|capitalgroupcareers": {
+    "company": "Capital Group",
+    "datacenter": "wd1",
+    "site": "capitalgroupcareers",
+    "tenant": "capgroup"
+  },
+  "capitalone|wd12|capital_one": {
+    "company": "Capital One",
+    "datacenter": "wd12",
+    "site": "Capital_One",
+    "tenant": "capitalone"
+  },
+  "cardinalhealth|wd1|ext": {
+    "company": "Cardinal Health",
+    "datacenter": "wd1",
+    "site": "EXT",
+    "tenant": "cardinalhealth"
+  },
+  "caresource|wd1|caresource": {
+    "company": "CareSource",
+    "datacenter": "wd1",
+    "site": "caresource",
+    "tenant": "caresource"
+  },
+  "carrier|wd5|jobs": {
+    "company": "Carrier",
+    "datacenter": "wd5",
+    "site": "jobs",
+    "tenant": "carrier"
+  },
+  "cat|wd5|solarturbines": {
+    "company": "Solar Turbines (Caterpillar)",
+    "datacenter": "wd5",
+    "site": "SolarTurbines",
+    "tenant": "cat"
+  },
+  "cboe|wd1|external_career_cboe": {
+    "company": "Cboe Global Markets",
+    "datacenter": "wd1",
+    "site": "external_career_cboe",
+    "tenant": "cboe"
+  },
+  "cbrands|wd5|cbi_external_careers": {
+    "company": "Constellation Brands",
+    "datacenter": "wd5",
+    "site": "CBI_External_Careers",
+    "tenant": "cbrands"
+  },
+  "centene|wd5|centene_external": {
+    "company": "Centene",
+    "datacenter": "wd5",
+    "site": "centene_external",
+    "tenant": "centene"
+  },
+  "chartermfg|wd5|charter_careers": {
+    "company": "Charter Manufacturing",
+    "datacenter": "wd5",
+    "site": "Charter_Careers",
+    "tenant": "chartermfg"
+  },
+  "chathamfinancial|wd501|chathamfinancial": {
+    "company": "chathamfinancial",
+    "datacenter": "wd501",
+    "site": "chathamfinancial",
+    "tenant": "chathamfinancial"
+  },
+  "chrobinson|wd5|chrobinson": {
+    "company": "Chrobinson",
+    "datacenter": "wd5",
+    "site": "chrobinson",
+    "tenant": "chrobinson"
+  },
+  "churchdwight|wd1|chdcareers": {
+    "company": "Church & Dwight",
+    "datacenter": "wd1",
+    "site": "chdcareers",
+    "tenant": "churchdwight"
+  },
+  "cibc|wd3|campus": {
+    "company": "CIBC",
+    "datacenter": "wd3",
+    "site": "campus",
+    "tenant": "cibc"
+  },
+  "cibc|wd3|search": {
+    "company": "CIBC",
+    "datacenter": "wd3",
+    "site": "search",
+    "tenant": "cibc"
+  },
+  "ciena|wd5|careers": {
+    "company": "Ciena",
+    "datacenter": "wd5",
+    "site": "careers",
+    "tenant": "ciena"
+  },
+  "cigna|wd5|cignacareers": {
+    "company": "Cigna",
+    "datacenter": "wd5",
+    "site": "cignacareers",
+    "tenant": "cigna"
+  },
+  "cisco|wd5|cisco_careers": {
+    "company": "Cisco",
+    "datacenter": "wd5",
+    "site": "Cisco_Careers",
+    "tenant": "cisco"
+  },
+  "citi|wd5|2": {
+    "company": "Citi",
+    "datacenter": "wd5",
+    "site": "2",
+    "tenant": "citi"
+  },
+  "cmegroup|wd1|cme_careers": {
+    "company": "CME Group",
+    "datacenter": "wd1",
+    "site": "cme_careers",
+    "tenant": "cmegroup"
+  },
+  "cmu|wd115|cmu": {
+    "company": "Carnegie Mellon University",
+    "datacenter": "wd115",
+    "site": "cmu",
+    "tenant": "cmu"
+  },
+  "cmu|wd115|sei": {
+    "company": "Carnegie Mellon University",
+    "datacenter": "wd115",
+    "site": "SEI",
+    "tenant": "cmu"
+  },
+  "cognex|wd1|external_career_site": {
+    "company": "Cognex",
+    "datacenter": "wd1",
+    "site": "External_Career_Site",
+    "tenant": "cognex"
+  },
+  "cohesity|wd5|cohesity_careers": {
+    "company": "Cohesity",
+    "datacenter": "wd5",
+    "site": "Cohesity_Careers",
+    "tenant": "cohesity"
+  },
+  "colliers|wd3|colliers-external-career-site": {
+    "company": "Colliers",
+    "datacenter": "wd3",
+    "site": "Colliers-External-Career-Site",
+    "tenant": "colliers"
+  },
+  "commercebank|wd1|commercejobs": {
+    "company": "Commerce Bank",
+    "datacenter": "wd1",
+    "site": "CommerceJobs",
+    "tenant": "commercebank"
+  },
+  "compassion|wd5|compassioncareers": {
+    "company": "Compassion",
+    "datacenter": "wd5",
+    "site": "compassioncareers",
+    "tenant": "compassion"
+  },
+  "conagrabrands|wd1|careers_us": {
+    "company": "Conagrabrands",
+    "datacenter": "wd1",
+    "site": "careers_us",
+    "tenant": "conagrabrands"
+  },
+  "copart|wd12|copart": {
+    "company": "Copart",
+    "datacenter": "wd12",
+    "site": "copart",
+    "tenant": "copart"
+  },
+  "corteva|wd5|corteva": {
+    "company": "Corteva",
+    "datacenter": "wd5",
+    "site": "corteva",
+    "tenant": "corteva"
+  },
+  "costar|wd1|costar_campus": {
+    "company": "CoStar Group",
+    "datacenter": "wd1",
+    "site": "Costar_Campus",
+    "tenant": "costar"
+  },
+  "countryfinancial|wd5|countrycorporateinternships": {
+    "company": "COUNTRY Financial",
+    "datacenter": "wd5",
+    "site": "COUNTRYCorporateInternships",
+    "tenant": "countryfinancial"
+  },
+  "covestro|wd3|cov_external": {
+    "company": "Covestro",
+    "datacenter": "wd3",
+    "site": "cov_external",
+    "tenant": "covestro"
+  },
+  "cox|wd1|cox_external_career_site_1": {
+    "company": "Cox",
+    "datacenter": "wd1",
+    "site": "cox_external_career_site_1",
+    "tenant": "cox"
+  },
+  "crowdstrike|wd5|crowdstrikecareers": {
+    "company": "CrowdStrike",
+    "datacenter": "wd5",
+    "site": "crowdstrikecareers",
+    "tenant": "crowdstrike"
+  },
+  "cvshealth|wd1|cvs_health_careers": {
+    "company": "CVS Health",
+    "datacenter": "wd1",
+    "site": "CVS_Health_Careers",
+    "tenant": "cvshealth"
+  },
+  "danaher|wd1|danaherjobs": {
+    "company": "Danaher Corporation",
+    "datacenter": "wd1",
+    "site": "danaherjobs",
+    "tenant": "danaher"
+  },
+  "deezee|wd108|deezee_careers": {
+    "company": "Dee Zee",
+    "datacenter": "wd108",
+    "site": "DeeZee_Careers",
+    "tenant": "deezee"
+  },
+  "dickssportinggoods|wd1|dsg": {
+    "company": "Dick's Sporting Goods",
+    "datacenter": "wd1",
+    "site": "DSG",
+    "tenant": "dickssportinggoods"
+  },
+  "dimensional|wd5|dfa_careers": {
+    "company": "Dimensional Fund Advisors",
+    "datacenter": "wd5",
+    "site": "dfa_careers",
+    "tenant": "dimensional"
+  },
+  "directv|wd1|careers": {
+    "company": "DIRECTV",
+    "datacenter": "wd1",
+    "site": "careers",
+    "tenant": "directv"
+  },
+  "disney|wd5|disneycareer": {
+    "company": "Disney",
+    "datacenter": "wd5",
+    "site": "disneycareer",
+    "tenant": "disney"
+  },
+  "dmainc|wd5|dma": {
+    "company": "Dmainc",
+    "datacenter": "wd5",
+    "site": "dma",
+    "tenant": "dmainc"
+  },
+  "dowjones|wd1|dow_jones_career": {
+    "company": "Dow Jones",
+    "datacenter": "wd1",
+    "site": "Dow_Jones_Career",
+    "tenant": "dowjones"
+  },
+  "dow|wd1|externalcareers": {
+    "company": "Dow",
+    "datacenter": "wd1",
+    "site": "externalcareers",
+    "tenant": "dow"
+  },
+  "draftkings|wd1|campus_career_portal": {
+    "company": "DraftKings",
+    "datacenter": "wd1",
+    "site": "Campus_Career_Portal",
+    "tenant": "draftkings"
+  },
+  "draftkings|wd1|draftkings": {
+    "company": "DraftKings",
+    "datacenter": "wd1",
+    "site": "draftkings",
+    "tenant": "draftkings"
+  },
+  "draftkings|wd1|employee_referral_portal": {
+    "company": "DraftKings",
+    "datacenter": "wd1",
+    "site": "Employee_Referral_Portal",
+    "tenant": "draftkings"
+  },
+  "draper|wd5|draper_careers": {
+    "company": "Draper",
+    "datacenter": "wd5",
+    "site": "draper_careers",
+    "tenant": "draper"
+  },
+  "drivetime|wd1|drivetime": {
+    "company": "DriveTime",
+    "datacenter": "wd1",
+    "site": "DriveTime",
+    "tenant": "drivetime"
+  },
+  "dukeenergy|wd1|nosearch": {
+    "company": "Nosearch",
+    "datacenter": "wd1",
+    "site": "nosearch",
+    "tenant": "dukeenergy"
+  },
+  "dukeenergy|wd1|search": {
+    "company": "Duke Energy Corporation",
+    "datacenter": "wd1",
+    "site": "search",
+    "tenant": "dukeenergy"
+  },
+  "echo|wd1|echo_logistics": {
+    "company": "Echo Global Logistics",
+    "datacenter": "wd1",
+    "site": "Echo_Logistics",
+    "tenant": "echo"
+  },
+  "ecolab|wd1|ecolab_external": {
+    "company": "Ecolab",
+    "datacenter": "wd1",
+    "site": "ecolab_external",
+    "tenant": "ecolab"
+  },
+  "elanco|wd5|external_career": {
+    "company": "Elanco",
+    "datacenter": "wd5",
+    "site": "External_Career",
+    "tenant": "elanco"
+  },
+  "elevancehealth|wd1|elv-et": {
+    "company": "Elevance Health",
+    "datacenter": "wd1",
+    "site": "ELV-ET",
+    "tenant": "elevancehealth"
+  },
+  "elkay|wd1|elkay_external": {
+    "company": "Elkay",
+    "datacenter": "wd1",
+    "site": "elkay_external",
+    "tenant": "elkay"
+  },
+  "entegris|wd1|entegriscareers": {
+    "company": "Entegris",
+    "datacenter": "wd1",
+    "site": "entegriscareers",
+    "tenant": "entegris"
+  },
+  "expedia|wd108|private": {
+    "company": "Expedia Group",
+    "datacenter": "wd108",
+    "site": "private",
+    "tenant": "expedia"
+  },
+  "expedia|wd108|search": {
+    "company": "Expedia Group",
+    "datacenter": "wd108",
+    "site": "search",
+    "tenant": "expedia"
+  },
+  "fanniemae|wd1|fanniemaecareers": {
+    "company": "Fannie Mae",
+    "datacenter": "wd1",
+    "site": "FannieMaeCareers",
+    "tenant": "fanniemae"
+  },
+  "ffive|wd5|f5jobs": {
+    "company": "F5",
+    "datacenter": "wd5",
+    "site": "f5jobs",
+    "tenant": "ffive"
+  },
+  "fifththird|wd5|53careers": {
+    "company": "Fifththird",
+    "datacenter": "wd5",
+    "site": "53careers",
+    "tenant": "fifththird"
+  },
+  "fireflyspace|wd115|firefly": {
+    "company": "Fireflyspace",
+    "datacenter": "wd115",
+    "site": "Firefly",
+    "tenant": "fireflyspace"
+  },
+  "firstnational|wd12|fnbocareers": {
+    "company": "FNBO",
+    "datacenter": "wd12",
+    "site": "fnbocareers",
+    "tenant": "firstnational"
+  },
+  "fis|wd5|searchjobs": {
+    "company": "Fidelity National Information Services",
+    "datacenter": "wd5",
+    "site": "searchjobs",
+    "tenant": "fis"
+  },
+  "flir|wd1|flircareers": {
+    "company": "Flir",
+    "datacenter": "wd1",
+    "site": "flircareers",
+    "tenant": "flir"
+  },
+  "fmr|wd1|fidelitycareers": {
+    "company": "Fmr",
+    "datacenter": "wd1",
+    "site": "fidelitycareers",
+    "tenant": "fmr"
+  },
+  "fnbcorp|wd501|fnbcorp": {
+    "company": "First National Bank",
+    "datacenter": "wd501",
+    "site": "FNBCORP",
+    "tenant": "fnbcorp"
+  },
+  "freddiemac|wd5|external": {
+    "company": "Freddiemac",
+    "datacenter": "wd5",
+    "site": "external",
+    "tenant": "freddiemac"
+  },
+  "freight|wd108|fxf_external_career_site": {
+    "company": "FedEx Freight",
+    "datacenter": "wd108",
+    "site": "FXF_External_Career_Site",
+    "tenant": "freight"
+  },
+  "fticonsulting|wd108|fticonsultingcareers": {
+    "company": "FTI Consulting",
+    "datacenter": "wd108",
+    "site": "FTIConsultingCareers",
+    "tenant": "fticonsulting"
+  },
+  "gaig|wd1|gaig_external": {
+    "company": "Gaig",
+    "datacenter": "wd1",
+    "site": "gaig_external",
+    "tenant": "gaig"
+  },
+  "gartner|wd5|ext": {
+    "company": "Gartner",
+    "datacenter": "wd5",
+    "site": "EXT",
+    "tenant": "gartner"
+  },
+  "gdit|wd5|external_career_site": {
+    "company": "GDIT",
+    "datacenter": "wd5",
+    "site": "external_career_site",
+    "tenant": "gdit"
+  },
+  "gdit|wd5|gdit_earlytalent": {
+    "company": "General Dynamics Information Technology",
+    "datacenter": "wd5",
+    "site": "gdit_earlytalent",
+    "tenant": "gdit"
+  },
+  "geaerospace|wd5|ge_externalsite": {
+    "company": "Geaerospace",
+    "datacenter": "wd5",
+    "site": "ge_externalsite",
+    "tenant": "geaerospace"
+  },
+  "gehc|wd5|gehc_externalsite": {
+    "company": "GE HealthCare",
+    "datacenter": "wd5",
+    "site": "gehc_externalsite",
+    "tenant": "gehc"
+  },
+  "generac|wd5|external": {
+    "company": "Generac",
+    "datacenter": "wd5",
+    "site": "External",
+    "tenant": "generac"
+  },
+  "generalmotors|wd5|careers_gm": {
+    "company": "General Motors",
+    "datacenter": "wd5",
+    "site": "Careers_GM",
+    "tenant": "generalmotors"
+  },
+  "genesys|wd1|2_genesys_jobs": {
+    "company": "Genesys",
+    "datacenter": "wd1",
+    "site": "2_genesys_jobs",
+    "tenant": "genesys"
+  },
+  "gevernova|wd5|only_confidential_executive_recruiting": {
+    "company": "GE Vernova",
+    "datacenter": "wd5",
+    "site": "only_confidential_executive_recruiting",
+    "tenant": "gevernova"
+  },
+  "gevernova|wd5|vernova_externalsite": {
+    "company": "GE Vernova",
+    "datacenter": "wd5",
+    "site": "vernova_externalsite",
+    "tenant": "gevernova"
+  },
+  "gfs|wd5|usjobs-gen-gfs": {
+    "company": "Gordon Food Service",
+    "datacenter": "wd5",
+    "site": "usjobs-gen-gfs",
+    "tenant": "gfs"
+  },
+  "gilead|wd1|gileadcareers": {
+    "company": "Gilead Sciences",
+    "datacenter": "wd1",
+    "site": "gileadcareers",
+    "tenant": "gilead"
+  },
+  "globalfoundries|wd1|external": {
+    "company": "GlobalFoundries",
+    "datacenter": "wd1",
+    "site": "External",
+    "tenant": "globalfoundries"
+  },
+  "globalhr|wd5|private_posting_no_tmp": {
+    "company": "RTX",
+    "datacenter": "wd5",
+    "site": "private_posting_no_tmp",
+    "tenant": "globalhr"
+  },
+  "globalhr|wd5|rec_rtx_ext_gateway": {
+    "company": "RTX",
+    "datacenter": "wd5",
+    "site": "rec_rtx_ext_gateway",
+    "tenant": "globalhr"
+  },
+  "gnw|wd1|enact_mi": {
+    "company": "Enact Mortgage Insurance",
+    "datacenter": "wd1",
+    "site": "enact_mi",
+    "tenant": "gnw"
+  },
+  "gnw|wd1|gnw": {
+    "company": "Genworth Financial",
+    "datacenter": "wd1",
+    "site": "GNW",
+    "tenant": "gnw"
+  },
+  "greenheckgroup|wd5|external": {
+    "company": "Greenheck Group",
+    "datacenter": "wd5",
+    "site": "external",
+    "tenant": "greenheckgroup"
+  },
+  "gresearch|wd103|g-research": {
+    "company": "G-Research",
+    "datacenter": "wd103",
+    "site": "G-Research",
+    "tenant": "gresearch"
+  },
+  "greyco|wd108|gti": {
+    "company": "Greystone",
+    "datacenter": "wd108",
+    "site": "GTI",
+    "tenant": "greyco"
+  },
+  "guardianlife|wd5|guardian-life-careers": {
+    "company": "Guardian Life",
+    "datacenter": "wd5",
+    "site": "guardian-life-careers",
+    "tenant": "guardianlife"
+  },
+  "guidestone|wd1|guidestone": {
+    "company": "Guidestone",
+    "datacenter": "wd1",
+    "site": "guidestone",
+    "tenant": "guidestone"
+  },
+  "haier|wd3|ge_appliances": {
+    "company": "GE Appliances",
+    "datacenter": "wd3",
+    "site": "ge_appliances",
+    "tenant": "haier"
+  },
+  "hcsc|wd1|hcsc_external": {
+    "company": "HCSC",
+    "datacenter": "wd1",
+    "site": "HCSC_External",
+    "tenant": "hcsc"
+  },
+  "highmarkhealth|wd1|highmark": {
+    "company": "Highmark Health",
+    "datacenter": "wd1",
+    "site": "highmark",
+    "tenant": "highmarkhealth"
+  },
+  "hitachi|wd1|hitachi": {
+    "company": "Hitachi",
+    "datacenter": "wd1",
+    "site": "hitachi",
+    "tenant": "hitachi"
+  },
+  "hmhw|wd12|hmh_careers": {
+    "company": "HMH",
+    "datacenter": "wd12",
+    "site": "hmh_careers",
+    "tenant": "hmhw"
+  },
+  "hntb|wd5|hntb_careers": {
+    "company": "Hntb",
+    "datacenter": "wd5",
+    "site": "hntb_careers",
+    "tenant": "hntb"
+  },
+  "hntb|wd5|hntb_university_careers": {
+    "company": "HNTB",
+    "datacenter": "wd5",
+    "site": "hntb_university_careers",
+    "tenant": "hntb"
+  },
+  "homedepot|wd5|careerdepot": {
+    "company": "The Home Depot",
+    "datacenter": "wd5",
+    "site": "careerdepot",
+    "tenant": "homedepot"
+  },
+  "hpe|wd5|acjobsite": {
+    "company": "Hewlett Packard Enterprise",
+    "datacenter": "wd5",
+    "site": "acjobsite",
+    "tenant": "hpe"
+  },
+  "hpe|wd5|jobsathpe": {
+    "company": "Hewlett Packard Enterprise",
+    "datacenter": "wd5",
+    "site": "jobsathpe",
+    "tenant": "hpe"
+  },
+  "hp|wd5|externalcareersite": {
+    "company": "HP Inc.",
+    "datacenter": "wd5",
+    "site": "externalcareersite",
+    "tenant": "hp"
+  },
+  "hp|wd5|exteu-ac-careersite": {
+    "company": "HP Inc.",
+    "datacenter": "wd5",
+    "site": "EXTEU-AC-CareerSite",
+    "tenant": "hp"
+  },
+  "humana|wd5|humana_external_career_site": {
+    "company": "Humana",
+    "datacenter": "wd5",
+    "site": "Humana_External_Career_Site",
+    "tenant": "humana"
+  },
+  "hypertherm|wd503|hypertherm-careers": {
+    "company": "Hypertherm",
+    "datacenter": "wd503",
+    "site": "hypertherm-careers",
+    "tenant": "hypertherm"
+  },
+  "hyvee|wd1|hyveecareers": {
+    "company": "Hy-Vee",
+    "datacenter": "wd1",
+    "site": "HyVeeCareers",
+    "tenant": "hyvee"
+  },
+  "icf|wd5|icfexternal_career_site": {
+    "company": "Icf",
+    "datacenter": "wd5",
+    "site": "icfexternal_career_site",
+    "tenant": "icf"
+  },
+  "inmar|wd1|inmarcareers": {
+    "company": "Inmar Intelligence",
+    "datacenter": "wd1",
+    "site": "inmarcareers",
+    "tenant": "inmar"
+  },
+  "insperity|wd12|nsp": {
+    "company": "Insperity",
+    "datacenter": "wd12",
+    "site": "NSP",
+    "tenant": "insperity"
+  },
+  "insulet|wd5|insuletcareers": {
+    "company": "Insulet",
+    "datacenter": "wd5",
+    "site": "insuletcareers",
+    "tenant": "insulet"
+  },
+  "intel|wd1|external": {
+    "company": "Intel",
+    "datacenter": "wd1",
+    "site": "external",
+    "tenant": "intel"
+  },
+  "invesco|wd1|ivz": {
+    "company": "Invesco",
+    "datacenter": "wd1",
+    "site": "IVZ",
+    "tenant": "invesco"
+  },
+  "invesco|wd1|ivzearlycareers": {
+    "company": "Invesco",
+    "datacenter": "wd1",
+    "site": "IVZearlycareers",
+    "tenant": "invesco"
+  },
+  "itron|wd5|early_careers": {
+    "company": "Itron",
+    "datacenter": "wd5",
+    "site": "early_careers",
+    "tenant": "itron"
+  },
+  "itron|wd5|itron": {
+    "company": "Itron",
+    "datacenter": "wd5",
+    "site": "itron",
+    "tenant": "itron"
+  },
+  "itw|wd5|external": {
+    "company": "Illinois Tool Works",
+    "datacenter": "wd5",
+    "site": "external",
+    "tenant": "itw"
+  },
+  "jabil|wd5|jabil_careers": {
+    "company": "Jabil",
+    "datacenter": "wd5",
+    "site": "Jabil_Careers",
+    "tenant": "jabil"
+  },
+  "jainglobal|wd5|externalsite": {
+    "company": "Jain Global",
+    "datacenter": "wd5",
+    "site": "ExternalSite",
+    "tenant": "jainglobal"
+  },
+  "jj|wd5|jj": {
+    "company": "Johnson & Johnson",
+    "datacenter": "wd5",
+    "site": "JJ",
+    "tenant": "jj"
+  },
+  "jll|wd1|jllcareers": {
+    "company": "Jones Lang LaSalle",
+    "datacenter": "wd1",
+    "site": "jllcareers",
+    "tenant": "jll"
+  },
+  "jmfamily|wd1|jmfamily_external": {
+    "company": "JM Family",
+    "datacenter": "wd1",
+    "site": "jmfamily_external",
+    "tenant": "jmfamily"
+  },
+  "kainos|wd3|kainos": {
+    "company": "Kainos",
+    "datacenter": "wd3",
+    "site": "kainos",
+    "tenant": "kainos"
+  },
+  "kla|wd1|search": {
+    "company": "KLA",
+    "datacenter": "wd1",
+    "site": "Search",
+    "tenant": "kla"
+  },
+  "labcorp|wd1|external": {
+    "company": "LabCorp",
+    "datacenter": "wd1",
+    "site": "external",
+    "tenant": "labcorp"
+  },
+  "leidos|wd5|external": {
+    "company": "Leidos",
+    "datacenter": "wd5",
+    "site": "External",
+    "tenant": "leidos"
+  },
+  "leonardocompany|wd3|leonardocareersite": {
+    "company": "Leonardo",
+    "datacenter": "wd3",
+    "site": "LeonardoCareerSite",
+    "tenant": "leonardocompany"
+  },
+  "lifefitness|wd1|searchlfn": {
+    "company": "Life Fitness",
+    "datacenter": "wd1",
+    "site": "searchLFN",
+    "tenant": "lifefitness"
+  },
+  "lighting|wd3|jobs-and-careers": {
+    "company": "Signify",
+    "datacenter": "wd3",
+    "site": "jobs-and-careers",
+    "tenant": "lighting"
+  },
+  "liveoakbancshares|wd1|live_oak": {
+    "company": "Live Oak Bank",
+    "datacenter": "wd1",
+    "site": "Live_Oak",
+    "tenant": "liveoakbancshares"
+  },
+  "liveramp|wd5|liverampcareers": {
+    "company": "LiveRamp",
+    "datacenter": "wd5",
+    "site": "LiveRampCareers",
+    "tenant": "liveramp"
+  },
+  "llbean|wd1|llbean_careers": {
+    "company": "Llbean",
+    "datacenter": "wd1",
+    "site": "llbean_careers",
+    "tenant": "llbean"
+  },
+  "lnw|wd5|lightwonderexternalcareers": {
+    "company": "Light & Wonder",
+    "datacenter": "wd5",
+    "site": "LightWonderExternalCareers",
+    "tenant": "lnw"
+  },
+  "lowes|wd5|lws_external_cs": {
+    "company": "Lowe's",
+    "datacenter": "wd5",
+    "site": "LWS_External_CS",
+    "tenant": "lowes"
+  },
+  "lplfinancial|wd1|university": {
+    "company": "LPL Financial Holdings",
+    "datacenter": "wd1",
+    "site": "university",
+    "tenant": "lplfinancial"
+  },
+  "lseg|wd3|careers": {
+    "company": "LSEG",
+    "datacenter": "wd3",
+    "site": "Careers",
+    "tenant": "lseg"
+  },
+  "lseg|wd3|graduate_careers": {
+    "company": "LSEG",
+    "datacenter": "wd3",
+    "site": "Graduate_Careers",
+    "tenant": "lseg"
+  },
+  "lthc|wd1|excellusbcbscareers": {
+    "company": "Excellus BCBS",
+    "datacenter": "wd1",
+    "site": "ExcellusBCBSCareers",
+    "tenant": "lthc"
+  },
+  "lumentum|wd5|lite": {
+    "company": "Lumentum",
+    "datacenter": "wd5",
+    "site": "LITE",
+    "tenant": "lumentum"
+  },
+  "manulife|wd3|mfcjh_adminjobs": {
+    "company": "Manulife Financial",
+    "datacenter": "wd3",
+    "site": "MFCJH_adminJobs",
+    "tenant": "manulife"
+  },
+  "manulife|wd3|mfcjh_jobs": {
+    "company": "Manulife",
+    "datacenter": "wd3",
+    "site": "mfcjh_jobs",
+    "tenant": "manulife"
+  },
+  "marvell|wd1|marvellcareers": {
+    "company": "Marvell",
+    "datacenter": "wd1",
+    "site": "marvellcareers",
+    "tenant": "marvell"
+  },
+  "marvell|wd1|marvellcareers2": {
+    "company": "Marvell",
+    "datacenter": "wd1",
+    "site": "marvellcareers2",
+    "tenant": "marvell"
+  },
+  "maryfreebed|wd12|mfb": {
+    "company": "Mary Free Bed Rehabilitation Hospital",
+    "datacenter": "wd12",
+    "site": "mfb",
+    "tenant": "maryfreebed"
+  },
+  "mastercard|wd1|campus": {
+    "company": "Mastercard",
+    "datacenter": "wd1",
+    "site": "campus",
+    "tenant": "mastercard"
+  },
+  "mckesson|wd3|covermymeds_external_careers": {
+    "company": "CoverMyMeds",
+    "datacenter": "wd3",
+    "site": "CoverMyMeds_External_Careers",
+    "tenant": "mckesson"
+  },
+  "mckesson|wd3|external_careers": {
+    "company": "McKesson",
+    "datacenter": "wd3",
+    "site": "External_Careers",
+    "tenant": "mckesson"
+  },
+  "mckesson|wd3|sourcer_on_req": {
+    "company": "McKesson",
+    "datacenter": "wd3",
+    "site": "sourcer_on_req",
+    "tenant": "mckesson"
+  },
+  "medline|wd5|medline": {
+    "company": "Medline",
+    "datacenter": "wd5",
+    "site": "Medline",
+    "tenant": "medline"
+  },
+  "medtronic|wd1|medtroniccareers": {
+    "company": "Medtronic",
+    "datacenter": "wd1",
+    "site": "medtroniccareers",
+    "tenant": "medtronic"
+  },
+  "medtronic|wd1|redeploymentmedtroniccareers": {
+    "company": "Medtronic",
+    "datacenter": "wd1",
+    "site": "redeploymentmedtroniccareers",
+    "tenant": "medtronic"
+  },
+  "mfs|wd1|mfs-careers": {
+    "company": "Mfs",
+    "datacenter": "wd1",
+    "site": "mfs-careers",
+    "tenant": "mfs"
+  },
+  "michaels|wd5|external": {
+    "company": "Michaels Stores",
+    "datacenter": "wd5",
+    "site": "external",
+    "tenant": "michaels"
+  },
+  "microchiphr|wd5|external": {
+    "company": "Microchip Technology",
+    "datacenter": "wd5",
+    "site": "External",
+    "tenant": "microchiphr"
+  },
+  "micron|wd1|external": {
+    "company": "Micron Technology",
+    "datacenter": "wd1",
+    "site": "External",
+    "tenant": "micron"
+  },
+  "midlandsb|wd1|msbcareers": {
+    "company": "Midland States Bank",
+    "datacenter": "wd1",
+    "site": "msbcareers",
+    "tenant": "midlandsb"
+  },
+  "mksinst|wd1|mkscareersuniversity": {
+    "company": "Mksinst",
+    "datacenter": "wd1",
+    "site": "mkscareersuniversity",
+    "tenant": "mksinst"
+  },
+  "mmc|wd1|mmc": {
+    "company": "Marsh",
+    "datacenter": "wd1",
+    "site": "MMC",
+    "tenant": "mmc"
+  },
+  "modernatx|wd1|m_tx": {
+    "company": "Moderna",
+    "datacenter": "wd1",
+    "site": "M_tx",
+    "tenant": "modernatx"
+  },
+  "modmed|wd501|modmed12": {
+    "company": "Modernizing Medicine",
+    "datacenter": "wd501",
+    "site": "ModMed12",
+    "tenant": "modmed"
+  },
+  "monolithicpower|wd12|mps_careers": {
+    "company": "Monolithic Power Systems",
+    "datacenter": "wd12",
+    "site": "MPS_Careers",
+    "tenant": "monolithicpower"
+  },
+  "moog|wd5|moog_external_career_site": {
+    "company": "Moog",
+    "datacenter": "wd5",
+    "site": "moog_external_career_site",
+    "tenant": "moog"
+  },
+  "motorolasolutions|wd5|careers": {
+    "company": "Motorola",
+    "datacenter": "wd5",
+    "site": "Careers",
+    "tenant": "motorolasolutions"
+  },
+  "msd|wd5|searchjobs": {
+    "company": "Merck",
+    "datacenter": "wd5",
+    "site": "searchjobs",
+    "tenant": "msd"
+  },
+  "mtb|wd5|campus": {
+    "company": "M&T Bank",
+    "datacenter": "wd5",
+    "site": "Campus",
+    "tenant": "mtb"
+  },
+  "my7elevenhr|wd12|careers": {
+    "company": "7-Eleven",
+    "datacenter": "wd12",
+    "site": "Careers",
+    "tenant": "my7elevenhr"
+  },
+  "myhrabc|wd5|global": {
+    "company": "Cencora",
+    "datacenter": "wd5",
+    "site": "Global",
+    "tenant": "myhrabc"
+  },
+  "nasdaq|wd1|global_external_site": {
+    "company": "Nasdaq",
+    "datacenter": "wd1",
+    "site": "global_external_site",
+    "tenant": "nasdaq"
+  },
+  "nationwide|wd1|nationwide_career": {
+    "company": "Nationwide",
+    "datacenter": "wd1",
+    "site": "Nationwide_Career",
+    "tenant": "nationwide"
+  },
+  "nebraskablue|wd1|bcbsne": {
+    "company": "BlueCross BlueShield of Nebraska",
+    "datacenter": "wd1",
+    "site": "BCBSNE",
+    "tenant": "nebraskablue"
+  },
+  "nelnet|wd1|mynelnet": {
+    "company": "Nelnet",
+    "datacenter": "wd1",
+    "site": "mynelnet",
+    "tenant": "nelnet"
+  },
+  "newrez|wd1|nrz": {
+    "company": "Newrez",
+    "datacenter": "wd1",
+    "site": "nrz",
+    "tenant": "newrez"
+  },
+  "ngc|wd1|northrop_grumman_external_site": {
+    "company": "Northrop Grumman",
+    "datacenter": "wd1",
+    "site": "northrop_grumman_external_site",
+    "tenant": "ngc"
+  },
+  "nike|wd1|nke": {
+    "company": "Nike",
+    "datacenter": "wd1",
+    "site": "nke",
+    "tenant": "nike"
+  },
+  "nisource|wd1|nisource": {
+    "company": "NiSource",
+    "datacenter": "wd1",
+    "site": "NiSource",
+    "tenant": "nisource"
+  },
+  "northwesternmutual|wd5|corporate-careers": {
+    "company": "Northwestern Mutual",
+    "datacenter": "wd5",
+    "site": "corporate-careers",
+    "tenant": "northwesternmutual"
+  },
+  "ntrs|wd1|northerntrust": {
+    "company": "Northern Trust",
+    "datacenter": "wd1",
+    "site": "northerntrust",
+    "tenant": "ntrs"
+  },
+  "ntst|wd1|careers": {
+    "company": "Netsmart",
+    "datacenter": "wd1",
+    "site": "careers",
+    "tenant": "ntst"
+  },
+  "nvidia|wd5|nvidiaexternalcareersite": {
+    "company": "NVIDIA",
+    "datacenter": "wd5",
+    "site": "NVIDIAExternalCareerSite",
+    "tenant": "nvidia"
+  },
+  "oshkoshcorporation|wd5|oshkosh": {
+    "company": "Oshkoshcorporation",
+    "datacenter": "wd5",
+    "site": "oshkosh",
+    "tenant": "oshkoshcorporation"
+  },
+  "osv-cci|wd1|ccicareers": {
+    "company": "Castleton Commodities International",
+    "datacenter": "wd1",
+    "site": "CCICareers",
+    "tenant": "osv-cci"
+  },
+  "osv-rubicon|wd5|magnitecareers": {
+    "company": "Magnite",
+    "datacenter": "wd5",
+    "site": "MagniteCareers",
+    "tenant": "osv-rubicon"
+  },
+  "ovintiv|wd3|ovintivcareers": {
+    "company": "Ovintiv",
+    "datacenter": "wd3",
+    "site": "ovintivcareers",
+    "tenant": "ovintiv"
+  },
+  "pacificlife|wd1|pacificlifecareers": {
+    "company": "Pacific Life",
+    "datacenter": "wd1",
+    "site": "PacificLifeCareers",
+    "tenant": "pacificlife"
+  },
+  "papajohns|wd1|papajohnscareers": {
+    "company": "Papa John's",
+    "datacenter": "wd1",
+    "site": "papajohnscareers",
+    "tenant": "papajohns"
+  },
+  "parsons|wd5|search": {
+    "company": "Parsons",
+    "datacenter": "wd5",
+    "site": "Search",
+    "tenant": "parsons"
+  },
+  "paypal|wd1|jobs": {
+    "company": "Paypal",
+    "datacenter": "wd1",
+    "site": "jobs",
+    "tenant": "paypal"
+  },
+  "pg|wd5|1000": {
+    "company": "Procter & Gamble",
+    "datacenter": "wd5",
+    "site": "1000",
+    "tenant": "pg"
+  },
+  "philips|wd3|jobs-and-careers": {
+    "company": "Philips",
+    "datacenter": "wd3",
+    "site": "jobs-and-careers",
+    "tenant": "philips"
+  },
+  "phillipsedison|wd503|peco": {
+    "company": "Phillipsedison",
+    "datacenter": "wd503",
+    "site": "peco",
+    "tenant": "phillipsedison"
+  },
+  "pimco|wd1|pimco-careers": {
+    "company": "PIMCO",
+    "datacenter": "wd1",
+    "site": "pimco-careers",
+    "tenant": "pimco"
+  },
+  "plastipak|wd1|plastipak": {
+    "company": "Plastipak",
+    "datacenter": "wd1",
+    "site": "plastipak",
+    "tenant": "plastipak"
+  },
+  "plexus|wd504|plexus_careers": {
+    "company": "Plexus",
+    "datacenter": "wd504",
+    "site": "Plexus_Careers",
+    "tenant": "plexus"
+  },
+  "poet|wd1|poet": {
+    "company": "Poet",
+    "datacenter": "wd1",
+    "site": "poet",
+    "tenant": "poet"
+  },
+  "ptc|wd1|ptc": {
+    "company": "PTC",
+    "datacenter": "wd1",
+    "site": "ptc",
+    "tenant": "ptc"
+  },
+  "pwc|wd3|us_entry_level_careers": {
+    "company": "PricewaterhouseCoopers (PwC)",
+    "datacenter": "wd3",
+    "site": "US_Entry_Level_Careers",
+    "tenant": "pwc"
+  },
+  "q2ebanking|wd5|q2": {
+    "company": "Q 2 Ebanking",
+    "datacenter": "wd5",
+    "site": "q2",
+    "tenant": "q2ebanking"
+  },
+  "qtsdatacenters|wd5|qts": {
+    "company": "QTS",
+    "datacenter": "wd5",
+    "site": "qts",
+    "tenant": "qtsdatacenters"
+  },
+  "quickenloans|wd5|rocket_careers": {
+    "company": "Rocket Companies",
+    "datacenter": "wd5",
+    "site": "rocket_careers",
+    "tenant": "quickenloans"
+  },
+  "racetrac|wd5|ssc": {
+    "company": "RaceTrac",
+    "datacenter": "wd5",
+    "site": "ssc",
+    "tenant": "racetrac"
+  },
+  "radiancetech|wd12|radiance_external": {
+    "company": "Radiance Technologies",
+    "datacenter": "wd12",
+    "site": "Radiance_External",
+    "tenant": "radiancetech"
+  },
+  "rbc|wd3|rbcearlytalent1": {
+    "company": "Royal Bank of Canada",
+    "datacenter": "wd3",
+    "site": "RBCEARLYTALENT1",
+    "tenant": "rbc"
+  },
+  "rbc|wd3|rbcglobal1": {
+    "company": "Royal Bank of Canada",
+    "datacenter": "wd3",
+    "site": "rbcglobal1",
+    "tenant": "rbc"
+  },
+  "rb|wd5|frs": {
+    "company": "Rb",
+    "datacenter": "wd5",
+    "site": "frs",
+    "tenant": "rb"
+  },
+  "regeneron|wd1|careers": {
+    "company": "Regeneron Pharmaceuticals",
+    "datacenter": "wd1",
+    "site": "Careers",
+    "tenant": "regeneron"
+  },
+  "regions|wd5|regions_careers": {
+    "company": "Regions Bank",
+    "datacenter": "wd5",
+    "site": "regions_careers",
+    "tenant": "regions"
+  },
+  "relx|wd3|lexisnexislegal": {
+    "company": "LexisNexis Legal & Professional",
+    "datacenter": "wd3",
+    "site": "LexisNexisLegal",
+    "tenant": "relx"
+  },
+  "revvity|wd103|external": {
+    "company": "Revvity",
+    "datacenter": "wd103",
+    "site": "external",
+    "tenant": "revvity"
+  },
+  "roche|wd3|rog-a2o-gene": {
+    "company": "Genentech",
+    "datacenter": "wd3",
+    "site": "ROG-A2O-GENE",
+    "tenant": "roche"
+  },
+  "rockwellautomation|wd1|external-rockwell-automation-early-careers": {
+    "company": "Rockwell Automation",
+    "datacenter": "wd1",
+    "site": "External-Rockwell-Automation-Early-Careers",
+    "tenant": "rockwellautomation"
+  },
+  "rockwellautomation|wd1|external_rockwell_automation": {
+    "company": "Rockwellautomation",
+    "datacenter": "wd1",
+    "site": "external_rockwell_automation",
+    "tenant": "rockwellautomation"
+  },
+  "rockwoolgroup|wd3|rockwool": {
+    "company": "ROCKWOOL Group",
+    "datacenter": "wd3",
+    "site": "ROCKWOOL",
+    "tenant": "rockwoolgroup"
+  },
+  "roguefitness|wd1|roguefitness_external_careers": {
+    "company": "Rogue Fitness",
+    "datacenter": "wd1",
+    "site": "RogueFitness_External_Careers",
+    "tenant": "roguefitness"
+  },
+  "rsm|wd1|rsmcareers": {
+    "company": "RSM",
+    "datacenter": "wd1",
+    "site": "RSMCareers",
+    "tenant": "rsm"
+  },
+  "ryan|wd1|ryancareers": {
+    "company": "Ryan",
+    "datacenter": "wd1",
+    "site": "ryancareers",
+    "tenant": "ryan"
+  },
+  "ryan|wd1|students-graduates": {
+    "company": "Ryan",
+    "datacenter": "wd1",
+    "site": "Students-Graduates",
+    "tenant": "ryan"
+  },
+  "saabusa|wd1|saab_careers": {
+    "company": "Saabusa",
+    "datacenter": "wd1",
+    "site": "saab_careers",
+    "tenant": "saabusa"
+  },
+  "sailpoint|wd1|sailpoint": {
+    "company": "SailPoint",
+    "datacenter": "wd1",
+    "site": "SailPoint",
+    "tenant": "sailpoint"
+  },
+  "salesforce|wd12|external_career_site": {
+    "company": "Salesforce",
+    "datacenter": "wd12",
+    "site": "External_Career_Site",
+    "tenant": "salesforce"
+  },
+  "salesforce|wd12|futureforce_internships": {
+    "company": "Salesforce",
+    "datacenter": "wd12",
+    "site": "Futureforce_Internships",
+    "tenant": "salesforce"
+  },
+  "sallie-mae|wd5|careers": {
+    "company": "Sallie Mae",
+    "datacenter": "wd5",
+    "site": "Careers",
+    "tenant": "sallie-mae"
+  },
+  "selinc|wd1|sel": {
+    "company": "Schweitzer Engineering Laboratories",
+    "datacenter": "wd1",
+    "site": "SEL",
+    "tenant": "selinc"
+  },
+  "sierraspace|wd1|sierra_space_external_career_site": {
+    "company": "Sierra Space",
+    "datacenter": "wd1",
+    "site": "Sierra_Space_External_Career_Site",
+    "tenant": "sierraspace"
+  },
+  "signetjewelers|wd1|signetcorporatecareers": {
+    "company": "Signet Jewelers",
+    "datacenter": "wd1",
+    "site": "SignetCorporateCareers",
+    "tenant": "signetjewelers"
+  },
+  "simonsfoundation|wd1|simonsfoundationcareers": {
+    "company": "Simons Foundation",
+    "datacenter": "wd1",
+    "site": "simonsfoundationcareers",
+    "tenant": "simonsfoundation"
+  },
+  "slihrms|wd3|careers": {
+    "company": "AtkinsR\u00e9alis",
+    "datacenter": "wd3",
+    "site": "careers",
+    "tenant": "slihrms"
+  },
+  "smithnephew|wd5|external": {
+    "company": "Smith+Nephew",
+    "datacenter": "wd5",
+    "site": "External",
+    "tenant": "smithnephew"
+  },
+  "snapchat|wd1|snap": {
+    "company": "Snap",
+    "datacenter": "wd1",
+    "site": "snap",
+    "tenant": "snapchat"
+  },
+  "snc|wd1|snc_external_career_site": {
+    "company": "Snc",
+    "datacenter": "wd1",
+    "site": "snc_external_career_site",
+    "tenant": "snc"
+  },
+  "sonos|wd1|sonos": {
+    "company": "Sonos",
+    "datacenter": "wd1",
+    "site": "Sonos",
+    "tenant": "sonos"
+  },
+  "sonyglobal|wd1|sonyglobalcareers": {
+    "company": "Sony",
+    "datacenter": "wd1",
+    "site": "sonyglobalcareers",
+    "tenant": "sonyglobal"
+  },
+  "soti|wd3|soti-next-gen": {
+    "company": "SOTI",
+    "datacenter": "wd3",
+    "site": "SOTI-Next-Gen",
+    "tenant": "soti"
+  },
+  "spectrumhealth|wd5|corewellhealthcareers": {
+    "company": "Corewell Health",
+    "datacenter": "wd5",
+    "site": "CorewellHealthCareers",
+    "tenant": "spectrumhealth"
+  },
+  "spgi|wd5|kensho_careers": {
+    "company": "Spgi",
+    "datacenter": "wd5",
+    "site": "kensho_careers",
+    "tenant": "spgi"
+  },
+  "spgi|wd5|spgi_careers": {
+    "company": "S&P Global",
+    "datacenter": "wd5",
+    "site": "SPGI_Careers",
+    "tenant": "spgi"
+  },
+  "spscommerce|wd108|sps": {
+    "company": "SPS Commerce",
+    "datacenter": "wd108",
+    "site": "SPS",
+    "tenant": "spscommerce"
+  },
+  "statestreet|wd1|global": {
+    "company": "Statestreet",
+    "datacenter": "wd1",
+    "site": "Global",
+    "tenant": "statestreet"
+  },
+  "stryker|wd1|strykercareers": {
+    "company": "Stryker",
+    "datacenter": "wd1",
+    "site": "strykercareers",
+    "tenant": "stryker"
+  },
+  "sunlife|wd3|campus": {
+    "company": "Sun Life",
+    "datacenter": "wd3",
+    "site": "Campus",
+    "tenant": "sunlife"
+  },
+  "sunlife|wd3|experienced": {
+    "company": "Sunlife",
+    "datacenter": "wd3",
+    "site": "experienced",
+    "tenant": "sunlife"
+  },
+  "swa|wd1|external": {
+    "company": "Swa",
+    "datacenter": "wd1",
+    "site": "external",
+    "tenant": "swa"
+  },
+  "symbotic|wd504|symbotic": {
+    "company": "Symbotic",
+    "datacenter": "wd504",
+    "site": "Symbotic",
+    "tenant": "symbotic"
+  },
+  "synchronyfinancial|wd5|university": {
+    "company": "Synchrony Financial",
+    "datacenter": "wd5",
+    "site": "University",
+    "tenant": "synchronyfinancial"
+  },
+  "takeda|wd502|external": {
+    "company": "Takeda",
+    "datacenter": "wd502",
+    "site": "external",
+    "tenant": "takeda"
+  },
+  "target|wd5|targetcareers": {
+    "company": "Target",
+    "datacenter": "wd5",
+    "site": "targetcareers",
+    "tenant": "target"
+  },
+  "taylor|wd1|external": {
+    "company": "Taylor",
+    "datacenter": "wd1",
+    "site": "external",
+    "tenant": "taylor"
+  },
+  "tcenergy|wd3|career_site_tc": {
+    "company": "TC Energy",
+    "datacenter": "wd3",
+    "site": "CAREER_SITE_TC",
+    "tenant": "tcenergy"
+  },
+  "tdwilliamson|wd1|tdwcareers": {
+    "company": "T.D. Williamson",
+    "datacenter": "wd1",
+    "site": "TDWCareers",
+    "tenant": "tdwilliamson"
+  },
+  "td|wd3|td_bank_careers": {
+    "company": "TD Bank",
+    "datacenter": "wd3",
+    "site": "TD_Bank_Careers",
+    "tenant": "td"
+  },
+  "tel|wd3|tel-careers": {
+    "company": "Tokyo Electron",
+    "datacenter": "wd3",
+    "site": "tel-careers",
+    "tenant": "tel"
+  },
+  "tencent|wd1|tencent_careers": {
+    "company": "Tencent",
+    "datacenter": "wd1",
+    "site": "tencent_careers",
+    "tenant": "tencent"
+  },
+  "thales|wd3|careers": {
+    "company": "Thales",
+    "datacenter": "wd3",
+    "site": "Careers",
+    "tenant": "thales"
+  },
+  "thehartford|wd5|careers_external": {
+    "company": "The Hartford",
+    "datacenter": "wd5",
+    "site": "careers_external",
+    "tenant": "thehartford"
+  },
+  "thehartford|wd5|careers_restricted": {
+    "company": "The Hartford",
+    "datacenter": "wd5",
+    "site": "careers_restricted",
+    "tenant": "thehartford"
+  },
+  "theocc|wd5|careers": {
+    "company": "OCC",
+    "datacenter": "wd5",
+    "site": "careers",
+    "tenant": "theocc"
+  },
+  "thermofisher|wd5|thermofishercareers": {
+    "company": "Thermo Fisher Scientific",
+    "datacenter": "wd5",
+    "site": "ThermoFisherCareers",
+    "tenant": "thermofisher"
+  },
+  "thrivent|wd5|external": {
+    "company": "Thrivent",
+    "datacenter": "wd5",
+    "site": "external",
+    "tenant": "thrivent"
+  },
+  "tjx|wd1|tjx_external": {
+    "company": "TJX",
+    "datacenter": "wd1",
+    "site": "tjx_external",
+    "tenant": "tjx"
+  },
+  "tmnas|wd5|externalcareerstmnas": {
+    "company": "Tokio Marine North America Services",
+    "datacenter": "wd5",
+    "site": "externalcareerstmnas",
+    "tenant": "tmnas"
+  },
+  "tmobile|wd1|external": {
+    "company": "T-Mobile",
+    "datacenter": "wd1",
+    "site": "External",
+    "tenant": "tmobile"
+  },
+  "toyota|wd503|tmna": {
+    "company": "Toyota",
+    "datacenter": "wd503",
+    "site": "tmna",
+    "tenant": "toyota"
+  },
+  "travelers|wd5|external": {
+    "company": "Travelers",
+    "datacenter": "wd5",
+    "site": "External",
+    "tenant": "travelers"
+  },
+  "trimble|wd1|trimblecareers": {
+    "company": "Trimble",
+    "datacenter": "wd1",
+    "site": "TrimbleCareers",
+    "tenant": "trimble"
+  },
+  "trinzic|wd115|trinzic_careers": {
+    "company": "Trinzic",
+    "datacenter": "wd115",
+    "site": "Trinzic_Careers",
+    "tenant": "trinzic"
+  },
+  "trustage|wd1|trustage": {
+    "company": "TruStage",
+    "datacenter": "wd1",
+    "site": "TruStage",
+    "tenant": "trustage"
+  },
+  "ttc|wd1|toro_external_careers": {
+    "company": "The Toro Company",
+    "datacenter": "wd1",
+    "site": "Toro_External_Careers",
+    "tenant": "ttc"
+  },
+  "ttmtech|wd5|jobs": {
+    "company": "Ttmtech",
+    "datacenter": "wd5",
+    "site": "jobs",
+    "tenant": "ttmtech"
+  },
+  "uline|wd1|uline_careers": {
+    "company": "Uline",
+    "datacenter": "wd1",
+    "site": "Uline_Careers",
+    "tenant": "uline"
+  },
+  "unum|wd1|external": {
+    "company": "Unum Group",
+    "datacenter": "wd1",
+    "site": "External",
+    "tenant": "unum"
+  },
+  "upbound|wd501|acima": {
+    "company": "Acima",
+    "datacenter": "wd501",
+    "site": "Acima",
+    "tenant": "upbound"
+  },
+  "upbound|wd501|upbound": {
+    "company": "Upbound Group",
+    "datacenter": "wd501",
+    "site": "Upbound",
+    "tenant": "upbound"
+  },
+  "usaa|wd1|usaajobswd": {
+    "company": "USAA",
+    "datacenter": "wd1",
+    "site": "USAAJOBSWD",
+    "tenant": "usaa"
+  },
+  "usbank|wd1|us_bank_careers": {
+    "company": "U.S. Bank",
+    "datacenter": "wd1",
+    "site": "US_Bank_Careers",
+    "tenant": "usbank"
+  },
+  "vanguard|wd5|contractors_restricted": {
+    "company": "Vanguard",
+    "datacenter": "wd5",
+    "site": "contractors_restricted",
+    "tenant": "vanguard"
+  },
+  "vanguard|wd5|vanguard_external": {
+    "company": "Vanguard",
+    "datacenter": "wd5",
+    "site": "vanguard_external",
+    "tenant": "vanguard"
+  },
+  "verizon|wd12|verizon-careers": {
+    "company": "Verizon Communications",
+    "datacenter": "wd12",
+    "site": "verizon-careers",
+    "tenant": "verizon"
+  },
+  "vermeer|wd5|externalcareersite": {
+    "company": "Vermeer",
+    "datacenter": "wd5",
+    "site": "externalcareersite",
+    "tenant": "vermeer"
+  },
+  "veteransunited|wd1|vuhl": {
+    "company": "Veteransunited",
+    "datacenter": "wd1",
+    "site": "vuhl",
+    "tenant": "veteransunited"
+  },
+  "visa|wd5|visa": {
+    "company": "Visa",
+    "datacenter": "wd5",
+    "site": "visa",
+    "tenant": "visa"
+  },
+  "visa|wd5|visa_early_careers": {
+    "company": "Visa",
+    "datacenter": "wd5",
+    "site": "visa_early_careers",
+    "tenant": "visa"
+  },
+  "vsp|wd1|vspvisioncareers": {
+    "company": "VSP Vision",
+    "datacenter": "wd1",
+    "site": "vspvisioncareers",
+    "tenant": "vsp"
+  },
+  "walmart|wd504|walmartexternal": {
+    "company": "Walmart",
+    "datacenter": "wd504",
+    "site": "WalmartExternal",
+    "tenant": "walmart"
+  },
+  "wawa|wd1|careers": {
+    "company": "Wawa",
+    "datacenter": "wd1",
+    "site": "careers",
+    "tenant": "wawa"
+  },
+  "wellington|wd5|campus": {
+    "company": "Wellington Management",
+    "datacenter": "wd5",
+    "site": "Campus",
+    "tenant": "wellington"
+  },
+  "wellington|wd5|external": {
+    "company": "Wellington Management",
+    "datacenter": "wd5",
+    "site": "external",
+    "tenant": "wellington"
+  },
+  "wexinc|wd5|wexinc": {
+    "company": "Wex",
+    "datacenter": "wd5",
+    "site": "WEXInc",
+    "tenant": "wexinc"
+  },
+  "wf|wd1|wellsfargojobs": {
+    "company": "Wf",
+    "datacenter": "wd1",
+    "site": "wellsfargojobs",
+    "tenant": "wf"
+  },
+  "woodward|wd5|woodward": {
+    "company": "Woodward Governor",
+    "datacenter": "wd5",
+    "site": "woodward",
+    "tenant": "woodward"
+  },
+  "workday|wd5|workday": {
+    "company": "Workday",
+    "datacenter": "wd5",
+    "site": "Workday",
+    "tenant": "workday"
+  },
+  "workday|wd5|workday_early_career": {
+    "company": "Workday",
+    "datacenter": "wd5",
+    "site": "Workday_Early_Career",
+    "tenant": "workday"
+  },
+  "workiva|wd503|careers": {
+    "company": "Workiva",
+    "datacenter": "wd503",
+    "site": "careers",
+    "tenant": "workiva"
+  },
+  "xboxgaming|wd1|blizzard_external_careers": {
+    "company": "Blizzard Entertainment",
+    "datacenter": "wd1",
+    "site": "Blizzard_External_Careers",
+    "tenant": "xboxgaming"
+  },
+  "xcelenergy|wd1|external": {
+    "company": "Xcel Energy",
+    "datacenter": "wd1",
+    "site": "External",
+    "tenant": "xcelenergy"
+  },
+  "zebra|wd501|zebra_careers": {
+    "company": "zebra",
+    "datacenter": "wd501",
+    "site": "zebra_careers",
+    "tenant": "zebra"
+  },
+  "zillow|wd5|zillow_group_external": {
+    "company": "Zillow",
+    "datacenter": "wd5",
+    "site": "Zillow_Group_External",
+    "tenant": "zillow"
+  }
+}

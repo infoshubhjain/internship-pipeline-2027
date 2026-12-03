@@ -1,4 +1,41 @@
-*.aux
-*.log
-qu**/preview.png
+# Python
 __pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# LaTeX
+*.aux
+qu**/preview.png
+
+# Env & secrets
+.env
+.ENV
+.secrets.json
+token.json
+credentials.json
+
+# Runtime artifacts
+backups/
+last_check.txt
+*.db
+*.sha256
+.ats_cache.json
+new_listings.json
+internship_tracker.db
+.wayup-chrome/
+.application-resumes/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.log

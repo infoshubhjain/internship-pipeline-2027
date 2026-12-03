@@ -1,0 +1,1417 @@
+{
+  "ashby:Commure": {
+    "company": "Commure",
+    "discovered_on": "2026-09-12",
+    "jobs_at_discovery": 83
+  },
+  "ashby:Etched": {
+    "company": "Etched",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 105
+  },
+  "ashby:NorthwoodSpace": {
+    "company": "Northwood Space",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 84
+  },
+  "ashby:Perchwell": {
+    "company": "Perchwell",
+    "discovered_on": "2026-09-30",
+    "jobs_at_discovery": 5
+  },
+  "ashby:Perplexity": {
+    "company": "Perplexity",
+    "discovered_on": "2026-11-08",
+    "jobs_at_discovery": 137
+  },
+  "ashby:Sierra": {
+    "company": "Sierra",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 210
+  },
+  "ashby:Strava": {
+    "company": "Strava",
+    "discovered_on": "2026-11-24",
+    "jobs_at_discovery": 28
+  },
+  "ashby:Superhuman%20Platform%20Inc": {
+    "company": "Superhuman",
+    "discovered_on": "2026-09-15",
+    "jobs_at_discovery": 68
+  },
+  "ashby:Talos-Trading": {
+    "company": "Talos",
+    "discovered_on": "2026-09-09",
+    "jobs_at_discovery": 17
+  },
+  "ashby:abridge": {
+    "company": "Abridge",
+    "discovered_on": "2026-10-16",
+    "jobs_at_discovery": 43
+  },
+  "ashby:allen-control-systems": {
+    "company": "Allen Control Systems",
+    "discovered_on": "2026-10-24",
+    "jobs_at_discovery": 30
+  },
+  "ashby:amplify": {
+    "company": "Amplify",
+    "discovered_on": "2026-10-20",
+    "jobs_at_discovery": 36
+  },
+  "ashby:antares": {
+    "company": "Antares",
+    "discovered_on": "2026-09-17",
+    "jobs_at_discovery": 82
+  },
+  "ashby:apex-technology-inc": {
+    "company": "Apex",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 105
+  },
+  "ashby:armadin": {
+    "company": "Armadin",
+    "discovered_on": "2026-10-14",
+    "jobs_at_discovery": 23
+  },
+  "ashby:assorthealth": {
+    "company": "Assort Health",
+    "discovered_on": "2026-10-17",
+    "jobs_at_discovery": 35
+  },
+  "ashby:aurora-operations-inc": {
+    "company": "Aurora Innovation",
+    "discovered_on": "2026-10-27",
+    "jobs_at_discovery": 107
+  },
+  "ashby:bedrock-robotics": {
+    "company": "Bedrock Robotics Inc",
+    "discovered_on": "2026-09-11",
+    "jobs_at_discovery": 39
+  },
+  "ashby:benchling": {
+    "company": "Benchling",
+    "discovered_on": "2026-11-23",
+    "jobs_at_discovery": 61
+  },
+  "ashby:brainco": {
+    "company": "Brain Co.",
+    "discovered_on": "2026-10-31",
+    "jobs_at_discovery": 49
+  },
+  "ashby:category-labs": {
+    "company": "Category Labs",
+    "discovered_on": "2026-11-07",
+    "jobs_at_discovery": 1
+  },
+  "ashby:circleback": {
+    "company": "Circleback",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 11
+  },
+  "ashby:clera": {
+    "company": "Clera",
+    "discovered_on": "2026-10-19",
+    "jobs_at_discovery": 293
+  },
+  "ashby:commure": {
+    "company": "Commure",
+    "discovered_on": "2026-09-12",
+    "jobs_at_discovery": 83
+  },
+  "ashby:composio": {
+    "company": "Composio",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 30
+  },
+  "ashby:crusoe": {
+    "company": "Crusoe",
+    "discovered_on": "2026-10-22",
+    "jobs_at_discovery": 345
+  },
+  "ashby:cyvl": {
+    "company": "Cyvl",
+    "discovered_on": "2026-09-16",
+    "jobs_at_discovery": 9
+  },
+  "ashby:dandy": {
+    "company": "Dandy",
+    "discovered_on": "2026-10-01",
+    "jobs_at_discovery": 75
+  },
+  "ashby:deepgram": {
+    "company": "Deepgram",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 92
+  },
+  "ashby:drivewealth": {
+    "company": "DriveWealth",
+    "discovered_on": "2026-10-28",
+    "jobs_at_discovery": 25
+  },
+  "ashby:ellipsislabs": {
+    "company": "Ellipsis Labs",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 13
+  },
+  "ashby:ether.fi": {
+    "company": "Ether.fi",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 13
+  },
+  "ashby:exa": {
+    "company": "Exa",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 55
+  },
+  "ashby:f40d14d9-07f4-403d-802b-37453deccf0a": {
+    "company": "Klaviyo",
+    "discovered_on": "2026-11-10",
+    "jobs_at_discovery": 151
+  },
+  "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a": {
+    "company": "Shield AI",
+    "discovered_on": "2026-10-28",
+    "jobs_at_discovery": 684
+  },
+  "ashby:first-resonance": {
+    "company": "First Resonance",
+    "discovered_on": "2026-11-23",
+    "jobs_at_discovery": 18
+  },
+  "ashby:flint": {
+    "company": "Flint",
+    "discovered_on": "2026-09-26",
+    "jobs_at_discovery": 6
+  },
+  "ashby:formulary": {
+    "company": "Formulary Financial",
+    "discovered_on": "2026-11-11",
+    "jobs_at_discovery": 7
+  },
+  "ashby:gearset": {
+    "company": "Gearset",
+    "discovered_on": "2026-10-31",
+    "jobs_at_discovery": 12
+  },
+  "ashby:gecko-robotics": {
+    "company": "Gecko Robotics",
+    "discovered_on": "2026-09-17",
+    "jobs_at_discovery": 23
+  },
+  "ashby:genesis-molecular-ai": {
+    "company": "Genesis Molecular AI",
+    "discovered_on": "2026-09-25",
+    "jobs_at_discovery": 13
+  },
+  "ashby:geniusai": {
+    "company": "Genius AI",
+    "discovered_on": "2026-10-30",
+    "jobs_at_discovery": 18
+  },
+  "ashby:goodlord": {
+    "company": "Goodlord",
+    "discovered_on": "2026-10-13",
+    "jobs_at_discovery": 11
+  },
+  "ashby:grow-therapy": {
+    "company": "Grow Therapy",
+    "discovered_on": "2026-09-23",
+    "jobs_at_discovery": 31
+  },
+  "ashby:hadrian-automation": {
+    "company": "Hadrian",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 148
+  },
+  "ashby:heliux": {
+    "company": "Heliux",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 12
+  },
+  "ashby:heron-power": {
+    "company": "Heron Power",
+    "discovered_on": "2026-10-21",
+    "jobs_at_discovery": 51
+  },
+  "ashby:hiya": {
+    "company": "Hiya",
+    "discovered_on": "2026-10-27",
+    "jobs_at_discovery": 27
+  },
+  "ashby:homebase": {
+    "company": "Homebase",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 21
+  },
+  "ashby:hypercubic": {
+    "company": "Hypercubic",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 2
+  },
+  "ashby:ibotta": {
+    "company": "ibotta",
+    "discovered_on": "2026-09-12",
+    "jobs_at_discovery": 49
+  },
+  "ashby:illumio": {
+    "company": "Illumio",
+    "discovered_on": "2026-10-21",
+    "jobs_at_discovery": 66
+  },
+  "ashby:incident": {
+    "company": "incident.io",
+    "discovered_on": "2026-09-08",
+    "jobs_at_discovery": 24
+  },
+  "ashby:instil": {
+    "company": "Instil Software Ltd",
+    "discovered_on": "2026-11-16",
+    "jobs_at_discovery": 3
+  },
+  "ashby:integrate": {
+    "company": "Integrate",
+    "discovered_on": "2026-10-21",
+    "jobs_at_discovery": 7
+  },
+  "ashby:kastle": {
+    "company": "Kastle",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 13
+  },
+  "ashby:kira": {
+    "company": "Kira",
+    "discovered_on": "2026-11-19",
+    "jobs_at_discovery": 14
+  },
+  "ashby:linkup": {
+    "company": "Linkup",
+    "discovered_on": "2026-10-24",
+    "jobs_at_discovery": 12
+  },
+  "ashby:megazone": {
+    "company": "Megazone Cloud US",
+    "discovered_on": "2026-09-12",
+    "jobs_at_discovery": 18
+  },
+  "ashby:melius": {
+    "company": "Melius",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 8
+  },
+  "ashby:metalenz": {
+    "company": "Metalenz",
+    "discovered_on": "2026-10-22",
+    "jobs_at_discovery": 1
+  },
+  "ashby:metamorphic": {
+    "company": "Metamorphic",
+    "discovered_on": "2026-10-22",
+    "jobs_at_discovery": 5
+  },
+  "ashby:netic": {
+    "company": "Cybernetic Labs",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 30
+  },
+  "ashby:niantic-spatial": {
+    "company": "Niantic Spatial",
+    "discovered_on": "2026-10-07",
+    "jobs_at_discovery": 18
+  },
+  "ashby:northwoodspace": {
+    "company": "Northwood Space",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 84
+  },
+  "ashby:olix": {
+    "company": "OLIX",
+    "discovered_on": "2026-10-30",
+    "jobs_at_discovery": 21
+  },
+  "ashby:oneapp": {
+    "company": "ONE Finance",
+    "discovered_on": "2026-09-09",
+    "jobs_at_discovery": 43
+  },
+  "ashby:openart": {
+    "company": "OpenArt AI",
+    "discovered_on": "2026-10-22",
+    "jobs_at_discovery": 27
+  },
+  "ashby:opengov": {
+    "company": "OpenGov",
+    "discovered_on": "2026-09-15",
+    "jobs_at_discovery": 71
+  },
+  "ashby:patreon": {
+    "company": "Patreon",
+    "discovered_on": "2026-10-20",
+    "jobs_at_discovery": 16
+  },
+  "ashby:persona": {
+    "company": "Persona",
+    "discovered_on": "2026-09-17",
+    "jobs_at_discovery": 17
+  },
+  "ashby:persona.ai": {
+    "company": "Persona AI",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 29
+  },
+  "ashby:poshmark": {
+    "company": "Poshmark",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 29
+  },
+  "ashby:primer": {
+    "company": "Primer",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 24
+  },
+  "ashby:pylon-labs": {
+    "company": "Pylon",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 20
+  },
+  "ashby:quadrillion-labs": {
+    "company": "Quadrillion",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 8
+  },
+  "ashby:qumulo": {
+    "company": "Qumulo",
+    "discovered_on": "2026-09-24",
+    "jobs_at_discovery": 22
+  },
+  "ashby:red-gate": {
+    "company": "Redgate",
+    "discovered_on": "2026-10-21",
+    "jobs_at_discovery": 11
+  },
+  "ashby:regent": {
+    "company": "REGENT",
+    "discovered_on": "2026-11-10",
+    "jobs_at_discovery": 50
+  },
+  "ashby:reliable-robotics": {
+    "company": "Reliable Robotics Corporation",
+    "discovered_on": "2026-11-14",
+    "jobs_at_discovery": 76
+  },
+  "ashby:revel": {
+    "company": "Revel",
+    "discovered_on": "2026-09-09",
+    "jobs_at_discovery": 25
+  },
+  "ashby:rhoda-ai": {
+    "company": "Rhoda AI",
+    "discovered_on": "2026-10-22",
+    "jobs_at_discovery": 45
+  },
+  "ashby:rivianvw.tech": {
+    "company": "Rivian and Volkswagen Group Technologies",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 123
+  },
+  "ashby:saronic": {
+    "company": "Saronic Technologies",
+    "discovered_on": "2026-09-10",
+    "jobs_at_discovery": 201
+  },
+  "ashby:scout-ai": {
+    "company": "Scout AI",
+    "discovered_on": "2026-10-24",
+    "jobs_at_discovery": 25
+  },
+  "ashby:semgrep": {
+    "company": "Semgrep",
+    "discovered_on": "2026-09-09",
+    "jobs_at_discovery": 9
+  },
+  "ashby:shield": {
+    "company": "Shield AI",
+    "discovered_on": "2026-11-11",
+    "jobs_at_discovery": 707
+  },
+  "ashby:skydio": {
+    "company": "Skydio",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 132
+  },
+  "ashby:snowflake": {
+    "company": "Snowflake",
+    "discovered_on": "2026-09-25",
+    "jobs_at_discovery": 352
+  },
+  "ashby:standinsurance": {
+    "company": "Stand Insurance",
+    "discovered_on": "2026-12-02",
+    "jobs_at_discovery": 17
+  },
+  "ashby:steel": {
+    "company": "Steel",
+    "discovered_on": "2026-10-21",
+    "jobs_at_discovery": 3
+  },
+  "ashby:swarmaero": {
+    "company": "Swarm Aero",
+    "discovered_on": "2026-09-12",
+    "jobs_at_discovery": 25
+  },
+  "ashby:telus-digital": {
+    "company": "TELUS Digital",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 88
+  },
+  "ashby:tessera-labs": {
+    "company": "Tessera Labs",
+    "discovered_on": "2026-10-15",
+    "jobs_at_discovery": 22
+  },
+  "ashby:the-exploration-company": {
+    "company": "The Exploration Company",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 100
+  },
+  "ashby:tracelabs": {
+    "company": "Trace Labs",
+    "discovered_on": "2026-10-24",
+    "jobs_at_discovery": 4
+  },
+  "ashby:trainline": {
+    "company": "Trainline",
+    "discovered_on": "2026-11-19",
+    "jobs_at_discovery": 37
+  },
+  "ashby:uipath": {
+    "company": "UiPath",
+    "discovered_on": "2026-11-10",
+    "jobs_at_discovery": 101
+  },
+  "ashby:veeda-ai": {
+    "company": "Veeda AI",
+    "discovered_on": "2026-10-24",
+    "jobs_at_discovery": 8
+  },
+  "ashby:vital-lyfe": {
+    "company": "Vital Lyfe",
+    "discovered_on": "2026-09-23",
+    "jobs_at_discovery": 11
+  },
+  "ashby:voleon": {
+    "company": "The Voleon Group",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 57
+  },
+  "ashby:walrusfi": {
+    "company": "Walrus",
+    "discovered_on": "2026-10-22",
+    "jobs_at_discovery": 3
+  },
+  "ashby:withpace": {
+    "company": "Pace",
+    "discovered_on": "2026-09-15",
+    "jobs_at_discovery": 22
+  },
+  "ashby:zip": {
+    "company": "Zip",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 122
+  },
+  "greenhouse:addepar1": {
+    "company": "Addepar",
+    "discovered_on": "2026-11-11",
+    "jobs_at_discovery": 116
+  },
+  "greenhouse:advancedspace": {
+    "company": "Advanced Space",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 17
+  },
+  "greenhouse:aidashinc": {
+    "company": "AiDASH",
+    "discovered_on": "2026-10-24",
+    "jobs_at_discovery": 17
+  },
+  "greenhouse:amca": {
+    "company": "Amca",
+    "discovered_on": "2026-09-30",
+    "jobs_at_discovery": 46
+  },
+  "greenhouse:amperesand": {
+    "company": "Amperesand",
+    "discovered_on": "2026-10-18",
+    "jobs_at_discovery": 58
+  },
+  "greenhouse:andurilindustries": {
+    "company": "Anduril",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 2211
+  },
+  "greenhouse:aperaaiinc": {
+    "company": "Apera AI",
+    "discovered_on": "2026-09-16",
+    "jobs_at_discovery": 8
+  },
+  "greenhouse:appian": {
+    "company": "Appian",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 155
+  },
+  "greenhouse:aquaticcapitalmanagement": {
+    "company": "Aquatic",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 8
+  },
+  "greenhouse:arcboatcompany": {
+    "company": "Arc",
+    "discovered_on": "2026-10-03",
+    "jobs_at_discovery": 40
+  },
+  "greenhouse:arcesiumllc": {
+    "company": "Arcesium",
+    "discovered_on": "2026-10-24",
+    "jobs_at_discovery": 51
+  },
+  "greenhouse:astranis": {
+    "company": "Astranis",
+    "discovered_on": "2026-09-23",
+    "jobs_at_discovery": 129
+  },
+  "greenhouse:axontalentcommunity": {
+    "company": "Axon",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 6
+  },
+  "greenhouse:bandwidth": {
+    "company": "Bandwidth",
+    "discovered_on": "2026-11-25",
+    "jobs_at_discovery": 30
+  },
+  "greenhouse:botauto": {
+    "company": "Bot Auto",
+    "discovered_on": "2026-09-19",
+    "jobs_at_discovery": 19
+  },
+  "greenhouse:bti36021": {
+    "company": "BTI360",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 13
+  },
+  "greenhouse:c3ascend": {
+    "company": "C 3 Ascend",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 2
+  },
+  "greenhouse:cambridgeconsultantslimited": {
+    "company": "Cambridge Consultants",
+    "discovered_on": "2026-10-31",
+    "jobs_at_discovery": 88
+  },
+  "greenhouse:capitaltg": {
+    "company": "Capital Technology Group",
+    "discovered_on": "2026-11-30",
+    "jobs_at_discovery": 17
+  },
+  "greenhouse:capstoneinvestmentadvisors": {
+    "company": "Capstone Investment Advisors",
+    "discovered_on": "2026-10-10",
+    "jobs_at_discovery": 15
+  },
+  "greenhouse:cartesiansystems": {
+    "company": "Cartesian Systems",
+    "discovered_on": "2026-09-17",
+    "jobs_at_discovery": 10
+  },
+  "greenhouse:chaosindustries": {
+    "company": "CHAOS Industries",
+    "discovered_on": "2026-09-09",
+    "jobs_at_discovery": 145
+  },
+  "greenhouse:chicagotradingcampus": {
+    "company": "Chicago Trading Company",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 8
+  },
+  "greenhouse:compeerfinancial": {
+    "company": "Compeer Financial",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 58
+  },
+  "greenhouse:courierhealth": {
+    "company": "Courier Health",
+    "discovered_on": "2026-10-07",
+    "jobs_at_discovery": 17
+  },
+  "greenhouse:cssmerge": {
+    "company": "Atoms",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 255
+  },
+  "greenhouse:ctccampusboard": {
+    "company": "Chicago Trading Company",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 6
+  },
+  "greenhouse:deeplocal": {
+    "company": "Deeplocal",
+    "discovered_on": "2026-11-07",
+    "jobs_at_discovery": 4
+  },
+  "greenhouse:deliveroo": {
+    "company": "Deliveroo",
+    "discovered_on": "2026-11-20",
+    "jobs_at_discovery": 191
+  },
+  "greenhouse:devtechnology": {
+    "company": "Dev Technology",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 24
+  },
+  "greenhouse:doordashcanada": {
+    "company": "DoorDash",
+    "discovered_on": "2026-09-15",
+    "jobs_at_discovery": 36
+  },
+  "greenhouse:doordashusa": {
+    "company": "DoorDash USA",
+    "discovered_on": "2026-09-15",
+    "jobs_at_discovery": 455
+  },
+  "greenhouse:drivewealth": {
+    "company": "DriveWealth",
+    "discovered_on": "2026-10-21",
+    "jobs_at_discovery": 22
+  },
+  "greenhouse:drwuniversityjobs": {
+    "company": "DRW - University Jobs",
+    "discovered_on": "2026-09-25",
+    "jobs_at_discovery": 2
+  },
+  "greenhouse:duolingounirecruitment": {
+    "company": "Duolingo",
+    "discovered_on": "2026-09-16",
+    "jobs_at_discovery": 3
+  },
+  "greenhouse:dvtrading": {
+    "company": "DV Group",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 57
+  },
+  "greenhouse:ecjobb": {
+    "company": "CarGurus",
+    "discovered_on": "2026-11-24",
+    "jobs_at_discovery": 17
+  },
+  "greenhouse:enfos": {
+    "company": "ENFOS",
+    "discovered_on": "2026-11-25",
+    "jobs_at_discovery": 5
+  },
+  "greenhouse:engelhart": {
+    "company": "Engelhart",
+    "discovered_on": "2026-12-02",
+    "jobs_at_discovery": 10
+  },
+  "greenhouse:enova": {
+    "company": "Enova International",
+    "discovered_on": "2026-09-30",
+    "jobs_at_discovery": 30
+  },
+  "greenhouse:eulerity": {
+    "company": "Eulerity",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 17
+  },
+  "greenhouse:familyoffice": {
+    "company": "Soros Fund Management",
+    "discovered_on": "2026-11-17",
+    "jobs_at_discovery": 8
+  },
+  "greenhouse:farmersmutualhailinsurancecompany": {
+    "company": "Farmers Mutual Hail",
+    "discovered_on": "2026-10-31",
+    "jobs_at_discovery": 23
+  },
+  "greenhouse:figureai": {
+    "company": "Figure",
+    "discovered_on": "2026-10-17",
+    "jobs_at_discovery": 100
+  },
+  "greenhouse:fiveringsllc": {
+    "company": "Five Rings",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 16
+  },
+  "greenhouse:freeformfuturecorp": {
+    "company": "Freeform",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 74
+  },
+  "greenhouse:galaxydigitalservices": {
+    "company": "Galaxy",
+    "discovered_on": "2026-11-19",
+    "jobs_at_discovery": 55
+  },
+  "greenhouse:gallup": {
+    "company": "Gallup",
+    "discovered_on": "2026-09-09",
+    "jobs_at_discovery": 55
+  },
+  "greenhouse:gardacp": {
+    "company": "Garda Capital Partners",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 16
+  },
+  "greenhouse:gcmgrosvenor": {
+    "company": "GCM Grosvenor",
+    "discovered_on": "2026-10-10",
+    "jobs_at_discovery": 16
+  },
+  "greenhouse:generalmatter": {
+    "company": "General Matter",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 127
+  },
+  "greenhouse:genevatrading": {
+    "company": "Geneva Trading",
+    "discovered_on": "2026-09-18",
+    "jobs_at_discovery": 11
+  },
+  "greenhouse:gitai": {
+    "company": "GITAI",
+    "discovered_on": "2026-09-30",
+    "jobs_at_discovery": 17
+  },
+  "greenhouse:gleanwork": {
+    "company": "Glean",
+    "discovered_on": "2026-10-02",
+    "jobs_at_discovery": 130
+  },
+  "greenhouse:graphcore-early-careers": {
+    "company": "Graphcore",
+    "discovered_on": "2026-10-29",
+    "jobs_at_discovery": 30
+  },
+  "greenhouse:gravitonresearchcapital": {
+    "company": "Graviton",
+    "discovered_on": "2026-10-21",
+    "jobs_at_discovery": 24
+  },
+  "greenhouse:gusto": {
+    "company": "Gusto, Inc.",
+    "discovered_on": "2026-12-02",
+    "jobs_at_discovery": 81
+  },
+  "greenhouse:hivefinancialsystems": {
+    "company": "Hive Financial Systems",
+    "discovered_on": "2026-10-27",
+    "jobs_at_discovery": 5
+  },
+  "greenhouse:horizonindustrieslimited": {
+    "company": "Horizon Industries",
+    "discovered_on": "2026-10-21",
+    "jobs_at_discovery": 36
+  },
+  "greenhouse:hpiq": {
+    "company": "HP IQ",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 33
+  },
+  "greenhouse:hudl": {
+    "company": "Hudl",
+    "discovered_on": "2026-09-11",
+    "jobs_at_discovery": 31
+  },
+  "greenhouse:hyannisportresearch": {
+    "company": "HPR",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 10
+  },
+  "greenhouse:icapitalnetwork": {
+    "company": "iCapital Network",
+    "discovered_on": "2026-11-24",
+    "jobs_at_discovery": 236
+  },
+  "greenhouse:iconiqhandshake": {
+    "company": "ICONIQ Capital",
+    "discovered_on": "2026-11-27",
+    "jobs_at_discovery": 10
+  },
+  "greenhouse:idmeuniversityrecruiting": {
+    "company": "ID.me University Recruiting",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 2
+  },
+  "greenhouse:insomniac": {
+    "company": "Insomniac Games",
+    "discovered_on": "2026-10-22",
+    "jobs_at_discovery": 26
+  },
+  "greenhouse:internshiplist2000": {
+    "company": "Internship List",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 31
+  },
+  "greenhouse:inversionspace": {
+    "company": "Inversion",
+    "discovered_on": "2026-10-16",
+    "jobs_at_discovery": 88
+  },
+  "greenhouse:k2spacecorporation": {
+    "company": "K2 Space",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 218
+  },
+  "greenhouse:kensingtontours": {
+    "company": "Kensington",
+    "discovered_on": "2026-10-18",
+    "jobs_at_discovery": 25
+  },
+  "greenhouse:khanacademy": {
+    "company": "Khan Academy",
+    "discovered_on": "2026-10-06",
+    "jobs_at_discovery": 8
+  },
+  "greenhouse:klaviyocampus": {
+    "company": "Klaviyo",
+    "discovered_on": "2026-09-13",
+    "jobs_at_discovery": 3
+  },
+  "greenhouse:knowbe4": {
+    "company": "KnowBe4",
+    "discovered_on": "2026-11-03",
+    "jobs_at_discovery": 59
+  },
+  "greenhouse:legendcareers": {
+    "company": "Legend Biotech",
+    "discovered_on": "2026-10-21",
+    "jobs_at_discovery": 79
+  },
+  "greenhouse:lightmatter": {
+    "company": "Lightmatter",
+    "discovered_on": "2026-11-12",
+    "jobs_at_discovery": 65
+  },
+  "greenhouse:lumbermens": {
+    "company": "Lumbermen's",
+    "discovered_on": "2026-11-06",
+    "jobs_at_discovery": 27
+  },
+  "greenhouse:mavensecuritiesholdingltd": {
+    "company": "Maven Securities",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 44
+  },
+  "greenhouse:mercury": {
+    "company": "Mercury",
+    "discovered_on": "2026-09-21",
+    "jobs_at_discovery": 65
+  },
+  "greenhouse:moloco": {
+    "company": "Moloco",
+    "discovered_on": "2026-12-02",
+    "jobs_at_discovery": 52
+  },
+  "greenhouse:muonspace": {
+    "company": "Muon Space",
+    "discovered_on": "2026-09-30",
+    "jobs_at_discovery": 129
+  },
+  "greenhouse:nationallifeinsurancecompany": {
+    "company": "National Life",
+    "discovered_on": "2026-09-15",
+    "jobs_at_discovery": 83
+  },
+  "greenhouse:ncinoearlytalent": {
+    "company": "Ncino",
+    "discovered_on": "2026-10-30",
+    "jobs_at_discovery": 1
+  },
+  "greenhouse:nerostechnologies": {
+    "company": "Neros Technologies",
+    "discovered_on": "2026-11-22",
+    "jobs_at_discovery": 114
+  },
+  "greenhouse:neuralink": {
+    "company": "Neuralink",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 78
+  },
+  "greenhouse:nex": {
+    "company": "Nex",
+    "discovered_on": "2026-11-04",
+    "jobs_at_discovery": 60
+  },
+  "greenhouse:nisc": {
+    "company": "National Information Solutions Cooperative",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 29
+  },
+  "greenhouse:northmarq": {
+    "company": "Northmarq",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 31
+  },
+  "greenhouse:oneethos": {
+    "company": "OneEthos",
+    "discovered_on": "2026-10-30",
+    "jobs_at_discovery": 4
+  },
+  "greenhouse:opensesame": {
+    "company": "OpenSesame",
+    "discovered_on": "2026-10-24",
+    "jobs_at_discovery": 22
+  },
+  "greenhouse:optiverprivate": {
+    "company": "Optiver Private Jobs",
+    "discovered_on": "2026-09-23",
+    "jobs_at_discovery": 11
+  },
+  "greenhouse:pacificfusion": {
+    "company": "Pacific Fusion",
+    "discovered_on": "2026-09-10",
+    "jobs_at_discovery": 37
+  },
+  "greenhouse:paretocaptiveservicesllc": {
+    "company": "ParetoHealth",
+    "discovered_on": "2026-11-02",
+    "jobs_at_discovery": 37
+  },
+  "greenhouse:pdtpartners": {
+    "company": "PDT Partners",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 9
+  },
+  "greenhouse:perpay": {
+    "company": "Perpay",
+    "discovered_on": "2026-09-21",
+    "jobs_at_discovery": 18
+  },
+  "greenhouse:point72": {
+    "company": "Cubist Systematic Strategies",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 231
+  },
+  "greenhouse:pretiuminternships2027": {
+    "company": "Pretium",
+    "discovered_on": "2026-10-31",
+    "jobs_at_discovery": 11
+  },
+  "greenhouse:purestorage": {
+    "company": "Everpure",
+    "discovered_on": "2026-10-07",
+    "jobs_at_discovery": 353
+  },
+  "greenhouse:quberesearchandtechnologies": {
+    "company": "Qube Research & Technologies",
+    "discovered_on": "2026-10-30",
+    "jobs_at_discovery": 195
+  },
+  "greenhouse:radixuniversity": {
+    "company": "Radix Trading",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 8
+  },
+  "greenhouse:raft": {
+    "company": "Raft Company Website",
+    "discovered_on": "2026-11-06",
+    "jobs_at_discovery": 30
+  },
+  "greenhouse:relaypro": {
+    "company": "Relay",
+    "discovered_on": "2026-09-17",
+    "jobs_at_discovery": 32
+  },
+  "greenhouse:rfsmart": {
+    "company": "RF-SMART",
+    "discovered_on": "2026-09-09",
+    "jobs_at_discovery": 19
+  },
+  "greenhouse:riotgamesup": {
+    "company": "Riot Games",
+    "discovered_on": "2026-10-02",
+    "jobs_at_discovery": 1
+  },
+  "greenhouse:rocketlab": {
+    "company": "Rocket Lab Corporation",
+    "discovered_on": "2026-09-10",
+    "jobs_at_discovery": 472
+  },
+  "greenhouse:rothesaygraduates": {
+    "company": "Rothesay",
+    "discovered_on": "2026-10-20",
+    "jobs_at_discovery": 6
+  },
+  "greenhouse:ruggedrobotics": {
+    "company": "Rugged Robotics",
+    "discovered_on": "2026-10-09",
+    "jobs_at_discovery": 4
+  },
+  "greenhouse:sage49": {
+    "company": "Sage",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 7
+  },
+  "greenhouse:schonfeld": {
+    "company": "Schonfeld",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 67
+  },
+  "greenhouse:scm": {
+    "company": "Stevens Capital Management",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 29
+  },
+  "greenhouse:scoutmotors": {
+    "company": "Scout Motors",
+    "discovered_on": "2026-11-10",
+    "jobs_at_discovery": 206
+  },
+  "greenhouse:scoutspace": {
+    "company": "Scout Space",
+    "discovered_on": "2026-11-20",
+    "jobs_at_discovery": 16
+  },
+  "greenhouse:sharkninjaoperatingllc": {
+    "company": "SharkNinja",
+    "discovered_on": "2026-11-24",
+    "jobs_at_discovery": 164
+  },
+  "greenhouse:sigmacomputing": {
+    "company": "Sigma Computing",
+    "discovered_on": "2026-10-07",
+    "jobs_at_discovery": 73
+  },
+  "greenhouse:signifyd95": {
+    "company": "Signifyd",
+    "discovered_on": "2026-10-06",
+    "jobs_at_discovery": 14
+  },
+  "greenhouse:singlestore": {
+    "company": "SingleStore",
+    "discovered_on": "2026-09-23",
+    "jobs_at_discovery": 43
+  },
+  "greenhouse:skhynixmemorysolutionsamericainc": {
+    "company": "SK Hynix Memory Solution",
+    "discovered_on": "2026-10-24",
+    "jobs_at_discovery": 31
+  },
+  "greenhouse:solutions": {
+    "company": "Cadence Solutions",
+    "discovered_on": "2026-10-06",
+    "jobs_at_discovery": 15
+  },
+  "greenhouse:spacex": {
+    "company": "SpaceX",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 2335
+  },
+  "greenhouse:stateaffairs": {
+    "company": "State Affairs",
+    "discovered_on": "2026-10-14",
+    "jobs_at_discovery": 9
+  },
+  "greenhouse:stokespacetechnologies": {
+    "company": "Stoke Space",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 69
+  },
+  "greenhouse:studentinternships": {
+    "company": "ISO New England",
+    "discovered_on": "2026-11-24",
+    "jobs_at_discovery": 15
+  },
+  "greenhouse:studentprogram": {
+    "company": "Esri",
+    "discovered_on": "2026-11-24",
+    "jobs_at_discovery": 27
+  },
+  "greenhouse:syskahennessy": {
+    "company": "Syska Hennessy Group",
+    "discovered_on": "2026-09-09",
+    "jobs_at_discovery": 164
+  },
+  "greenhouse:systemstechnologyresearch": {
+    "company": "STR",
+    "discovered_on": "2026-10-24",
+    "jobs_at_discovery": 140
+  },
+  "greenhouse:tanium": {
+    "company": "Tanium",
+    "discovered_on": "2026-09-11",
+    "jobs_at_discovery": 48
+  },
+  "greenhouse:tenet3": {
+    "company": "Tenet3",
+    "discovered_on": "2026-10-10",
+    "jobs_at_discovery": 7
+  },
+  "greenhouse:tensordyne": {
+    "company": "Tensordyne",
+    "discovered_on": "2026-12-02",
+    "jobs_at_discovery": 27
+  },
+  "greenhouse:tenstorrentuniversity": {
+    "company": "Tenstorrent",
+    "discovered_on": "2026-10-24",
+    "jobs_at_discovery": 12
+  },
+  "greenhouse:testnisc": {
+    "company": "National Information Solutions Cooperative",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 22
+  },
+  "greenhouse:thenewyorktimes": {
+    "company": "The New York Times",
+    "discovered_on": "2026-11-07",
+    "jobs_at_discovery": 170
+  },
+  "greenhouse:thenuclearcompany": {
+    "company": "The Nuclear Company",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 80
+  },
+  "greenhouse:thetradedesk": {
+    "company": "The Trade Desk",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 167
+  },
+  "greenhouse:togetherai": {
+    "company": "Together AI",
+    "discovered_on": "2026-09-19",
+    "jobs_at_discovery": 78
+  },
+  "greenhouse:towerresearchcapital": {
+    "company": "Tower Research Capital",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 85
+  },
+  "greenhouse:trace3": {
+    "company": "Trace3",
+    "discovered_on": "2026-10-22",
+    "jobs_at_discovery": 87
+  },
+  "greenhouse:twitch": {
+    "company": "Twitch",
+    "discovered_on": "2026-10-24",
+    "jobs_at_discovery": 58
+  },
+  "greenhouse:uberfreight": {
+    "company": "Uber Freight",
+    "discovered_on": "2026-12-02",
+    "jobs_at_discovery": 83
+  },
+  "greenhouse:vardaspace": {
+    "company": "Varda Space Industries",
+    "discovered_on": "2026-10-01",
+    "jobs_at_discovery": 100
+  },
+  "greenhouse:veeamsoftware": {
+    "company": "Veeam Software",
+    "discovered_on": "2026-09-12",
+    "jobs_at_discovery": 242
+  },
+  "greenhouse:vercel": {
+    "company": "Vercel",
+    "discovered_on": "2026-09-09",
+    "jobs_at_discovery": 87
+  },
+  "greenhouse:verkada": {
+    "company": "Verkada",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 289
+  },
+  "greenhouse:viamrobotics": {
+    "company": "Viam",
+    "discovered_on": "2026-09-09",
+    "jobs_at_discovery": 9
+  },
+  "greenhouse:virtu": {
+    "company": "Virtu Financial",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 49
+  },
+  "greenhouse:visiersolutionsinc": {
+    "company": "Visier Solutions",
+    "discovered_on": "2026-09-11",
+    "jobs_at_discovery": 14
+  },
+  "greenhouse:voloridgeinvestmentmanagement": {
+    "company": "Voloridge Investment Management",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 8
+  },
+  "greenhouse:voyagertechnologiesinc": {
+    "company": "Voyager Technologies, Inc.",
+    "discovered_on": "2026-09-29",
+    "jobs_at_discovery": 191
+  },
+  "greenhouse:walleyecapital-external-students": {
+    "company": "Walleye Capital",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 4
+  },
+  "greenhouse:workshop": {
+    "company": "Workshop",
+    "discovered_on": "2026-09-15",
+    "jobs_at_discovery": 5
+  },
+  "greenhouse:xai": {
+    "company": "SpaceXAI",
+    "discovered_on": "2026-10-03",
+    "jobs_at_discovery": 301
+  },
+  "lever:SimbeRobotics": {
+    "company": "Simbe Robotics",
+    "discovered_on": "2026-10-24",
+    "jobs_at_discovery": 18
+  },
+  "lever:acronaviation": {
+    "company": "Acron Aviation",
+    "discovered_on": "2026-10-18",
+    "jobs_at_discovery": 53
+  },
+  "lever:anavationllc": {
+    "company": "AnaVation",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 59
+  },
+  "lever:belvederetrading": {
+    "company": "Belvedere Trading",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 14
+  },
+  "lever:cfsenergy": {
+    "company": "Commonwealth Fusion Systems",
+    "discovered_on": "2026-10-16",
+    "jobs_at_discovery": 129
+  },
+  "lever:epwealth": {
+    "company": "EP Wealth Advisors",
+    "discovered_on": "2026-11-21",
+    "jobs_at_discovery": 50
+  },
+  "lever:futo-org": {
+    "company": "FUTO",
+    "discovered_on": "2026-10-28",
+    "jobs_at_discovery": 2
+  },
+  "lever:hermeus": {
+    "company": "Hermeus",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 85
+  },
+  "lever:humble-robotics": {
+    "company": "Humble Robotics",
+    "discovered_on": "2026-10-21",
+    "jobs_at_discovery": 24
+  },
+  "lever:immuta": {
+    "company": "Immuta",
+    "discovered_on": "2026-09-10",
+    "jobs_at_discovery": 14
+  },
+  "lever:kepler": {
+    "company": "Kensington",
+    "discovered_on": "2026-10-18",
+    "jobs_at_discovery": 21
+  },
+  "lever:matillion": {
+    "company": "Matillion",
+    "discovered_on": "2026-11-11",
+    "jobs_at_discovery": 19
+  },
+  "lever:multiplylabs": {
+    "company": "Multiply Labs",
+    "discovered_on": "2026-10-24",
+    "jobs_at_discovery": 12
+  },
+  "lever:neighbor": {
+    "company": "Neighbor",
+    "discovered_on": "2026-09-06",
+    "jobs_at_discovery": 7
+  },
+  "lever:parallelwireless": {
+    "company": "Parallel Wireless",
+    "discovered_on": "2026-10-20",
+    "jobs_at_discovery": 49
+  },
+  "lever:patchmypc": {
+    "company": "Patch My PC",
+    "discovered_on": "2026-10-01",
+    "jobs_at_discovery": 8
+  },
+  "lever:pattern": {
+    "company": "Pattern",
+    "discovered_on": "2026-10-24",
+    "jobs_at_discovery": 98
+  },
+  "lever:pivotal": {
+    "company": "Pivotal",
+    "discovered_on": "2026-11-10",
+    "jobs_at_discovery": 36
+  },
+  "lever:questanalytics": {
+    "company": "Quest Analytics",
+    "discovered_on": "2026-11-17",
+    "jobs_at_discovery": 7
+  },
+  "lever:rhombus-systems": {
+    "company": "Rhombus",
+    "discovered_on": "2026-10-14",
+    "jobs_at_discovery": 7
+  },
+  "lever:ro": {
+    "company": "Ro",
+    "discovered_on": "2026-10-03",
+    "jobs_at_discovery": 56
+  },
+  "lever:sep": {
+    "company": "SEP",
+    "discovered_on": "2026-09-15",
+    "jobs_at_discovery": 8
+  },
+  "lever:shieldai": {
+    "company": "Shield AI",
+    "discovered_on": "2026-09-10",
+    "jobs_at_discovery": 484
+  },
+  "lever:solopulseco": {
+    "company": "SoloPulse",
+    "discovered_on": "2026-10-09",
+    "jobs_at_discovery": 10
+  },
+  "lever:tri": {
+    "company": "Toyota Research Institute",
+    "discovered_on": "2026-10-24",
+    "jobs_at_discovery": 11
+  },
+  "lever:veeva": {
+    "company": "Veeva Systems",
+    "discovered_on": "2026-11-26",
+    "jobs_at_discovery": 873
+  },
+  "lever:viget": {
+    "company": "Viget",
+    "discovered_on": "2026-10-09",
+    "jobs_at_discovery": 4
+  },
+  "lever:waabi": {
+    "company": "Waabi",
+    "discovered_on": "2026-10-19",
+    "jobs_at_discovery": 93
+  },
+  "lever:xcimer": {
+    "company": "Xcimer Energy",
+    "discovered_on": "2026-09-12",
+    "jobs_at_discovery": 39
+  },
+  "lever:zoox": {
+    "company": "Zoox",
+    "discovered_on": "2026-10-18",
+    "jobs_at_discovery": 240
+  }
+}
