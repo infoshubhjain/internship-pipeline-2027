@@ -1,6 +1,6 @@
 # Shubh Jain application profile
 
-This directory is for private application preparation. It is not a public portfolio or a source to copy unreviewed claims from.
+This directory is for application preparation. It is not a source to copy unreviewed claims from.
 
 ## Start here
 
@@ -20,4 +20,4 @@ This directory is for private application preparation. It is not a public portfo
 - GitHub: https://github.com/infoshubhjain
 - LinkedIn: https://www.linkedin.com/in/infoshubhjain/
 
-The user's university ID, transcripts, immigration records, application forms, and unrelated people's resumes are deliberately excluded. The repository must remain private while it holds this material.
+The user's university ID, transcripts, immigration records, application forms, and unrelated people's resumes are deliberately excluded. This repository is public, including the CV and resume archive.
