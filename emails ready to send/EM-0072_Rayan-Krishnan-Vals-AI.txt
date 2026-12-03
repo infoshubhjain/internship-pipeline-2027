@@ -1,4 +1,4 @@
-TO: https://linkedin.com/in/rayankrishnan
+TO: contact@vals.ai
 COMPANY: Vals AI
 PERSON: Rayan Krishnan
 TYPE: speculative

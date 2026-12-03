@@ -1,4 +1,4 @@
-TO: https://linkedin.com/in/daniellenton
+TO: hello@unify.ai
 COMPANY: Unify
 PERSON: Daniel Lenton
 TYPE: speculative

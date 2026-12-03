@@ -661,6 +661,34 @@ Congrats on the OpenAI outcome. Promptfoo proving that 350k developers and half 
 I'm a UIUC CS student (Class of 2028) exploring Summer 2027 opportunities. If there's any path into OpenAI's evals or safety engineering as a student, I'd be grateful for a pointer. I'll also apply through formal channels.""",
   "https://www.linkedin.com/posts/ianww_2024-wrapped-for-promptfoo-started-the-activity-7282083813805961216-Fp5y")
 
+# ============ EMAIL-CHANNEL VARIANTS (published inboxes) ============
+e("CT-0067","Sava Trust Company","Nimit Maru","email","founders@savahq.com",
+  "Agentic trust administration and reliable document workflows",
+  """Hi Nimit,
+
+Sava's pitch that trust administration runs on paper, phone calls, and PDFs an engineer would rebuild is a great wedge. My relevant work is Python data pipelines at MegaSVS: migrating 1,000+ HubSpot CRM records into a Supabase-backed CRM with field mappings, validation, and exception reporting. Document-heavy regulated workflows are where that discipline matters most.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Sava consider a student engineer this summer?""",
+  "https://www.linkedin.com/posts/nimit_sava-trust-company-launch-activity-7521223559021498369-nUqz")
+
+e("CT-0084","Unify","Daniel Lenton","email","hello@unify.ai",
+  "Continual learning for agents and eval-driven iteration",
+  """Hi Daniel,
+
+Unify's pivot to continual learning, where every user interaction trains the model driving the agent, is a compelling flywheel. The hard part is knowing whether each update actually helped, which is the eval problem I worked on in GroundWorks at UIUC: perturbation-based agent evaluation, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Unify consider a student engineer this summer?""",
+  "https://www.ycombinator.com/companies/unify")
+
+e("CT-0102","Vals AI","Rayan Krishnan","email","contact@vals.ai",
+  "Independent benchmarks and GroundWorks methodology",
+  """Hi Rayan,
+
+Vals' argument that model benchmarks must be independent and continuously evolving because public ones saturate and get gamed is exactly the problem space my research addresses. GroundWorks at UIUC is a perturbation-based agent evaluation study: 30 operators, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Vals consider a student engineer this summer?""",
+  "https://www.vals.ai/")
+
 # ============ BATCH 3: devtools / agent infra / data / product / security ============
 e("CT-0086","Greptile","Daksh Gupta","linkedin_message","https://linkedin.com/in/dakshg",
   "Codebase context and Mnemostack's retrieval layer",
