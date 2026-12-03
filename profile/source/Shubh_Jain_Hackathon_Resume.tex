@@ -1,0 +1,80 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=0.55in,right=0.55in,top=0.40in,bottom=0.42in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{tgtermes}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=13pt,label=\textbullet,topsep=2pt,itemsep=2pt,parsep=0pt,partopsep=0pt}
+\titleformat{\section}{\normalsize\bfseries}{}{0pt}{}[\vspace{-5pt}\rule{\linewidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2\par}
+\newcommand{\tools}[1]{{\fontsize{9.5}{11}\selectfont\textit{#1}\par}}
+\newcommand{\entrygap}{\vspace{3pt}}
+\begin{document}
+\fontsize{10.5}{12}\selectfont
+\raggedright
+\begin{center}
+{\fontsize{24}{25}\selectfont\textbf{Shubh Jain}}\\[4pt]
++1 (217) 979-5689\enspace|\enspace\href{mailto:shubhj3@illinois.edu}{shubhj3@illinois.edu}\enspace|\enspace Champaign, IL\\[2pt]
+\href{https://www.linkedin.com/in/infoshubhjain/}{LinkedIn}\enspace|\enspace\href{https://github.com/infoshubhjain}{github.com/infoshubhjain}\enspace|\enspace\href{https://infoshubhjain.github.io/}{infoshubhjain.github.io}
+\end{center}
+\vspace{-8pt}
+
+\section*{Education}
+\entry{University of Illinois Urbana-Champaign}{Expected May 2028}
+B.S. Computer Science\enspace|\enspace GPA: 3.83/4.0\enspace|\enspace Dean's List, James Scholar\par
+\textbf{Coursework:} Data Structures \& Algorithms, Systems Design, Probability \& Statistics, Linear Algebra
+
+\section*{Selected Builds}
+\entry{\href{https://meter-three-beta.vercel.app/}{Meter} | LLM Spending Controls}{Aug 2026}
+\tools{Python, FastAPI, asyncio, PostgreSQL, Docker, OpenAI and Anthropic APIs}
+\begin{itemize}
+\item Built an SDK-compatible proxy that reserves budget before forwarding model requests, then records actual usage; implemented request routing and streaming accounting for OpenAI and Anthropic.
+\item Closed a concurrent overspending race with a reservation ledger: a 40-request concurrency test admitted exactly four requests against a four-request budget.
+\item Diagnosed corrupted streaming usage from compressed provider responses and added a real-socket regression test; a load harness sustained approximately 400 requests/sec across 5,000 requests with zero dropped writes.
+\end{itemize}
+\entrygap
+\entry{\href{https://aiceuiuc.vercel.app/}{AICE} | Adaptive Learning Platform}{Dec 2025 - May 2026}
+\tools{Next.js, TypeScript, FastAPI, Supabase, OpenAI API, Google Cloud Run, Vercel}
+\begin{itemize}
+\item Built a full-stack learning platform with seven specialized agents for roadmaps, quizzes, and tutoring; implemented Bayesian Knowledge Tracing to update skill estimates and select questions by information gain.
+\item Persisted conversations, quiz state, roadmaps, and skill probabilities across sessions; built React session management with polling and exponential backoff and deployed the frontend and backend.
+\end{itemize}
+\entrygap
+\entry{AstraSign | ASL and Speech Translation Prototype}{Feb 2026}
+\tools{React, TypeScript, FastAPI, MediaPipe, TensorFlow.js, Whisper, ElevenLabs}
+\begin{itemize}
+\item Built camera and microphone workflows connecting hand tracking, speech transcription, sign lookup, and speech generation through a React client and 10+ backend endpoints.
+\item Processed video at approximately 30 FPS with 21 landmarks per hand; built a browser-based sign classifier and stabilized recognition with temporal smoothing and confidence accumulation.
+\end{itemize}
+
+\section*{Engineering \& Entrepreneurship}
+\entry{MLH $\times$ Transcend Network | Commit Fellow}{Jun 2026 - Jul 2026}
+\begin{itemize}
+\item Selected for the founding cohort; ran 24 experiments and 10 user interviews to test AI product ideas for student career navigation and reducing LLM token waste.
+\item Used findings from interviews and 15 founder conversations to reject three core assumptions, revise the venture thesis, and present a pitch to program leadership and peers.
+\end{itemize}
+\entrygap
+\entry{QuantHQ | Software Engineering Intern}{May 2026 - Aug 2026}
+\tools{Python, FastAPI, MCP, Docker, GitHub Actions}
+\begin{itemize}
+\item Built a research engine with 22 analyzers and 25+ data sources, exposed through CLI, HTTP API, and MCP; added caching, provider failover, and 1,009 tests across 57 suites.
+\item Backtested 6,788 signals across seven assets and up to five years; identified survivorship bias behind an apparent 10\% edge and published the corrected null result.
+\end{itemize}
+\entrygap
+\entry{The HDF Group | Software Engineer, Part-time}{May 2026 - Aug 2026}
+\tools{Python, HDF5 C library, LLM APIs, tree-sitter, pytest}
+\begin{itemize}
+\item Built an LLM refactoring engine that generated verified HDF5 patches while preserving API/export invariants; reduced repeat-call cost by approximately 80\% through prompt caching.
+\item Parallelized independent model reviews to halve per-diff wall time and route disagreements to human review; wrote 280+ tests across refactoring, verification, and analysis components.
+\end{itemize}
+
+\section*{Technical Skills}
+\textbf{Languages:} Python, TypeScript/JavaScript, SQL, C/C++, Rust\par
+\textbf{Product \& AI:} React, Next.js, FastAPI, PyTorch, HuggingFace Transformers, MCP, REST APIs\par
+\textbf{Data \& deployment:} PostgreSQL, Supabase, FAISS, Docker, GitHub Actions, Google Cloud Run, Vercel
+\end{document}

@@ -1,0 +1,124 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[letterpaper,margin=0pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{tgtermes}
+\usepackage{graphicx}
+\usepackage{eso-pic}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\unitlength}{1bp}
+% Editable text positioned from the original PDF, in PDF points.
+% Arguments: x, baseline y, original line width, font size, style, text.
+% Fixed line breaks preserve the original one-page layout.
+\newcommand{\ResumeText}[6]{%
+  \put(#1,#2){\resizebox{#3bp}{\height}{%
+    \fontsize{#4bp}{12bp}\selectfont#5\strut#6}}%
+}
+\begin{document}
+\AddToShipoutPictureFG*{\AtPageLowerLeft{%
+\begin{picture}(0,0)
+\put(43.500,698.250){\rule{525.750bp}{0.750bp}}
+\put(43.500,628.500){\rule{525.750bp}{0.750bp}}
+\put(43.500,371.250){\rule{525.750bp}{0.750bp}}
+\put(43.500,109.500){\rule{525.750bp}{0.750bp}}
+\put(43.500,48.750){\rule{525.750bp}{0.750bp}}
+\put(264.000,720.000){\rule{81.000bp}{0.750bp}}
+\put(357.000,720.000){\rule{35.250bp}{0.750bp}}
+\put(404.250,720.000){\rule{28.500bp}{0.750bp}}
+\put(47.625,594.375){\circle*{2.25}}
+\put(47.625,570.375){\circle*{2.25}}
+\put(47.625,546.375){\circle*{2.25}}
+\put(47.625,496.125){\circle*{2.25}}
+\put(47.625,472.125){\circle*{2.25}}
+\put(47.625,448.125){\circle*{2.25}}
+\put(47.625,409.125){\circle*{2.25}}
+\put(47.625,397.125){\circle*{2.25}}
+\put(47.625,337.125){\circle*{2.25}}
+\put(47.625,313.875){\circle*{2.25}}
+\put(47.625,289.875){\circle*{2.25}}
+\put(47.625,250.875){\circle*{2.25}}
+\put(47.625,238.125){\circle*{2.25}}
+\put(47.625,199.125){\circle*{2.25}}
+\put(47.625,186.375){\circle*{2.25}}
+\put(47.625,147.375){\circle*{2.25}}
+\put(47.625,135.375){\circle*{2.25}}
+\ResumeText{249.164}{738.000}{114.008}{24.998}{\mdseries}{Shubh Jain}
+\ResumeText{180.363}{723.000}{71.791}{9.495}{\mdseries}{+1 (217) 979-5689}
+\ResumeText{257.156}{723.000}{1.901}{9.495}{\mdseries}{|}
+\ResumeText{264.059}{723.000}{81.255}{9.495}{\mdseries}{\href{mailto:shubhj3@illinois.edu}{shubhj3@illinois.edu}}
+\ResumeText{350.309}{723.000}{1.901}{9.495}{\mdseries}{|}
+\ResumeText{357.211}{723.000}{34.795}{9.495}{\mdseries}{\href{https://www.linkedin.com/in/infoshubhjain/}{LinkedIn}}
+\ResumeText{397.008}{723.000}{1.901}{9.495}{\mdseries}{|}
+\ResumeText{403.910}{723.000}{28.478}{9.495}{\mdseries}{\href{https://github.com/infoshubhjain}{GitHub}}
+\ResumeText{43.500}{704.250}{63.395}{10.500}{\bfseries}{EDUCATION}
+\ResumeText{43.500}{686.250}{175.787}{9.997}{\bfseries}{University of Illinois Urbana-Champaign}
+\ResumeText{525.398}{686.250}{43.851}{9.997}{\mdseries}{Urbana, IL}
+\ResumeText{43.500}{674.250}{288.662}{9.997}{\mdseries}{B.S. Computer Science - GPA: 3.83/4.0 - Dean's List, James Scholar}
+\ResumeText{488.742}{674.250}{80.502}{9.997}{\mdseries}{Expected May 2028}
+\ResumeText{43.500}{662.250}{56.082}{9.997}{\bfseries}{Coursework:}
+\ResumeText{99.586}{662.250}{429.209}{9.997}{\mdseries}{ Data Structures \& Algorithms, Computer Architecture, Systems Design, Discrete Structures, Probability \&}
+\ResumeText{43.500}{651.000}{101.323}{9.997}{\mdseries}{Statistics, Linear Algebra}
+\ResumeText{43.500}{633.750}{68.845}{10.500}{\bfseries}{EXPERIENCE}
+\ResumeText{43.500}{615.750}{122.541}{9.997}{\bfseries}{Software Engineering Intern}
+\ResumeText{479.285}{615.750}{89.965}{9.997}{\mdseries}{May 2026 - Aug 2026}
+\ResumeText{43.500}{604.500}{163.936}{9.495}{\mdseries}{QuantHQ | Python, FastAPI, Docker, Astro}
+\ResumeText{539.719}{604.500}{29.525}{9.495}{\mdseries}{Remote}
+\ResumeText{57.492}{591.750}{510.865}{9.997}{\mdseries}{Built a Python research engine spanning 22 analyzers and 25+ market data sources across crypto, US and Indian equities, F\&O,}
+\ResumeText{57.492}{579.750}{399.415}{9.997}{\mdseries}{and forex, with response caching, source-health monitoring, and automatic failover between providers.}
+\ResumeText{57.492}{567.750}{493.241}{9.997}{\mdseries}{Designed a no-lookahead backtesting framework, evaluated 6,788 signals across seven assets over five years, and traced an}
+\ResumeText{57.492}{556.500}{400.855}{9.997}{\mdseries}{apparent 10\% directional edge to survivorship conditioning before it informed production decisions.}
+\ResumeText{57.492}{543.750}{511.461}{9.997}{\mdseries}{Exposed the engine through a CLI, HTTP API, and an MCP server for LLM agents, covered by 1,009 tests across 57 suites, and}
+\ResumeText{57.492}{532.500}{296.511}{9.997}{\mdseries}{shipped the company website in Astro on a GitHub Pages CI/CD pipeline.}
+\ResumeText{43.500}{517.500}{129.540}{9.997}{\bfseries}{Software Engineer (Part-time)}
+\ResumeText{479.285}{517.500}{89.965}{9.997}{\mdseries}{May 2026 - Aug 2026}
+\ResumeText{43.500}{506.250}{231.160}{9.495}{\mdseries}{The HDF Group | Python, LLM APIs, tree-sitter, ChromaDB}
+\ResumeText{539.719}{506.250}{29.525}{9.495}{\mdseries}{Remote}
+\ResumeText{57.492}{493.500}{504.896}{9.997}{\mdseries}{Developed an LLM refactoring engine generating verified patches for the 25-year-old HDF5 C library, enforcing API-stability}
+\ResumeText{57.492}{482.250}{316.722}{9.997}{\mdseries}{and export invariants and cutting repeat-call cost 80\% through prompt caching.}
+\ResumeText{57.492}{469.500}{503.447}{9.997}{\mdseries}{Designed a parallel two-model consensus gate that halved per-diff wall time, routing split verdicts to human review instead of}
+\ResumeText{57.492}{458.250}{330.496}{9.997}{\mdseries}{resolving them silently, with a zero-cost faithfulness pre-check ahead of paid calls.}
+\ResumeText{57.492}{445.500}{493.065}{9.997}{\mdseries}{Implemented an in-house cognitive-complexity analyzer for C after the upstream library returned null; authored 280+ tests.}
+\ResumeText{43.500}{430.500}{120.505}{9.997}{\bfseries}{Machine Learning Engineer}
+\ResumeText{482.613}{430.500}{86.627}{9.997}{\mdseries}{Jan 2026 - May 2026}
+\ResumeText{43.500}{419.250}{206.335}{9.495}{\mdseries}{Llama Naturals | PyTorch, HuggingFace Transformers}
+\ResumeText{539.719}{419.250}{29.525}{9.495}{\mdseries}{Remote}
+\ResumeText{57.492}{406.500}{494.192}{9.997}{\mdseries}{Built data preprocessing and tokenization pipelines for a DistilBERT classifier across 15 FDA/FTC compliance categories.}
+\ResumeText{57.492}{394.500}{482.444}{9.997}{\mdseries}{Defined the canonical dataset schema and 512-token tensor spec for padding, truncation, and masking across contributors.}
+\ResumeText{43.500}{377.250}{54.843}{10.500}{\bfseries}{PROJECTS}
+\ResumeText{43.500}{359.250}{167.590}{9.997}{\bfseries}{\href{https://meter-three-beta.vercel.app/}{Meter} - LLM Cost Governance Proxy}
+\ResumeText{485.941}{359.250}{83.308}{9.997}{\mdseries}{Jul 2026 - Aug 2026}
+\ResumeText{43.500}{348.000}{180.343}{9.495}{\mdseries}{Python, FastAPI, asyncio, PostgreSQL, Docker}
+\ResumeText{57.492}{334.500}{485.163}{9.997}{\mdseries}{Implemented a metering proxy covering authenticate, attribute, predict, reserve, forward, and capture for the OpenAI and}
+\ResumeText{57.492}{323.250}{355.369}{9.997}{\mdseries}{Anthropic wire protocols, with model-prefix routing so existing SDKs work unmodified.}
+\ResumeText{57.492}{311.250}{496.013}{9.997}{\mdseries}{Designed an authorize/capture reservation ledger counting in-flight holds against settled spend, closing a read-then-call race}
+\ResumeText{57.492}{299.250}{346.994}{9.997}{\mdseries}{that let concurrent requests overspend a ceiling; proved with 40 simultaneous requests.}
+\ResumeText{57.492}{287.250}{478.285}{9.997}{\mdseries}{Diagnosed silent corruption of all streamed cost data from gzipped responses read as raw bytes, pinned by a socket test.}
+\ResumeText{43.500}{272.250}{195.631}{9.997}{\bfseries}{\href{https://github.com/Switchblack-Labs/Mnemostack}{Mnemostack} - Graph-Aware Code Retrieval}
+\ResumeText{483.715}{272.250}{85.529}{9.997}{\mdseries}{Jun 2026 - Aug 2026}
+\ResumeText{43.500}{261.000}{153.169}{9.495}{\mdseries}{Python, FAISS, tree-sitter, SQLite FTS5}
+\ResumeText{57.492}{248.250}{462.051}{9.997}{\mdseries}{Engineered hybrid retrieval fusing FAISS with BM25 via Reciprocal Rank Fusion plus 2-hop call-graph expansion.}
+\ResumeText{57.492}{235.500}{493.523}{9.997}{\mdseries}{Ranked results by 0.6 semantic / 0.25 recency / 0.15 dependency weighting; shipped 8 MCP tools with 500 ms re-indexing.}
+\ResumeText{43.500}{220.500}{161.048}{9.997}{\bfseries}{\href{https://aiceuiuc.vercel.app/}{AICE} - Adaptive Learning Platform}
+\ResumeText{479.848}{220.500}{89.395}{9.997}{\mdseries}{Dec 2025 - May 2026}
+\ResumeText{43.500}{209.250}{178.271}{9.495}{\mdseries}{Python, TypeScript, Google Cloud Run, Vercel}
+\ResumeText{57.492}{196.500}{500.840}{9.997}{\mdseries}{Implemented Bayesian Knowledge Tracing, a probabilistic model of per-concept mastery, to guide adaptive question selection.}
+\ResumeText{57.492}{183.750}{486.173}{9.997}{\mdseries}{Built a seven-agent orchestration pipeline for grading, hinting, and lesson generation, deployed on Cloud Run and Vercel.}
+\ResumeText{43.500}{168.750}{153.082}{9.997}{\bfseries}{\href{https://infoshubhjain.github.io/Project-Harvest/}{Project Harvest} - Dining Analytics}
+\ResumeText{479.848}{168.750}{89.395}{9.997}{\mdseries}{Dec 2025 - May 2026}
+\ResumeText{43.500}{158.250}{151.867}{9.495}{\mdseries}{React, Node.js, Python, GitHub Actions}
+\ResumeText{57.492}{144.750}{426.767}{9.997}{\mdseries}{Developed a full-stack analytics platform serving 1,000+ students daily across four university dining halls.}
+\ResumeText{57.492}{132.750}{488.838}{9.997}{\mdseries}{Automated data collection with Selenium scrapers on GitHub Actions, cutting maintenance 90\%, and added stale-data alerting.}
+\ResumeText{43.500}{115.500}{103.580}{10.500}{\bfseries}{TECHNICAL SKILLS}
+\ResumeText{43.500}{97.500}{49.434}{9.997}{\bfseries}{Languages:}
+\ResumeText{92.941}{97.500}{202.807}{9.997}{\mdseries}{ Python, SQL, TypeScript/JavaScript, C/C++, Java}
+\ResumeText{43.500}{84.750}{57.737}{9.997}{\bfseries}{Frameworks:}
+\ResumeText{101.238}{84.750}{258.176}{9.997}{\mdseries}{ FastAPI, React, Next.js, Node.js, PyTorch, pytest, FAISS, Astro}
+\ResumeText{43.500}{71.250}{37.759}{9.997}{\bfseries}{Systems:}
+\ResumeText{81.270}{71.250}{326.645}{9.997}{\mdseries}{ PostgreSQL, Docker, GitHub Actions, Google Cloud, Git, tree-sitter, REST APIs}
+\ResumeText{43.500}{54.750}{138.658}{10.500}{\bfseries}{PUBLICATIONS \& HONORS}
+\ResumeText{43.500}{36.750}{509.045}{9.997}{\mdseries}{Granted patent, IoT precision agriculture (2024); 2 peer-reviewed papers, IJETAE; 2 published books; Best Junior Author 2023}
+\end{picture}%
+}}
+\null
+\end{document}

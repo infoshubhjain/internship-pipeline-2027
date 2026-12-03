@@ -1,0 +1,72 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=0.58in,right=0.58in,top=0.45in,bottom=0.48in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{tgtermes}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=13pt,topsep=3pt,itemsep=2pt,parsep=0pt,partopsep=0pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{-5pt}\rule{\linewidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{8pt}{5pt}
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2\par}
+\newcommand{\subentry}[1]{{\small\textit{#1}\par}}
+\begin{document}
+\fontsize{11}{12.5}\selectfont
+\raggedright
+\begin{center}
+{\fontsize{24}{25}\selectfont\textbf{Shubh Jain}}\\[4pt]
+(217) 979-5689\enspace|\enspace\href{mailto:shubhj3@illinois.edu}{shubhj3@illinois.edu}\enspace|\enspace Champaign, IL\\[2pt]
+\href{https://www.linkedin.com/in/infoshubhjain/}{LinkedIn}\enspace|\enspace\href{https://github.com/infoshubhjain}{github.com/infoshubhjain}\enspace|\enspace\href{https://infoshubhjain.github.io/}{Personal Website}
+\end{center}
+\vspace{-8pt}
+\section*{Education}
+\entry{University of Illinois Urbana-Champaign}{Expected May 2028}
+B.S. Computer Science\enspace|\enspace GPA: 3.83/4.0\enspace|\enspace Dean's List, James Scholar\par
+\textbf{Coursework:} Probability \& Statistics and Linear Algebra (Fall 2026, in progress); Data Structures (in progress); Discrete Structures; Introduction to Computer Science I \& II
+
+\section*{Research \& Data Analysis}
+\entry{UR2PhD Pre-REC Program | Research Trainee}{May 2026 - Aug 2026}
+\subentry{Python, pandas, NumPy, Matplotlib, Google Colab}
+\begin{itemize}
+\item Reproduced published benchmark visualizations across 72 protein-classification datasets, comparing traditional ML, deep learning, and graph-based methods through classification error, runtime, and rank-based analysis.
+\item Examined performance--computation trade-offs and strict versus relaxed tie definitions; recreated ranking plots, runtime summaries, and per-dataset error visualizations.
+\item Reproduced counterfactual name-perturbation experiments for NLP bias analysis; practiced experimental design, literature review, reproducibility, and scientific presentations.
+\end{itemize}
+\vspace{3pt}
+\entry{ConvAI Lab, UIUC | Undergraduate Researcher}{Aug 2026 - Present}
+\subentry{Mentors: Parisa Rabbani and Prof. Dilek Hakkani-T\"ur}
+\begin{itemize}
+\item Contributed Python implementation, experiment execution, and analysis to GroundWorks, evaluating agent grounding under controlled changes to multi-turn interactions and tool evidence.
+\item Ran and analyzed paired scenarios for a study spanning five agents, 30 perturbation operators, and 1,040 paired evaluations; fourth author on the manuscript submitted to ICLR 2027.
+\end{itemize}
+\vspace{3pt}
+\entry{QuantHQ | Software Engineering Intern}{May 2026 - Aug 2026}
+\subentry{Python, data ingestion, reproducible evaluation, automated testing}
+\begin{itemize}
+\item Built a research pipeline integrating 25+ data sources and 22 analyzers, with caching, source-health tracking, and automatic failover; maintained 1,009 tests across 57 suites.
+\item Evaluated 6,788 signals across seven assets and up to five years using no-lookahead replay; traced an apparent 10\% advantage to survivorship conditioning and documented the corrected null result.
+\end{itemize}
+
+\section*{Image Analysis \& Machine Learning Projects}
+\entry{\href{https://github.com/infoshubhjain/geocrop}{GeoCrop} | Satellite Crop Monitoring}{Aug 2026 - Present}
+\subentry{Python, Sentinel-2 imagery, spatial and time-series analysis}
+\begin{itemize}
+\item Built a Python workflow for analyzing Sentinel-2 imagery within field boundaries, including raster alignment, cloud masking, and vegetation-index trends across scenes.
+\item Displayed imagery and pixel-quality information in a map-first interface, distinguishing calculated analysis from demonstration data and visual basemaps.
+\end{itemize}
+\vspace{3pt}
+\entry{\href{https://github.com/AashnaAnand25/AstraSign}{AstraSign} | Lead Software Engineer}{Feb 2026}
+\subentry{React, TypeScript, FastAPI, MediaPipe, TensorFlow.js}
+\begin{itemize}
+\item Developed a real-time gesture-recognition pipeline using dual-hand tracking and 21 landmarks per hand; applied temporal smoothing and confidence accumulation to stabilize predictions.
+\item Built a browser-side neural classifier and supported multi-frame recognition windows, integrating image-derived features with speech and text services in a bidirectional communication prototype.
+\end{itemize}
+
+\section*{Relevant Skills}
+\textbf{Programming \& Tools:} Python, SQL, Rust, Git, pytest, pandas, NumPy, Matplotlib\par
+\textbf{ML \& Images:} PyTorch, HuggingFace Transformers, TensorFlow.js, MediaPipe, raster processing\par
+\textbf{Research:} Model evaluation, experimental design, reproducibility, data visualization, literature review
+\end{document}

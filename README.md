@@ -20,4 +20,7 @@ The `status` column starts at `ready_to_apply`; update it to `applied` only afte
 - `outreach/`: company-specific message drafts
 - `Shubh_Jain_Quadrillion_SWE_Intern_Resume.pdf`: first tailored application resume
 - `quadrillion/RESEARCH_2026-12-02.md`: detailed first-company research, competition correction, contacts, and source links
+- `profile/`: private full CV source, editable LaTeX, historical resume archive, and file manifest. Read `profile/README.md` before reusing an older version.
+
+This repository contains personal application materials and should remain private.
 

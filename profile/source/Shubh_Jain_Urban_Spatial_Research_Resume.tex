@@ -1,0 +1,75 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=0.58in,right=0.58in,top=0.45in,bottom=0.48in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{tgtermes}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=13pt,label=\textbullet,topsep=3pt,itemsep=2pt,parsep=0pt,partopsep=0pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{-5pt}\rule{\linewidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{8pt}{5pt}
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2\par}
+\newcommand{\tools}[1]{{\small\textit{#1}\par}}
+\newcommand{\entrygap}{\vspace{4pt}}
+\begin{document}
+\fontsize{11}{12.5}\selectfont
+\raggedright
+\begin{center}
+{\fontsize{24}{25}\selectfont\textbf{Shubh Jain}}\\[4pt]
++1 (217) 979-5689\enspace|\enspace\href{mailto:shubhj3@illinois.edu}{shubhj3@illinois.edu}\enspace|\enspace Champaign, IL\\[2pt]
+\href{https://www.linkedin.com/in/infoshubhjain/}{linkedin.com/in/infoshubhjain}\enspace|\enspace\href{https://github.com/infoshubhjain}{github.com/infoshubhjain}\enspace|\enspace\href{https://infoshubhjain.github.io/}{Website}
+\end{center}
+\vspace{-8pt}
+
+\section*{Education}
+\entry{University of Illinois Urbana-Champaign}{Expected May 2028}
+B.S. Computer Science\enspace|\enspace GPA: 3.83/4.0\enspace|\enspace Dean's List, James Scholar\par
+\textbf{Coursework:} Probability \& Statistics, Linear Algebra, Data Structures \& Algorithms
+
+\section*{Spatial Data Projects}
+\entry{\href{https://github.com/infoshubhjain/geocrop}{GeoCrop}}{Aug 2026 - Present}
+\tools{Python, FastAPI, TypeScript, Leaflet, Sentinel-2, STAC}
+\begin{itemize}
+\item Built a map-based tool to draw field boundaries, retrieve Sentinel-2 L2A scenes through Planetary Computer STAC, and compare vegetation observations across up to five dates.
+\item Aligned near-infrared imagery and scene-classification masks to a 10 m grid; filtered cloud and no-data pixels and calculated NDVI, valid-pixel counts, and distribution quantiles.
+\item Exported observations with scene IDs, acquisition dates, coordinate systems, and processing metadata; kept live analysis, imported rasters, and synthetic examples clearly identified.
+\end{itemize}
+\entrygap
+\entry{\href{https://github.com/infoshubhjain/floodsense}{FloodSense}}{Aug 2026 - Present}
+\tools{TypeScript, GeoJSON, FEMA NFHL, U.S. Census Geocoder}
+\begin{itemize}
+\item Built a tool to query FEMA flood zones and screen intersections with drawn areas or up to 500 uploaded point, line, and polygon assets.
+\item Validated EPSG:4326 geometry and calculated geodesic overlap areas; unioned overlapping polygons before measurement to avoid double counting and used feature counts for points and lines.
+\item Added map overlays and GeoJSON exports recording source, retrieval time, and coordinate system; reported unavailable data explicitly rather than silently substituting synthetic results.
+\end{itemize}
+
+\section*{Research \& Technical Experience}
+\entry{QuantHQ\enspace|\enspace Software Engineering Intern}{May 2026 - Aug 2026}
+\tools{Python, FastAPI, data pipelines, automated testing\enspace|\enspace Remote}
+\begin{itemize}
+\item Built a research engine with 22 analyzers and 25+ data sources, including automated collection, caching, source-health checks, and provider failover.
+\item Backtested 6,788 signals across seven assets and up to five years using no-lookahead replay; traced an apparent 10\% edge to survivorship conditioning and published the null result.
+\item Maintained 1,009 tests across 57 suites covering data collection, analytical tools, and application behavior.
+\end{itemize}
+\entrygap
+\entry{UR2PhD Pre-REC Program\enspace|\enspace Research Trainee}{May 2026 - Aug 2026}
+\tools{Python, pandas, NumPy, Matplotlib\enspace|\enspace Remote}
+\begin{itemize}
+\item Analyzed 72 protein-classification datasets and reproduced benchmark visualizations, comparing classification error, runtime, and rankings across traditional ML, deep learning, and graph methods.
+\item Reproduced name-perturbation evaluations for an NLP toxicity model; measured score sensitivity, deviation, range, and label changes across thresholds.
+\end{itemize}
+\entrygap
+\entry{Llama Naturals\enspace|\enspace Machine Learning Engineer}{Jan 2026 - May 2026}
+\tools{PyTorch, HuggingFace Transformers\enspace|\enspace Remote}
+\begin{itemize}
+\item Built preprocessing and tokenization for a DistilBERT classifier spanning 15 FDA/FTC compliance categories; defined the shared dataset schema and 512-token padding, truncation, and masking specification.
+\end{itemize}
+
+\section*{Technical Skills}
+\textbf{Languages \& analysis:} Python, SQL, TypeScript/JavaScript, pandas, NumPy, Matplotlib\par
+\textbf{Spatial data:} GeoJSON, EPSG:4326, raster alignment, masking, spatial intersections, geodesic area\par
+\textbf{Tools:} PyTorch, HuggingFace Transformers, PostgreSQL, FastAPI, Git, Docker, GitHub Actions
+\end{document}

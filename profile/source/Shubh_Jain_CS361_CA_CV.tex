@@ -1,0 +1,74 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=0.58in,right=0.58in,top=0.45in,bottom=0.48in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{tgtermes}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=13pt,label=\textbullet,topsep=3pt,itemsep=2pt,parsep=0pt,partopsep=0pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{-5pt}\rule{\linewidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{8pt}{5pt}
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2\par}
+\newcommand{\subentry}[1]{{\small\textit{#1}\par}}
+\newcommand{\entrygap}{\vspace{4pt}}
+\begin{document}
+\fontsize{11}{12.5}\selectfont
+\raggedright
+\begin{center}
+{\fontsize{24}{25}\selectfont\textbf{Shubh Jain}}\\[4pt]
++1 (217) 979-5689\enspace|\enspace\href{mailto:shubhj3@illinois.edu}{shubhj3@illinois.edu}\enspace|\enspace Champaign, IL\\[2pt]
+\href{https://www.linkedin.com/in/infoshubhjain/}{LinkedIn}\enspace|\enspace\href{https://github.com/infoshubhjain}{github.com/infoshubhjain}\enspace|\enspace\href{https://infoshubhjain.github.io/}{Personal Website}
+\end{center}
+\vspace{-8pt}
+\section*{Education}
+\entry{University of Illinois Urbana-Champaign}{Expected May 2028}
+B.S. Computer Science\enspace|\enspace GPA: 3.83/4.0\enspace|\enspace Dean's List, James Scholar\par
+\textbf{In progress, Fall 2026:} CS361, Probability \& Statistics; MATH257, Linear Algebra\par
+\textbf{Completed:} CS124, Introduction to Computer Science I (A); CS173, Discrete Structures; MATH231, Calculus II (A)
+
+\section*{Teaching \& Peer Mentoring}
+\entry{CS124 Course Assistant / Assistant Tutor}{Jan 2026 - Present}
+\subentry{University of Illinois Urbana-Champaign}
+\begin{itemize}
+\item Tutored students on programming fundamentals, including control flow, object-oriented programming, type systems, and introductory data structures; adapted explanations to the specific point of confusion.
+\item Guided students through problem decomposition, code tracing, and debugging; used questions to help them explain why a solution worked and reason independently.
+\item Supported structured in-class lessons and identified recurring misconceptions across assignments to develop more focused explanations.
+\end{itemize}
+\entrygap
+\entry{CS Peer Mentor}{Jan 2026 - Present}
+\subentry{Siebel Center for Computer Science, UIUC}
+\begin{itemize}
+\item Delivered 80+ one-on-one academic support sessions across CS124, CS128, CS173, and CS225, explaining concepts and helping students debug at different levels of experience.
+\item Maintained regular availability and follow-through with returning students; helped 80+ students navigate course planning, research, internships, and campus organizations.
+\end{itemize}
+
+\section*{Probability, Statistics \& Research Experience}
+\entry{\href{https://aiceuiuc.vercel.app/}{AICE} | Adaptive Learning Platform}{Dec 2025 - May 2026}
+\subentry{Python, FastAPI, Next.js, Supabase, Bayesian Knowledge Tracing}
+\begin{itemize}
+\item Implemented Bayesian Knowledge Tracing to estimate per-skill mastery from quiz responses, accounting for guessing and slips and updating posterior probabilities after each attempt.
+\item Used expected information gain to select questions and persisted skill estimates across sessions; built a seven-agent platform for personalized roadmaps, quizzes, and tutoring.
+\end{itemize}
+\entrygap
+\entry{UR2PhD Pre-REC Program | Research Trainee}{May 2026 - Aug 2026}
+\subentry{Python, pandas, NumPy, Matplotlib; research methods and scientific communication}
+\begin{itemize}
+\item Reproduced visualizations and analyzed results across 72 protein-classification datasets, comparing classification error, runtime, and method rankings across ML approaches.
+\item Evaluated model sensitivity through counterfactual name perturbations; used Anscombe's quartet to examine how similar summary statistics can conceal different distributions and relationships.
+\end{itemize}
+\entrygap
+\entry{QuantHQ | Software Engineering Intern}{May 2026 - Aug 2026}
+\subentry{Python, research pipelines, automated testing}
+\begin{itemize}
+\item Backtested 6,788 signals across seven assets and up to five years using no-lookahead replay; identified survivorship conditioning behind an apparent 10\% edge and published the corrected null result.
+\item Built a research engine with 22 analyzers and 25+ data sources; maintained 1,009 tests across 57 suites to check analytical and application behavior.
+\end{itemize}
+
+\section*{Relevant Skills}
+\textbf{Teaching:} Guided questioning, debugging support, adapting explanations, peer mentorship\par
+\textbf{Quantitative:} Bayesian updates, experimental design, statistical visualization, model evaluation\par
+\textbf{Technical:} Python, SQL, Kotlin, C/C++, pandas, NumPy, Matplotlib, Git, pytest
+\end{document}
