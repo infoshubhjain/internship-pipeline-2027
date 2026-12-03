@@ -88,6 +88,41 @@ def main():
             merged.append(r)
     print(f"research rows: {len(research)}, merged into existing: {matched}, new: {len(research)-matched}")
 
+    # dedupe tracker-internal variants (e.g. "Sierra Space" vs "Sierraspace")
+    by_key = {}
+    order = []
+    for c in merged:
+        k = norm(c["company_name"])
+        if k not in by_key:
+            by_key[k] = c
+            order.append(k)
+        else:
+            keep, drop = by_key[k], c
+            # keep the row with more populated fields; tie -> higher score
+            def richness(r):
+                return sum(1 for v in r.values() if v)
+            def score(r):
+                try:
+                    return int(r.get("overall_score") or 0)
+                except ValueError:
+                    return 0
+            if (richness(drop), score(drop)) > (richness(keep), score(keep)):
+                by_key[k], drop = drop, keep
+                # swap in order list not needed; by_key holds keeper
+            # fill empties on keeper from drop; union source_ids
+            for f, v in drop.items():
+                if f in ("company_id","company_name","source_ids","research_notes"):
+                    continue
+                if v and not by_key[k].get(f):
+                    by_key[k][f] = v
+            keep = by_key[k]
+            keep["source_ids"] = ",".join(sorted(set(filter(None, (keep.get("source_ids","")+","+drop.get("source_ids","")).split(",")))))
+            keep["research_notes"] = ((keep.get("research_notes","")+" ")+f"[dedupe {TODAY}] merged variant '{drop['company_name']}' ({drop['company_id']})").strip()
+            keep["last_verified"] = TODAY
+    deduped = [by_key[k] for k in order]
+    print(f"dedupe: {len(merged)} -> {len(deduped)}")
+    merged = deduped
+
     # resolve contacts to company ids
     comp_lookup = {}
     for c in merged:
