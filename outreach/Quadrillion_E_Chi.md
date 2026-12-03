@@ -2,7 +2,7 @@
 
 **Intended contact:** E Chi, founder and CEO  
 **Verified route:** https://x.com/echinaceous  
-**Email address:** No individual address verified. Do not guess one.  
+**Email address:** No individual address verified. Quadrillion lists hello@quadrillion.io as a general inbox, but it is not E's personal address.  
 **Subject, if a suitable professional email route becomes available:** GroundWorks researcher interested in Qualia's agent engineering internship
 
 Hi E,
@@ -11,7 +11,7 @@ I’m a UIUC CS sophomore applying for Quadrillion’s Summer 2027 engineering i
 
 I helped implement and run GroundWorks, a study of how agents handle changed requirements and tool results across 1,040 paired evaluations. I also built Python research tooling at QuantHQ and code-retrieval tools in Mnemostack. The internship reads like a chance to work on the reliability problems I’ve been studying, this time in a product researchers use.
 
-I’ve applied through the careers page. If you’re open to it, I’d appreciate a brief conversation about what the agent engineering team needs from an intern.
+I’m preparing my application through the careers page. If you’re open to it, I’d appreciate a brief conversation about what the agent engineering team needs from an intern.
 
 Shubh Jain  
 https://infoshubhjain.github.io/
