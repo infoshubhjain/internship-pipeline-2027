@@ -1,9 +1,5 @@
-TO: rianna@wajo.ai
-COMPANY: Wajo AI
-PERSON: Rianna Zhou
-TYPE: formal_internship
-SUBJECT: Testing when fo says it finished a task
-============================================================
+To: rianna@wajo.ai
+Subject: Testing when fo says it finished a task
 
 Hi Rianna,
 

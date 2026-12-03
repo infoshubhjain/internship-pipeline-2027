@@ -1,9 +1,5 @@
-TO: cyril@ctgt.ai
-COMPANY: CTGT
-PERSON: Cyril Gorlla
-TYPE: formal_internship
-SUBJECT: Your Concordance finding and a Summer 2027 internship
-============================================================
+To: cyril@ctgt.ai
+Subject: Your Concordance finding and a Summer 2027 internship
 
 Hi Cyril,
 

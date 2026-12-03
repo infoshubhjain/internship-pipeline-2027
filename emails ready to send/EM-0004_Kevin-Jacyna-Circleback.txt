@@ -1,9 +1,5 @@
-TO: kevin@circleback.ai
-COMPANY: Circleback
-PERSON: Kevin Jacyna
-TYPE: formal_internship
-SUBJECT: Circleback folders and the Summer 2027 internship
-============================================================
+To: kevin@circleback.ai
+Subject: Circleback folders and the Summer 2027 internship
 
 Hi Kevin,
 

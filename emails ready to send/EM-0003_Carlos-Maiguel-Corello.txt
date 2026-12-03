@@ -1,9 +1,5 @@
-TO: carlos.maiguel@corello.ai
-COMPANY: Corello
-PERSON: Carlos Maiguel
-TYPE: speculative
-SUBJECT: Corello's scattered-data problem and a summer internship
-============================================================
+To: carlos.maiguel@corello.ai
+Subject: Corello's scattered-data problem and a summer internship
 
 Hi Carlos,
 

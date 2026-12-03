@@ -1,9 +1,5 @@
-TO: ctrenton@umich.edu
-COMPANY: Quadrillion Labs
-PERSON: Trenton Chang
-TYPE: formal_internship
-SUBJECT: A question about evaluating research agents
-============================================================
+To: ctrenton@umich.edu
+Subject: A question about evaluating research agents
 
 Hi Trenton,
 

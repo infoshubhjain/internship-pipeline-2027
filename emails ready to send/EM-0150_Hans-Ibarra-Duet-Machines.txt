@@ -1,0 +1,13 @@
+To: hans@dlgs.ai
+Subject: Duet's self-improving voice agents for enterprise
+
+Hi Hans,
+
+Duet's self-improving voice agents for enterprise, used by Fortune 500 companies, is applied agent work at scale. My relevant research is how agents fail and improve: GroundWorks at UIUC (1,040 paired evaluations, ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Duet Machines consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

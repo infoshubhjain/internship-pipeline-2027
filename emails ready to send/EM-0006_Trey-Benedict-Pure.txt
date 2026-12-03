@@ -1,9 +1,5 @@
-TO: trey@collectpure.com
-COMPANY: Pure
-PERSON: Trey Benedict
-TYPE: formal_internship
-SUBJECT: Pure's order book and the Summer 2027 product internship
-============================================================
+To: trey@collectpure.com
+Subject: Pure's order book and the Summer 2027 product internship
 
 Hi Trey,
 

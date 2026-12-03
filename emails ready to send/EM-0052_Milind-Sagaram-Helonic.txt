@@ -1,9 +1,5 @@
-TO: founders@helonic.com
-COMPANY: Helonic
-PERSON: Milind Sagaram
-TYPE: speculative
-SUBJECT: Helonic's drawing analysis and a Summer 2027 internship
-============================================================
+To: founders@helonic.com
+Subject: Helonic's drawing analysis and a Summer 2027 internship
 
 Hi Milind,
 

@@ -150,3 +150,10 @@ fill; tracker fields (listing counts, priorities) are preserved.
 - Tracker writes go through `tracker_io.write_csv` where applicable.
 - Preserve `companies_base.csv` provenance; edit `company_research.csv`
   (via `gen_company_research.py`) for researched fields.
+
+## Batch 4 (2026-12-02): YC startups / small tech
+- 72 new companies (207 total), 92 new contacts (200 total, CT-0109..CT-0200)
+- Focus: agent infra, vertical AI agents, devtools, robotics, fintech infra, voice AI, security
+- 12 new verified-email contacts; 73 new drafts (166 total); 26 email-channel files in `emails ready to send/`
+- Notable UIUC-affiliated: Uttkarsh Singh (fAlpha), Eric Mills (Permute), Yash Yardi (Jvala), Surya Sridharan (Operator), Aarush Bhardwaj (Plyxl), Pranav (MochaCare, prior batch)
+- Direct adjacency: LatentForce (LatentGraph MCP code-context), Agnost AI, Experiential Labs, Xulux (agent evals)

@@ -1,0 +1,13 @@
+To: zayaan@talkingcomputers.ai
+Subject: Talking Computers' low-latency voice interaction models
+
+Hi Zayaan,
+
+Talking Computers pushing the Pareto frontier of intelligence and interactivity for voice agents is exactly the low-latency agent problem. My relevant work is agent evaluation and multimodal systems: GroundWorks at UIUC (ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Talking Computers consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

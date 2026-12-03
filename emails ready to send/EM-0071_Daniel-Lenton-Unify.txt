@@ -1,9 +1,5 @@
-TO: hello@unify.ai
-COMPANY: Unify
-PERSON: Daniel Lenton
-TYPE: speculative
-SUBJECT: Continual learning for agents and eval-driven iteration
-============================================================
+To: hello@unify.ai
+Subject: Continual learning for agents and eval-driven iteration
 
 Hi Daniel,
 

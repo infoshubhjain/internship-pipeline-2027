@@ -1,9 +1,5 @@
-TO: gideon.mendels@comet.ml
-COMPANY: Comet (Opik)
-PERSON: Gideon Mendels
-TYPE: speculative
-SUBJECT: Opik and GroundWorks agent evals
-============================================================
+To: gideon.mendels@comet.ml
+Subject: Opik and GroundWorks agent evals
 
 Hi Gideon,
 

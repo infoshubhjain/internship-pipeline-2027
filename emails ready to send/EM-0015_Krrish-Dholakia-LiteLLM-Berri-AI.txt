@@ -1,9 +1,5 @@
-TO: krrish@berri.ai
-COMPANY: LiteLLM (Berri AI)
-PERSON: Krrish Dholakia
-TYPE: speculative
-SUBJECT: Meter proxy and LiteLLM's gateway controls
-============================================================
+To: krrish@berri.ai
+Subject: Meter proxy and LiteLLM's gateway controls
 
 Hi Krrish,
 

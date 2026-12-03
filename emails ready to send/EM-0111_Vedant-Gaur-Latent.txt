@@ -1,0 +1,13 @@
+To: vedant@runlatent.ai
+Subject: Latent's wrong-answer detection and GroundWorks
+
+Hi Vedant,
+
+Latent catching wrong model answers from inside the model, at 660x cheaper than LLM-as-judge, is the eval problem done at the right layer. My research is GroundWorks at UIUC: perturbation-based agent evaluation, 1,040 paired evaluations across five agents, ~47% failure under perturbation, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Latent consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

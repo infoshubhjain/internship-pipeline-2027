@@ -1,9 +1,5 @@
-TO: kashish@hightouch.com
-COMPANY: Hightouch
-PERSON: Kashish Gupta
-TYPE: speculative
-SUBJECT: Agentic marketing platform and multi-agent backends
-============================================================
+To: kashish@hightouch.com
+Subject: Agentic marketing platform and multi-agent backends
 
 Hi Kashish,
 

@@ -1,0 +1,13 @@
+To: marinos@prized.dev
+Subject: Prized's cloud devbox for agents
+
+Hi Marinos,
+
+Prized making cloud development feel local, with files syncing to a real folder and ports on localhost while agents keep working, is the right dev-environment primitive. My adjacent work is agent infrastructure: Mnemostack's MCP tools and Meter's LLM proxy.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Prized consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain

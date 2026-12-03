@@ -1,9 +1,5 @@
-TO: founders@savahq.com
-COMPANY: Sava Trust Company
-PERSON: Nimit Maru
-TYPE: speculative
-SUBJECT: Agentic trust administration and reliable document workflows
-============================================================
+To: founders@savahq.com
+Subject: Agentic trust administration and reliable document workflows
 
 Hi Nimit,
 

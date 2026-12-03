@@ -1,9 +1,5 @@
-TO: hello@quadrillion.io
-COMPANY: Quadrillion Labs
-PERSON: Quadrillion team
-TYPE: formal_internship
-SUBJECT: Summer 2027 engineering internship | GroundWorks and Python research tools
-============================================================
+To: hello@quadrillion.io
+Subject: Summer 2027 engineering internship | GroundWorks and Python research tools
 
 Hi Quadrillion team,
 

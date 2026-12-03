@@ -1,9 +1,5 @@
-TO: contact@vals.ai
-COMPANY: Vals AI
-PERSON: Rayan Krishnan
-TYPE: speculative
-SUBJECT: Independent benchmarks and GroundWorks methodology
-============================================================
+To: contact@vals.ai
+Subject: Independent benchmarks and GroundWorks methodology
 
 Hi Rayan,
 
