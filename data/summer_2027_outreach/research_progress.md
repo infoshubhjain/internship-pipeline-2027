@@ -12,12 +12,12 @@ restarting. Read this first, then the CSVs.
 | `candidate_profile.md` | — | Verified profile from the Dec 2, 2026 full CV |
 | `project_industry_mapping.md` | — | Project → industry/employer mapping |
 | `outreach_template.md` | — | Voice, structure, and rules for outreach |
-| `companies.csv` | 1,541 | 1,445 tracker-derived (deduped) + ~96 hand-researched |
-| `contacts.csv` | 85 | All contacts have a verified public LinkedIn URL or published email |
+| `companies.csv` | 1,568 | 1,445 tracker-derived (deduped) + ~123 hand-researched |
+| `contacts.csv` | 108 | All contacts have a verified public LinkedIn URL or published email |
 | `opportunities.csv` | 6,200 | 5,018 SWE tracker + 1,182 international tracker rows |
-| `outreach_emails.csv` | 69 | 8 formal-internship + 61 speculative; all `not_sent` |
-| `outreach_tracker.csv` | 85 | One row per contact, all `not_contacted` |
-| `research_sources.csv` | 11 | SRC-001..011 with URLs, dates, quality |
+| `outreach_emails.csv` | 90 | 8 formal-internship + 82 speculative; all `not_sent` |
+| `outreach_tracker.csv` | 108 | One row per contact, all `not_contacted` |
+| `research_sources.csv` | 12 | SRC-001..012 with URLs, dates, quality |
 | `companies_base.csv`, `company_research.csv`, `contacts_research.csv` | — | Intermediate inputs to `merge_research.py` |
 | `build_seed.py` | — | Regenerates opportunities/companies_base from the two trackers |
 | `gen_company_research.py` | — | Source of truth for hand-researched company rows → `company_research.csv` |
@@ -82,6 +82,21 @@ fill; tracker fields (listing counts, priorities) are preserved.
   Athina founders departed to Gooseworks (new company row added);
   Beyang Liu→Amp; Igor Ostrovsky→Harness. LangChain $300M@$3B (Nov 2026);
   DeepInfra $153.6M total.
+- **SRC-012 (batch-3 niche verification, Dec 2):** devtools/agent-infra/
+  data/product/security sweep. New contacts: Daksh Gupta (Greptile),
+  Itamar Friedman (Qodo), Nathan Sobo (Zed), Samar Abbas + Maxim Fateev
+  (Temporal), Tony Holdstock-Brown (Inngest), Russ d'Sa (LiveKit),
+  Paul Copplestone (Supabase), Jamie Turner + James Cowling (Convex),
+  Enes Akar (Upstash), Sam Lambert (PlanetScale), Adam Markowitz (Drata),
+  Feross Aboukhadijeh (Socket), Tim Zheng (Apollo), Nicolas Sharp (Attio),
+  Amit Bendov (Gong), Saoud Rizwan (Cline), Rayan Krishnan (Vals AI),
+  Nikunj Bajaj (TrueFoundry), Stephan Ewen (Restate), George Fraser
+  (Fivetran), Kashish Gupta (Hightouch, publishes email).
+  **More status corrections:** Graphite→Cursor→SpaceXAI, Turso→Supabase,
+  Neon→Databricks (~$1B), Wiz→Google ($32B), dbt Labs→Fivetran (Jun 2026),
+  Airtable→Bending Spoons (Sep 2026); Freeplay closed Apr 2026; Apollo CEO
+  →Matt Curl (Tim Zheng chairman); Snyk interim CEO. Tier-1 adds: Greptile,
+  LiveKit, Cline, Vals AI, TrueFoundry, Restate.
 
 ## Known gaps / next batches
 

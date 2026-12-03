@@ -15,7 +15,7 @@ Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com
 Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
 
 No worries either way. Thanks for your time.",not_sent,
-EM-0002,CT-0057,CO-1554,Wajo AI,Rianna Zhou,rianna@wajo.ai,Testing when fo says it finished a task,"Hi Rianna,
+EM-0002,CT-0057,CO-1581,Wajo AI,Rianna Zhou,rianna@wajo.ai,Testing when fo says it finished a task,"Hi Rianna,
 
 Your post about action agents needing a different kind of evaluation stuck with me. A call getting answered or a browser flow reaching the last page doesn't necessarily mean the user's task was done correctly. That's the failure mode I worked on in GroundWorks at UIUC: we changed requirements or tool outcomes mid-conversation, then checked the agent's claims against the recorded evidence. I ran the evaluations and analyzed the failures across five agents.
 
@@ -31,7 +31,7 @@ Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com
 Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
 
 No worries either way. Thanks for your time.",not_sent,
-EM-0003,CT-0058,CO-1555,Corello,Carlos Maiguel,carlos.maiguel@corello.ai,Corello's scattered-data problem and a summer internship,"Hi Carlos,
+EM-0003,CT-0058,CO-1582,Corello,Carlos Maiguel,carlos.maiguel@corello.ai,Corello's scattered-data problem and a summer internship,"Hi Carlos,
 
 Your conversation about manufacturers having years of data but much of the useful know-how still living in people's heads caught my attention. The integration problem felt familiar. At MegaSVS, I help build Python pipelines to move more than 1,000 HubSpot and PandaDoc records into a Supabase-backed CRM. The hard part is making data from different sources usable together without losing what each record means.
 
@@ -77,7 +77,7 @@ Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com
 Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
 
 No worries either way. Thanks for your time.",not_sent,
-EM-0006,CT-0061,CO-1556,Pure,Trey Benedict,trey@collectpure.com,Pure's order book and the Summer 2027 product internship,"Hi Trey,
+EM-0006,CT-0061,CO-1583,Pure,Trey Benedict,trey@collectpure.com,Pure's order book and the Summer 2027 product internship,"Hi Trey,
 
 I saw your post about bringing visible prices and an order-book-style marketplace to precious metals. That is a much harder product problem than just putting listings online: a buyer has to trust the price, the item, and the handoff after the trade.
 
@@ -979,3 +979,297 @@ Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com
 Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
 
 No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0070,CT-0086,CO-1554,Greptile,Daksh Gupta,https://linkedin.com/in/dakshg,Codebase context and Mnemostack's retrieval layer,"Hi Daksh,
+
+Greptile reviewing 1%+ of all GitHub PRs daily with full codebase context is the validation layer AI-generated code actually needs. My adjacent build is Mnemostack: dependency-aware code retrieval with tree-sitter chunking, FAISS HNSW + BM25 fusion, call-graph BFS, exposed as eight MCP tools with 150+ tests.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Greptile consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://www.linkedin.com/posts/y-combinator_greptile-yc-w24-has-raised-50-million-activity-7518030823040757760-pDhs,"AI code review agents with full codebase context; reviews 1%+ of all GitHub PRs daily; 22k+ teams incl. Nvidia, Coinbase, Vanta",Mnemostack code retrieval; GroundWorks agent evals,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0071,CT-0087,CO-1556,Qodo,Itamar Friedman,https://linkedin.com/in/itamarf,Multi-agent code review and GroundWorks evals,"Hi Itamar,
+
+Qodo's multi-agent approach to code integrity, review plus testing plus remediation across the SDLC, is where agent reliability gets solved in practice. My research is GroundWorks at UIUC: perturbation-based agent evaluation, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Qodo consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://www.qodo.ai/about/,"Agentic code integrity platform: PR review, testing, quality across SDLC; 15+ agentic workflows",GroundWorks evals; Mnemostack,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0072,CT-0088,CO-1557,Zed Industries,Nathan Sobo,https://linkedin.com/in/nathan-sobo-92b46720,Zed's AI agent and the retrieval context problem,"Hi Nathan,
+
+Zed's bet that an editor should be fast, open, and multiplayer-native is rare discipline, and the built-in agent plus on-device next-edit model is a smart direction. My adjacent work is Mnemostack: dependency-aware code retrieval (tree-sitter, FAISS HNSW + BM25, call-graph BFS, eight MCP tools, 150+ tests).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Zed consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://zed.dev/team,Open-source multiplayer code editor in Rust with built-in AI agent and OS-level next-edit model,Mnemostack,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0073,CT-0089,CO-1558,Temporal Technologies,Samar Abbas,https://linkedin.com/in/samar-abbas-381997,Durable execution for agents and Meter's reliability design,"Hi Samar,
+
+Durable execution is exactly the reliability primitive agents need: retries without duplicates, timers, and recovery as programming primitives. My adjacent build is Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting, SSE usage parsing, a circuit breaker, and a security audit. I also studied agent failure modes in GroundWorks at UIUC (1,040 paired evaluations, ~47% failure under perturbation, ICLR 2027 submission).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Temporal consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://temporal.io/about,Open-source durable execution platform for reliable backend workflows and AI agents; ~570 employees,Meter reliability patterns; agent orchestration,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0074,CT-0090,CO-1559,Inngest,Tony Holdstock-Brown,https://linkedin.com/in/tonyhb,Event-driven durable functions for agents,"Hi Tony,
+
+Inngest making event-driven durable functions a building block is the right primitive for agent workflows that span retries, timers, and long-running tasks. My adjacent work is Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting, SSE parsing, and a circuit breaker, plus GroundWorks at UIUC studying how agents fail mid-task (ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Inngest consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://www.inngest.com/about,Serverless event-driven durable functions and agent workflow platform; $20M Series A Sep 2026,agent orchestration; Meter event flows,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0075,CT-0091,CO-1560,LiveKit,Russ d'Sa,https://linkedin.com/in/russelldsa,Agents in production and GroundWorks failure modes,"Hi Russ,
+
+LiveKit owning the full stack for voice/video agents in production, framework plus observability plus testing, is the infrastructure layer this category needs. My research sits right on the failure modes: GroundWorks at UIUC, 30 perturbation operators, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would LiveKit consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://livekit.io,"Open-source framework and cloud for building, testing, deploying voice/video AI agents in production; $1B valuation",GroundWorks agent evals; multi-agent orchestration,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0076,CT-0092,CO-1561,Supabase,Paul Copplestone,https://www.linkedin.com/in/paulcopplestone,Supabase backend and the adaptive platform I deployed,"Hi Paul,
+
+Supabase making Postgres the default backend for a new generation of apps is a good bet, and the Turso acquisition extends that to the edge. My closest production work deployed exactly this stack: an adaptive learning platform on Supabase (Postgres, auth, realtime) plus a seven-agent FastAPI backend on Cloud Run and Vercel.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Supabase consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://supabase.com/careers,"Open-source Firebase alternative: Postgres, auth, realtime, storage, edge functions; acquired Turso Oct 2026",adaptive learning platform (Supabase backend); document pipelines,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0077,CT-0093,CO-1564,Convex,Jamie Turner,https://linkedin.com/in/jamwt,Reactive backend and 1M active backends,"Hi Jamie,
+
+Convex hitting 1M active backends with 10x revenue growth says the reactive-backend thesis is working. My relevant build is an adaptive learning platform whose backend combined FastAPI agents, Supabase Postgres, and real-time updates, plus document pipelines at MegaSVS migrating 1,000+ records with validation.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Convex consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://www.convex.dev/about-us,"Open-source reactive backend platform: database, functions, auth, AI gateway; 1M+ active backends",adaptive learning platform backend; mobile apps,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0078,CT-0094,CO-1565,Upstash,Enes Akar,https://linkedin.com/in/enesakar,Agent DB branching and Meter's isolation design,"Hi Enes,
+
+Your Branching launch is the right answer to 'what happens when the agent gets it wrong': give the agent an isolated copy, keep production untouched. I built the same instinct into Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting under concurrency, dual-protocol SSE parsing, circuit breaker, and security audit.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Upstash consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://upstash.com/blog/story-of-upstash,"Serverless Redis, Vector, QStash, Workflow; agent-facing DB branching feature",agent infrastructure; document pipelines,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0079,CT-0095,CO-1566,PlanetScale,Sam Lambert,https://linkedin.com/in/isamlambert,Vitess at scale and pipeline reliability,"Hi Sam,
+
+PlanetScale being built by the Vitess creators means the hard scaling problems are home turf. My adjacent experience is building reliable data pipelines: Alpha Engine at QuantHQ (22 analyzers, 25+ sources, 1,009 tests) and CRM migration pipelines at MegaSVS.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would PlanetScale consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://planetscale.com,Managed MySQL (Vitess) and Postgres (Neki); Vitess creators; ~104 employees,Alpha Engine data pipelines,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0080,CT-0096,CO-1568,Drata,Adam Markowitz,https://linkedin.com/in/markowitzadam,Agentic trust management and document evidence pipelines,"Hi Adam,
+
+Drata's agentic trust-management direction, AI mapping policies to controls with human approval, is compliance automation done right. My relevant background is document-heavy pipelines: at MegaSVS I lead Python pipelines migrating 1,000+ records with field mappings, validation, and exception reporting.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Drata consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://drata.com/about,"AI-native agentic trust management platform: automated compliance, risk, security reviews; 8,000+ orgs",document pipelines; regulated workflows,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0081,CT-0097,CO-1569,Socket,Feross Aboukhadijeh,https://linkedin.com/in/feross,Supply-chain security for AI agents,"Hi Feross,
+
+Socket blocking malicious packages before a developer, build server, or AI agent can install them is exactly the threat model the agent era creates. My adjacent work is dependency-aware analysis in Mnemostack (tree-sitter parsing, call-graph BFS over repo structure) and a security audit layer in Meter.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Socket consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://socket.dev/about,Developer-first supply-chain security blocking malicious/vulnerable OSS packages before install; protects AI coding agents,Mnemostack dependency analysis; security-minded infra,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0082,CT-0098,CO-1570,Apollo.io,Tim Zheng,https://linkedin.com/in/tim-zheng,Apollo's AI GTM system and agent workflows,"Hi Tim,
+
+Apollo combining data, intelligence, and execution in one GTM loop is a strong systems bet. My relevant experience is orchestrating multi-agent backends: a seven-agent FastAPI system with Bayesian Knowledge Tracing for an adaptive learning platform, plus LLM cost-governance work in Meter.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. If there's a fit on the engineering side at Apollo, I'd be glad to talk. I'll also apply through formal channels.
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://www.apollo.io/newsroom/announcements/apollo-appoints-matt-curl-as-chief-executive-officer-co-founder-tim-zheng-to-continue-as-chairman,"AI GTM system: data, intelligence, execution; ~$200M ARR, 100k paying customers; Matt Curl CEO Feb 2026",document pipelines; data systems,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0083,CT-0099,CO-1571,Attio,Nicolas Sharp,https://linkedin.com/in/nicolas-sharp-a92726b1,Agentic CRM and the MCP dev platform,"Hi Nicolas,
+
+Attio treating the CRM as a context layer plus agent orchestration, with MCP/API/SDK for builders, is the right architecture for agentic revenue. My adjacent work is Mnemostack: eight MCP tools over dependency-aware code retrieval, plus a seven-agent FastAPI backend.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Attio consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://attio.com/about,"Agentic CRM: unified context layer, revenue agents, automations, dev platform (MCP/API/SDK); 5,000+ customers",AI learning platform agents; document pipelines,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0084,CT-0100,CO-1572,Gong,Amit Bendov,https://linkedin.com/in/amitbendov,Revenue agents and eval-driven AI quality,"Hi Amit,
+
+Gong's revenue agents working alongside people, with context, permissions, and oversight, is applied agent design at enterprise scale. My research is GroundWorks at UIUC: perturbation-based agent evaluation showing where agents' accounts diverge from recorded evidence (1,040 paired evaluations, ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. If there's a fit at Gong, I'd be glad to talk; I'll also apply through formal channels.
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://www.gong.io/about,"Revenue AI platform: conversation intelligence + agents for GTM teams; $7.25B valuation; 5,000+ orgs",AI learning platform agents,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0085,CT-0101,CO-1574,Cline,Saoud Rizwan,https://linkedin.com/in/saoud-rizwan,Open-source coding agent and MCP tools,"Hi Saoud,
+
+Cline being open-source, model-agnostic, and MCP-native is why 11M+ developers trust it with real work. My adjacent build is Mnemostack: eight MCP tools exposing dependency-aware code retrieval (tree-sitter, FAISS + BM25 fusion, call-graph BFS, 150+ tests).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Cline consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://cline.bot,Open-source AI coding agent with Plan/Act modes and MCP integration; 11M+ developers; $32M raised,Mnemostack MCP tools; agent workflows,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0086,CT-0102,CO-1576,Vals AI,Rayan Krishnan,https://linkedin.com/in/rayankrishnan,Independent benchmarks and GroundWorks methodology,"Hi Rayan,
+
+Vals' argument that model benchmarks must be independent and continuously evolving because public ones saturate and get gamed is exactly the problem space my research addresses. GroundWorks at UIUC is a perturbation-based agent evaluation study: 30 operators, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Vals consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://www.vals.ai/,"Independent, continuously evolving benchmarks for LLMs on real-world industry tasks; a16z-backed",GroundWorks eval methodology (direct adjacency),speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0087,CT-0103,CO-1577,TrueFoundry,Nikunj Bajaj,https://linkedin.com/in/nikunj-bajaj-10476824,MCP gateway and Meter's LLM proxy,"Hi Nikunj,
+
+TrueFoundry's LLM + MCP + Agent gateway as a single governed control plane is the enterprise version of what I built small: Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting, dual-protocol SSE parsing, circuit breaker, and security audit.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would TrueFoundry consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://www.truefoundry.com,Enterprise AI Gateway: LLM/MCP/Agent gateway + deployment; SOC2/HIPAA/ITAR; Fortune 500 customers,Meter LLM proxy; Mnemostack MCP tools,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0088,CT-0104,CO-1578,Restate,Stephan Ewen,https://linkedin.com/in/stephanewen,Durable execution for agents and GroundWorks failure modes,"Hi Stephan,
+
+Restate making durable execution a building block for every agent is the right call, and powering Replit Agent proves it in production. My research is GroundWorks at UIUC: agents fail mid-task when requirements or tool outcomes change plausibly; we measured it with 30 perturbation operators and 1,040 paired evaluations (~47% failure on perturbed scenarios, ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Restate consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://restate.dev/about,"Lightweight durable execution runtime for AI agents, workflows, microservices; powers Replit Agent; $20M Series A",Meter reliability; GroundWorks agent failure modes,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0089,CT-0105,CO-1579,Fivetran,George Fraser,https://linkedin.com/in/george-fraser-a0219230,Reliable data pipelines and Alpha Engine,"Hi George,
+
+Fivetran making data movement invisible is the unglamorous infrastructure everything else depends on, and the dbt merger extends that to transformation. My relevant work is deterministic pipelines: Alpha Engine at QuantHQ (22 analyzers, 25+ sources with failover, no-lookahead backtesting, 1,009 tests) and CRM migration pipelines at MegaSVS.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Fivetran consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://www.fivetran.com/careers,"Automated data movement platform; merged with dbt Labs Jun 2026; ~1,500 employees; YC W13",Alpha Engine data pipelines; MegaSVS pipelines,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,"linkedin_message channel: paste into LinkedIn DM, not email"
+EM-0090,CT-0106,CO-1580,Hightouch,Kashish Gupta,kashish@hightouch.com,Agentic marketing platform and multi-agent backends,"Hi Kashish,
+
+Hightouch's agentic marketing direction, AI agents planning and executing campaigns on real customer data, is applied agent work at scale. My closest build is a seven-agent FastAPI backend for an adaptive learning platform, plus LLM cost-governance work in Meter.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Hightouch consider a student engineer this summer?
+
+Best,
+Shubh Jain
+UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu
+Portfolio: https://infoshubhjain.github.io/ | LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | GitHub: https://github.com/infoshubhjain",https://hightouch.com,Agentic marketing platform (CDP + AI agents for marketers); publishes founder emails,AI learning platform agents,speculative,2026-12-02,2026-12-09,"Hi {first_name},
+
+Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way. Thanks for your time.",not_sent,

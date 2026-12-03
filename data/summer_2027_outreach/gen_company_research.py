@@ -659,6 +659,303 @@ c("Gooseworks", website="", industry="Software", sub_industry="GTM agents",
   recommended_outreach_strategy="contact_founder", priority_tier="Tier 3", overall_score="62",
   source_ids="SRC-011", research_notes="YC W23; Shiv Sakhuja and Himanshu Bamoria ex-Athina AI (evals background)")
 
+# ---------- Batch 3 additions: devtools / agent infra / data / product / security ----------
+def c3(name, **kw):
+    kw.setdefault("uiuc_connection","not_uiuc"); kw.setdefault("internship_potential","speculative")
+    kw.setdefault("internship_status","speculative_outreach"); kw.setdefault("source_ids","SRC-012")
+    kw.setdefault("last_verified","2026-12-02")
+    c(name, **kw)
+
+c3("Greptile", website="https://greptile.com", industry="Software", sub_industry="AI code review",
+  company_description="AI code review agents with full codebase context; reviews 1%+ of all GitHub PRs daily; 22k+ teams incl. Nvidia, Coinbase, Vanta",
+  headquarters="San Francisco", founded_year="2023", company_stage="growth", funding_amount="$50M Series B",
+  latest_funding_round="Series B", latest_funding_year="2026",
+  relevant_technologies="codebase context retrieval; PR review agents; AI validation",
+  relevant_products="Greptile code review agent", technical_fit_score="92", project_relevance_score="88",
+  relevant_project="Mnemostack code retrieval; GroundWorks agent evals",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 1", overall_score="90",
+  research_notes="YC W24; ~42 employees; $50M Series B Oct 2026; Daksh Gupta CEO; direct adjacency to code-context work")
+
+c3("Graphite", website="https://graphite.com", industry="Software", sub_industry="Code review",
+  company_description="AI code review platform for stacked PRs; joined Cursor Dec 2025",
+  headquarters="New York", founded_year="2020", company_stage="acquired", funding_amount="$74.2M raised",
+  latest_funding_round="acquisition", latest_funding_year="2025",
+  relevant_technologies="code review; stacked diffs; AI review",
+  relevant_products="Graphite platform", technical_fit_score="75", project_relevance_score="70",
+  relevant_project="Mnemostack",
+  company_status="acquired", recommended_outreach_strategy="monitor; part of Cursor/SpaceXAI",
+  priority_tier="Tier 3", overall_score="60",
+  research_notes="Acquired by Cursor Dec 2025; Cursor acquired by SpaceX Aug 2026; monitor only")
+
+c3("Qodo", website="https://www.qodo.ai", industry="Software", sub_industry="Code integrity",
+  company_description="Agentic code integrity platform: PR review, testing, quality across SDLC; 15+ agentic workflows",
+  headquarters="New York", founded_year="2022", company_stage="growth", funding_amount="$120.6M raised",
+  latest_funding_round="growth", latest_funding_year="2025",
+  relevant_technologies="multi-agent code review; automated testing; codebase understanding",
+  relevant_products="Qodo platform", technical_fit_score="85", project_relevance_score="80",
+  relevant_project="GroundWorks evals; Mnemostack",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 2", overall_score="82",
+  research_notes="Ex-Codium; Itamar Friedman CEO (Boston/Tel Aviv); 128 employees; enterprise code-integrity focus")
+
+c3("Zed Industries", website="https://zed.dev", industry="Software", sub_industry="Code editor",
+  company_description="Open-source multiplayer code editor in Rust with built-in AI agent and OS-level next-edit model",
+  headquarters="Remote", founded_year="2021", company_stage="growth",
+  relevant_technologies="Rust systems; collaborative editing; local AI models; editor internals",
+  relevant_products="Zed editor", technical_fit_score="80", project_relevance_score="72",
+  relevant_project="Mnemostack",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 2", overall_score="76",
+  research_notes="Nathan Sobo CEO (Atom/Electron creator, ex-GitHub); Max Brunsfeld co-founder; fully OSS")
+
+c3("Temporal Technologies", website="https://temporal.io", industry="Software", sub_industry="Durable execution",
+  company_description="Open-source durable execution platform for reliable backend workflows and AI agents; ~570 employees",
+  headquarters="Bellevue", founded_year="2019", company_stage="late stage", funding_amount="$754.5M raised",
+  latest_funding_round="growth", latest_funding_year="2025",
+  relevant_technologies="durable execution; workflow orchestration; distributed systems; agent reliability",
+  relevant_products="Temporal platform", technical_fit_score="85", project_relevance_score="78",
+  relevant_project="Meter reliability patterns; agent orchestration",
+  company_status="operating", recommended_outreach_strategy="apply_via_careers; contact_cto",
+  priority_tier="Tier 2", overall_score="80",
+  research_notes="Samar Abbas CEO, Maxim Fateev CTO (ex-AWS SQS/SWF, Uber Cadence); customers incl. Stripe, Datadog, Snap")
+
+c3("Inngest", website="https://www.inngest.com", industry="Software", sub_industry="Event-driven workflows",
+  company_description="Serverless event-driven durable functions and agent workflow platform; $20M Series A Sep 2026",
+  headquarters="San Francisco", founded_year="2021", company_stage="seed", funding_amount="$20M Series A",
+  latest_funding_round="Series A", latest_funding_year="2026",
+  relevant_technologies="event-driven workflows; durable functions; agent orchestration",
+  relevant_products="Inngest platform", technical_fit_score="78", project_relevance_score="75",
+  relevant_project="agent orchestration; Meter event flows",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="72",
+  research_notes="Tony Holdstock-Brown CEO, Dan Farrelly CTO; open-core; ex-Docker")
+
+c3("LiveKit", website="https://livekit.io", industry="Software", sub_industry="Realtime AI agents",
+  company_description="Open-source framework and cloud for building, testing, deploying voice/video AI agents in production; $1B valuation",
+  headquarters="San Jose", founded_year="2021", company_stage="late stage", funding_amount="$181M raised",
+  latest_funding_round="Series C", latest_funding_year="2026",
+  relevant_technologies="WebRTC; voice agents; agent observability; realtime systems",
+  relevant_products="LiveKit Agents platform", technical_fit_score="85", project_relevance_score="82",
+  relevant_project="GroundWorks agent evals; multi-agent orchestration",
+  company_status="operating", recommended_outreach_strategy="contact_founder; apply_via_careers",
+  priority_tier="Tier 1", overall_score="84",
+  research_notes="Russ d'Sa CEO, David Zhao CTO; $100M Series C at $1B Jan 2026; 178 employees; agent testing/observability built in")
+
+c3("Supabase", website="https://supabase.com", industry="Software", sub_industry="Backend platform",
+  company_description="Open-source Firebase alternative: Postgres, auth, realtime, storage, edge functions; acquired Turso Oct 2026",
+  headquarters="San Francisco", founded_year="2020", company_stage="late stage", funding_amount="Series F Jun 2026",
+  latest_funding_round="Series F", latest_funding_year="2026", accelerator="Y Combinator S20",
+  relevant_technologies="Postgres; realtime; auth; edge functions; vector",
+  relevant_products="Supabase platform", technical_fit_score="78", project_relevance_score="70",
+  relevant_project="adaptive learning platform (Supabase backend); document pipelines",
+  company_status="operating", recommended_outreach_strategy="apply_via_careers",
+  priority_tier="Tier 2", overall_score="74",
+  research_notes="Paul Copplestone CEO; ~120 employees; acquired Turso Oct 2026; 100k GitHub stars")
+
+c3("Turso", website="https://turso.tech", industry="Software", sub_industry="Edge databases",
+  company_description="LibSQL/SQLite edge database; acquired by Supabase Oct 2026",
+  headquarters="San Francisco", founded_year="2022", company_stage="acquired",
+  relevant_technologies="embedded replicas; edge SQLite; sync",
+  relevant_products="Turso platform", technical_fit_score="65", project_relevance_score="55",
+  relevant_project="mobile apps", internship_potential="speculative",
+  company_status="acquired", recommended_outreach_strategy="monitor; part of Supabase",
+  priority_tier="Tier 3", overall_score="50",
+  research_notes="Acquired by Supabase Oct 2026")
+
+c3("Neon", website="https://neon.com", industry="Software", sub_industry="Serverless Postgres",
+  company_description="Serverless Postgres with separated storage/compute, branching; acquired by Databricks May 2025 for ~$1B",
+  headquarters="San Francisco", founded_year="2021", company_stage="acquired", funding_amount="$429M raised",
+  latest_funding_round="acquisition", latest_funding_year="2025",
+  relevant_technologies="serverless Postgres; branching; agent-created databases",
+  relevant_products="Neon/Lakebase", technical_fit_score="72", project_relevance_score="60",
+  relevant_project="document pipelines; backend", internship_potential="speculative",
+  company_status="acquired", recommended_outreach_strategy="monitor; Lakebase inside Databricks",
+  priority_tier="Tier 3", overall_score="55",
+  research_notes="Acquired by Databricks ~$1B May 2025; powers Databricks Lakebase")
+
+c3("Convex", website="https://www.convex.dev", industry="Software", sub_industry="Reactive backend",
+  company_description="Open-source reactive backend platform: database, functions, auth, AI gateway; 1M+ active backends",
+  headquarters="San Francisco", founded_year="2020", company_stage="growth", funding_amount="$79.6M raised",
+  latest_funding_round="Series B", latest_funding_year="2025",
+  relevant_technologies="reactive database; TypeScript backend; real-time sync; AI model gateway",
+  relevant_products="Convex platform", technical_fit_score="80", project_relevance_score="75",
+  relevant_project="adaptive learning platform backend; mobile apps",
+  company_status="operating", recommended_outreach_strategy="contact_founder; apply_via_careers",
+  priority_tier="Tier 2", overall_score="76",
+  research_notes="Jamie Turner CEO, James Cowling CTO (ex-Dropbox storage); revenue 10x in 2025")
+
+c3("Upstash", website="https://upstash.com", industry="Software", sub_industry="Serverless data",
+  company_description="Serverless Redis, Vector, QStash, Workflow; agent-facing DB branching feature",
+  headquarters="San Jose", founded_year="2021", company_stage="seed", funding_amount="$10M+ raised",
+  latest_funding_round="seed", latest_funding_year="2024", investors="Andreessen Horowitz",
+  relevant_technologies="serverless Redis; vector search; agent DB isolation",
+  relevant_products="Upstash platform", technical_fit_score="72", project_relevance_score="68",
+  relevant_project="agent infrastructure; document pipelines",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="68",
+  research_notes="Enes Akar CEO, Mehmet Dogan CTO; shipped agent DB branching Nov 2026")
+
+c3("PlanetScale", website="https://planetscale.com", industry="Software", sub_industry="Managed databases",
+  company_description="Managed MySQL (Vitess) and Postgres (Neki); Vitess creators; ~104 employees",
+  headquarters="San Francisco", founded_year="2018", company_stage="growth", funding_amount="$105M raised",
+  latest_funding_round="growth", latest_funding_year="2024",
+  relevant_technologies="Vitess; distributed SQL; Postgres sharding",
+  relevant_products="PlanetScale platform", technical_fit_score="70", project_relevance_score="60",
+  relevant_project="Alpha Engine data pipelines", internship_potential="speculative",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="64",
+  research_notes="Sam Lambert CEO; co-creator of Vitess")
+
+c3("Snyk", website="https://snyk.io", industry="Software", sub_industry="Developer security",
+  company_description="Developer security and AI trust platform securing GenAI code, AI-native apps, agentic systems; 4,800+ customers",
+  headquarters="Boston", founded_year="2015", company_stage="late stage",
+  relevant_technologies="SAST/dependencies; AI security; agentic system security",
+  relevant_products="Snyk platform", technical_fit_score="72", project_relevance_score="65",
+  relevant_project="Meter security audit; GroundWorks safety",
+  company_status="operating", recommended_outreach_strategy="apply_via_careers",
+  priority_tier="Tier 3", overall_score="66",
+  research_notes="Guy Podjarny founder/chairman (now Tessl CEO); Peter McKay departed Apr 2026, interim CEO Ken MacAskill")
+
+c3("Drata", website="https://drata.com", industry="Software", sub_industry="Compliance automation",
+  company_description="AI-native agentic trust management platform: automated compliance, risk, security reviews; 8,000+ orgs",
+  headquarters="San Francisco", founded_year="2020", company_stage="late stage", funding_amount="$328M+ raised",
+  latest_funding_round="Series C", latest_funding_year="2022",
+  relevant_technologies="compliance automation; AI policy mapping; evidence collection",
+  relevant_products="Drata platform", technical_fit_score="68", project_relevance_score="62",
+  relevant_project="document pipelines; regulated workflows",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="62",
+  research_notes="Adam Markowitz CEO; $100M+ ARR; ex-NASA aerospace engineer")
+
+c3("Socket", website="https://socket.dev", industry="Software", sub_industry="Supply-chain security",
+  company_description="Developer-first supply-chain security blocking malicious/vulnerable OSS packages before install; protects AI coding agents",
+  headquarters="San Francisco", founded_year="2020", company_stage="growth",
+  relevant_technologies="dependency analysis; malware detection; AI-agent install blocking",
+  relevant_products="Socket platform", technical_fit_score="75", project_relevance_score="70",
+  relevant_project="Mnemostack dependency analysis; security-minded infra",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 2", overall_score="72",
+  research_notes="Feross Aboukhadijeh CEO (WebTorrent/StandardJS, Stanford CS253); customers incl. 4 of Magnificent Seven")
+
+c3("Apollo.io", website="https://www.apollo.io", industry="Software", sub_industry="GTM platform",
+  company_description="AI GTM system: data, intelligence, execution; ~$200M ARR, 100k paying customers; Matt Curl CEO Feb 2026",
+  headquarters="San Francisco", founded_year="2015", company_stage="late stage", funding_amount="$251M raised",
+  latest_funding_round="Series D", latest_funding_year="2024",
+  relevant_technologies="data enrichment; sales engagement; AI agents for GTM",
+  relevant_products="Apollo platform", technical_fit_score="65", project_relevance_score="60",
+  relevant_project="document pipelines; data systems", internship_potential="speculative",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="62",
+  research_notes="Tim Zheng founder/chairman; Matt Curl CEO (ex-COO); Tim remains actively involved")
+
+c3("Attio", website="https://attio.com", industry="Software", sub_industry="Agentic CRM",
+  company_description="Agentic CRM: unified context layer, revenue agents, automations, dev platform (MCP/API/SDK); 5,000+ customers",
+  headquarters="London", founded_year="2019", company_stage="growth", funding_amount="$72.5M+ raised",
+  latest_funding_round="Series B", latest_funding_year="2025",
+  relevant_technologies="CRM data model; agents; MCP/API/SDK dev platform",
+  relevant_products="Attio platform", technical_fit_score="78", project_relevance_score="75",
+  relevant_project="AI learning platform agents; document pipelines",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 2", overall_score="76",
+  research_notes="Nicolas Sharp CEO, Alexander Christie CTO; $52M Series B GV Aug 2025")
+
+c3("Gong", website="https://www.gong.io", industry="Software", sub_industry="Revenue AI",
+  company_description="Revenue AI platform: conversation intelligence + agents for GTM teams; $7.25B valuation; 5,000+ orgs",
+  headquarters="San Francisco", founded_year="2015", company_stage="late stage", funding_amount="$588M raised",
+  latest_funding_round="Series E", latest_funding_year="2021",
+  relevant_technologies="conversation AI; revenue agents; large-scale ML",
+  relevant_products="Gong platform", technical_fit_score="70", project_relevance_score="65",
+  relevant_project="AI learning platform agents", internship_potential="speculative",
+  company_status="operating", recommended_outreach_strategy="apply_via_careers",
+  priority_tier="Tier 3", overall_score="64",
+  research_notes="Amit Bendov CEO; hiring mainly via formal channels")
+
+c3("Navan", website="https://navan.com", industry="Software", sub_industry="Business travel",
+  company_description="Public AI-powered business travel and expense platform; formerly TripActions; ~2,800 employees",
+  headquarters="Palo Alto", founded_year="2015", company_stage="public", funding_amount="public (NAVN)",
+  relevant_technologies="travel platform; expense automation; AI agents (Navan Edge)",
+  relevant_products="Navan platform", technical_fit_score="62", project_relevance_score="55",
+  relevant_project="document pipelines", internship_potential="formal_internship_only",
+  internship_status="apply_via_careers_only",
+  company_status="operating", recommended_outreach_strategy="apply_via_careers",
+  priority_tier="Tier 3", overall_score="55",
+  research_notes="Ariel Cohen CEO, Ilan Twig CTO; public company; formal channels only")
+
+c3("Cline", website="https://cline.bot", industry="Software", sub_industry="AI coding agent",
+  company_description="Open-source AI coding agent with Plan/Act modes and MCP integration; 11M+ developers; $32M raised",
+  headquarters="San Francisco", founded_year="2024", company_stage="growth", funding_amount="$32M raised",
+  latest_funding_round="Series A", latest_funding_year="2025",
+  relevant_technologies="open-source coding agents; MCP; model-agnostic inference",
+  relevant_products="Cline agent", technical_fit_score="90", project_relevance_score="85",
+  relevant_project="Mnemostack MCP tools; agent workflows",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 1", overall_score="86",
+  research_notes="Saoud Rizwan founder/CEO (UCSD); Emergence/Pace led; 57k+ GitHub stars")
+
+c3("Freeplay", website="https://freeplay.ai", industry="Software", sub_industry="LLM evals",
+  company_description="Evals/observability platform for GenAI products; permanently closed Apr 2026",
+  headquarters="Boulder", founded_year="2022", company_stage="closed",
+  relevant_technologies="LLM evals; monitoring; human-in-the-loop analysis",
+  relevant_products="Freeplay platform", technical_fit_score="70", project_relevance_score="65",
+  relevant_project="GroundWorks", internship_potential="none",
+  internship_status="company_closed",
+  company_status="closed", recommended_outreach_strategy="monitor",
+  priority_tier="Tier 3", overall_score="40",
+  research_notes="CLOSED Apr 2026; CEO Ian Cairns joined NVIDIA; do not outreach")
+
+c3("Vals AI", website="https://www.vals.ai", industry="Software", sub_industry="Model benchmarks",
+  company_description="Independent, continuously evolving benchmarks for LLMs on real-world industry tasks; a16z-backed",
+  headquarters="San Francisco", founded_year="2023", company_stage="seed",
+  relevant_technologies="model evaluation; private benchmarks; eval methodology",
+  relevant_products="Vals benchmarks", technical_fit_score="88", project_relevance_score="90",
+  relevant_project="GroundWorks eval methodology (direct adjacency)",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 1", overall_score="88",
+  research_notes="Rayan Krishnan co-founder/CEO (Stanford SAIL, ex-Palantir), Langston Nashold CTO; contact@vals.ai published")
+
+c3("TrueFoundry", website="https://www.truefoundry.com", industry="Software", sub_industry="AI gateway",
+  company_description="Enterprise AI Gateway: LLM/MCP/Agent gateway + deployment; SOC2/HIPAA/ITAR; Fortune 500 customers",
+  headquarters="San Francisco", founded_year="2021", company_stage="growth",
+  relevant_technologies="LLM gateway; MCP gateway; agent governance; Kubernetes AI infra",
+  relevant_products="TrueFoundry platform", technical_fit_score="85", project_relevance_score="82",
+  relevant_project="Meter LLM proxy; Mnemostack MCP tools",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 1", overall_score="84",
+  research_notes="Nikunj Bajaj CEO (UC Berkeley MS, ex-Facebook ML lead); Sequoia/Intel Capital backed; 137 employees")
+
+c3("Restate", website="https://restate.dev", industry="Software", sub_industry="Durable execution",
+  company_description="Lightweight durable execution runtime for AI agents, workflows, microservices; powers Replit Agent; $20M Series A",
+  headquarters="Berlin", founded_year="2022", company_stage="seed", funding_amount="$20M Series A",
+  latest_funding_round="Series A", latest_funding_year="2026",
+  relevant_technologies="durable execution; agent reliability; idempotency; distributed state",
+  relevant_products="Restate runtime", technical_fit_score="88", project_relevance_score="82",
+  relevant_project="Meter reliability; GroundWorks agent failure modes",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 1", overall_score="85",
+  research_notes="Stephan Ewen founder/CEO (Apache Flink co-creator, ex-dataArtisans CTO); 24 employees; hiring")
+
+c3("Fivetran", website="https://www.fivetran.com", industry="Software", sub_industry="Data pipelines",
+  company_description="Automated data movement platform; merged with dbt Labs Jun 2026; ~1,500 employees; YC W13",
+  headquarters="Oakland", founded_year="2012", company_stage="late stage", accelerator="Y Combinator W13",
+  relevant_technologies="ELT pipelines; 300+ connectors; data integration",
+  relevant_products="Fivetran platform", technical_fit_score="70", project_relevance_score="62",
+  relevant_project="Alpha Engine data pipelines; MegaSVS pipelines", internship_potential="formal_internship",
+  internship_status="apply_via_careers",
+  company_status="operating", recommended_outreach_strategy="apply_via_careers",
+  priority_tier="Tier 3", overall_score="62",
+  research_notes="George Fraser CEO, Taylor Brown co-founder; dbt Labs merged Jun 2026; Tristan Handy now President")
+
+c3("Hightouch", website="https://hightouch.com", industry="Software", sub_industry="Agentic marketing",
+  company_description="Agentic marketing platform (CDP + AI agents for marketers); publishes founder emails",
+  headquarters="San Francisco", founded_year="2019", company_stage="growth", accelerator="Y Combinator S19",
+  relevant_technologies="data activation; AI agents; composable CDP",
+  relevant_products="Hightouch platform", technical_fit_score="68", project_relevance_score="62",
+  relevant_project="AI learning platform agents", internship_potential="speculative",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="62",
+  research_notes="Kashish Gupta & Tejas Manohar co-CEOs publish emails on LinkedIn; Josh Curl CTO")
+
 # ---------- Existing outreach targets (migrated drafts, SRC-010) ----------
 c("Quadrillion Labs", website="https://quadrillion.ai", industry="Software", sub_industry="AI research agents",
   company_description="Qualia: research-agent platform; Lemma evaluates whether failed experiments rule out ideas",

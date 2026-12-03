@@ -661,6 +661,196 @@ Congrats on the OpenAI outcome. Promptfoo proving that 350k developers and half 
 I'm a UIUC CS student (Class of 2028) exploring Summer 2027 opportunities. If there's any path into OpenAI's evals or safety engineering as a student, I'd be grateful for a pointer. I'll also apply through formal channels.""",
   "https://www.linkedin.com/posts/ianww_2024-wrapped-for-promptfoo-started-the-activity-7282083813805961216-Fp5y")
 
+# ============ BATCH 3: devtools / agent infra / data / product / security ============
+e("CT-0086","Greptile","Daksh Gupta","linkedin_message","https://linkedin.com/in/dakshg",
+  "Codebase context and Mnemostack's retrieval layer",
+  """Hi Daksh,
+
+Greptile reviewing 1%+ of all GitHub PRs daily with full codebase context is the validation layer AI-generated code actually needs. My adjacent build is Mnemostack: dependency-aware code retrieval with tree-sitter chunking, FAISS HNSW + BM25 fusion, call-graph BFS, exposed as eight MCP tools with 150+ tests.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Greptile consider a student engineer this summer?""",
+  "https://www.linkedin.com/posts/y-combinator_greptile-yc-w24-has-raised-50-million-activity-7518030823040757760-pDhs")
+
+e("CT-0087","Qodo","Itamar Friedman","linkedin_message","https://linkedin.com/in/itamarf",
+  "Multi-agent code review and GroundWorks evals",
+  """Hi Itamar,
+
+Qodo's multi-agent approach to code integrity, review plus testing plus remediation across the SDLC, is where agent reliability gets solved in practice. My research is GroundWorks at UIUC: perturbation-based agent evaluation, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Qodo consider a student engineer this summer?""",
+  "https://www.qodo.ai/about/")
+
+e("CT-0088","Zed Industries","Nathan Sobo","linkedin_message","https://linkedin.com/in/nathan-sobo-92b46720",
+  "Zed's AI agent and the retrieval context problem",
+  """Hi Nathan,
+
+Zed's bet that an editor should be fast, open, and multiplayer-native is rare discipline, and the built-in agent plus on-device next-edit model is a smart direction. My adjacent work is Mnemostack: dependency-aware code retrieval (tree-sitter, FAISS HNSW + BM25, call-graph BFS, eight MCP tools, 150+ tests).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Zed consider a student engineer this summer?""",
+  "https://zed.dev/team")
+
+e("CT-0089","Temporal Technologies","Samar Abbas","linkedin_message","https://linkedin.com/in/samar-abbas-381997",
+  "Durable execution for agents and Meter's reliability design",
+  """Hi Samar,
+
+Durable execution is exactly the reliability primitive agents need: retries without duplicates, timers, and recovery as programming primitives. My adjacent build is Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting, SSE usage parsing, a circuit breaker, and a security audit. I also studied agent failure modes in GroundWorks at UIUC (1,040 paired evaluations, ~47% failure under perturbation, ICLR 2027 submission).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Temporal consider a student engineer this summer?""",
+  "https://temporal.io/about")
+
+e("CT-0090","Inngest","Tony Holdstock-Brown","linkedin_message","https://linkedin.com/in/tonyhb",
+  "Event-driven durable functions for agents",
+  """Hi Tony,
+
+Inngest making event-driven durable functions a building block is the right primitive for agent workflows that span retries, timers, and long-running tasks. My adjacent work is Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting, SSE parsing, and a circuit breaker, plus GroundWorks at UIUC studying how agents fail mid-task (ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Inngest consider a student engineer this summer?""",
+  "https://www.inngest.com/about")
+
+e("CT-0091","LiveKit","Russ d'Sa","linkedin_message","https://linkedin.com/in/russelldsa",
+  "Agents in production and GroundWorks failure modes",
+  """Hi Russ,
+
+LiveKit owning the full stack for voice/video agents in production, framework plus observability plus testing, is the infrastructure layer this category needs. My research sits right on the failure modes: GroundWorks at UIUC, 30 perturbation operators, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would LiveKit consider a student engineer this summer?""",
+  "https://livekit.io")
+
+e("CT-0092","Supabase","Paul Copplestone","linkedin_message","https://www.linkedin.com/in/paulcopplestone",
+  "Supabase backend and the adaptive platform I deployed",
+  """Hi Paul,
+
+Supabase making Postgres the default backend for a new generation of apps is a good bet, and the Turso acquisition extends that to the edge. My closest production work deployed exactly this stack: an adaptive learning platform on Supabase (Postgres, auth, realtime) plus a seven-agent FastAPI backend on Cloud Run and Vercel.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Supabase consider a student engineer this summer?""",
+  "https://supabase.com/careers")
+
+e("CT-0093","Convex","Jamie Turner","linkedin_message","https://linkedin.com/in/jamwt",
+  "Reactive backend and 1M active backends",
+  """Hi Jamie,
+
+Convex hitting 1M active backends with 10x revenue growth says the reactive-backend thesis is working. My relevant build is an adaptive learning platform whose backend combined FastAPI agents, Supabase Postgres, and real-time updates, plus document pipelines at MegaSVS migrating 1,000+ records with validation.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Convex consider a student engineer this summer?""",
+  "https://www.convex.dev/about-us")
+
+e("CT-0094","Upstash","Enes Akar","linkedin_message","https://linkedin.com/in/enesakar",
+  "Agent DB branching and Meter's isolation design",
+  """Hi Enes,
+
+Your Branching launch is the right answer to 'what happens when the agent gets it wrong': give the agent an isolated copy, keep production untouched. I built the same instinct into Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting under concurrency, dual-protocol SSE parsing, circuit breaker, and security audit.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Upstash consider a student engineer this summer?""",
+  "https://upstash.com/blog/story-of-upstash")
+
+e("CT-0095","PlanetScale","Sam Lambert","linkedin_message","https://linkedin.com/in/isamlambert",
+  "Vitess at scale and pipeline reliability",
+  """Hi Sam,
+
+PlanetScale being built by the Vitess creators means the hard scaling problems are home turf. My adjacent experience is building reliable data pipelines: Alpha Engine at QuantHQ (22 analyzers, 25+ sources, 1,009 tests) and CRM migration pipelines at MegaSVS.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would PlanetScale consider a student engineer this summer?""",
+  "https://planetscale.com")
+
+e("CT-0096","Drata","Adam Markowitz","linkedin_message","https://linkedin.com/in/markowitzadam",
+  "Agentic trust management and document evidence pipelines",
+  """Hi Adam,
+
+Drata's agentic trust-management direction, AI mapping policies to controls with human approval, is compliance automation done right. My relevant background is document-heavy pipelines: at MegaSVS I lead Python pipelines migrating 1,000+ records with field mappings, validation, and exception reporting.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Drata consider a student engineer this summer?""",
+  "https://drata.com/about")
+
+e("CT-0097","Socket","Feross Aboukhadijeh","linkedin_message","https://linkedin.com/in/feross",
+  "Supply-chain security for AI agents",
+  """Hi Feross,
+
+Socket blocking malicious packages before a developer, build server, or AI agent can install them is exactly the threat model the agent era creates. My adjacent work is dependency-aware analysis in Mnemostack (tree-sitter parsing, call-graph BFS over repo structure) and a security audit layer in Meter.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Socket consider a student engineer this summer?""",
+  "https://socket.dev/about")
+
+e("CT-0098","Apollo.io","Tim Zheng","linkedin_message","https://linkedin.com/in/tim-zheng",
+  "Apollo's AI GTM system and agent workflows",
+  """Hi Tim,
+
+Apollo combining data, intelligence, and execution in one GTM loop is a strong systems bet. My relevant experience is orchestrating multi-agent backends: a seven-agent FastAPI system with Bayesian Knowledge Tracing for an adaptive learning platform, plus LLM cost-governance work in Meter.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. If there's a fit on the engineering side at Apollo, I'd be glad to talk. I'll also apply through formal channels.""",
+  "https://www.apollo.io/newsroom/announcements/apollo-appoints-matt-curl-as-chief-executive-officer-co-founder-tim-zheng-to-continue-as-chairman")
+
+e("CT-0099","Attio","Nicolas Sharp","linkedin_message","https://linkedin.com/in/nicolas-sharp-a92726b1",
+  "Agentic CRM and the MCP dev platform",
+  """Hi Nicolas,
+
+Attio treating the CRM as a context layer plus agent orchestration, with MCP/API/SDK for builders, is the right architecture for agentic revenue. My adjacent work is Mnemostack: eight MCP tools over dependency-aware code retrieval, plus a seven-agent FastAPI backend.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Attio consider a student engineer this summer?""",
+  "https://attio.com/about")
+
+e("CT-0100","Gong","Amit Bendov","linkedin_message","https://linkedin.com/in/amitbendov",
+  "Revenue agents and eval-driven AI quality",
+  """Hi Amit,
+
+Gong's revenue agents working alongside people, with context, permissions, and oversight, is applied agent design at enterprise scale. My research is GroundWorks at UIUC: perturbation-based agent evaluation showing where agents' accounts diverge from recorded evidence (1,040 paired evaluations, ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. If there's a fit at Gong, I'd be glad to talk; I'll also apply through formal channels.""",
+  "https://www.gong.io/about")
+
+e("CT-0101","Cline","Saoud Rizwan","linkedin_message","https://linkedin.com/in/saoud-rizwan",
+  "Open-source coding agent and MCP tools",
+  """Hi Saoud,
+
+Cline being open-source, model-agnostic, and MCP-native is why 11M+ developers trust it with real work. My adjacent build is Mnemostack: eight MCP tools exposing dependency-aware code retrieval (tree-sitter, FAISS + BM25 fusion, call-graph BFS, 150+ tests).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Cline consider a student engineer this summer?""",
+  "https://cline.bot")
+
+e("CT-0102","Vals AI","Rayan Krishnan","linkedin_message","https://linkedin.com/in/rayankrishnan",
+  "Independent benchmarks and GroundWorks methodology",
+  """Hi Rayan,
+
+Vals' argument that model benchmarks must be independent and continuously evolving because public ones saturate and get gamed is exactly the problem space my research addresses. GroundWorks at UIUC is a perturbation-based agent evaluation study: 30 operators, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Vals consider a student engineer this summer?""",
+  "https://www.vals.ai/")
+
+e("CT-0103","TrueFoundry","Nikunj Bajaj","linkedin_message","https://linkedin.com/in/nikunj-bajaj-10476824",
+  "MCP gateway and Meter's LLM proxy",
+  """Hi Nikunj,
+
+TrueFoundry's LLM + MCP + Agent gateway as a single governed control plane is the enterprise version of what I built small: Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting, dual-protocol SSE parsing, circuit breaker, and security audit.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would TrueFoundry consider a student engineer this summer?""",
+  "https://www.truefoundry.com")
+
+e("CT-0104","Restate","Stephan Ewen","linkedin_message","https://linkedin.com/in/stephanewen",
+  "Durable execution for agents and GroundWorks failure modes",
+  """Hi Stephan,
+
+Restate making durable execution a building block for every agent is the right call, and powering Replit Agent proves it in production. My research is GroundWorks at UIUC: agents fail mid-task when requirements or tool outcomes change plausibly; we measured it with 30 perturbation operators and 1,040 paired evaluations (~47% failure on perturbed scenarios, ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Restate consider a student engineer this summer?""",
+  "https://restate.dev/about")
+
+e("CT-0105","Fivetran","George Fraser","linkedin_message","https://linkedin.com/in/george-fraser-a0219230",
+  "Reliable data pipelines and Alpha Engine",
+  """Hi George,
+
+Fivetran making data movement invisible is the unglamorous infrastructure everything else depends on, and the dbt merger extends that to transformation. My relevant work is deterministic pipelines: Alpha Engine at QuantHQ (22 analyzers, 25+ sources with failover, no-lookahead backtesting, 1,009 tests) and CRM migration pipelines at MegaSVS.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Fivetran consider a student engineer this summer?""",
+  "https://www.fivetran.com/careers")
+
+e("CT-0106","Hightouch","Kashish Gupta","email","kashish@hightouch.com",
+  "Agentic marketing platform and multi-agent backends",
+  """Hi Kashish,
+
+Hightouch's agentic marketing direction, AI agents planning and executing campaigns on real customer data, is applied agent work at scale. My closest build is a seven-agent FastAPI backend for an adaptive learning platform, plus LLM cost-governance work in Meter.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Hightouch consider a student engineer this summer?""",
+  "https://hightouch.com")
+
 # ============ FOLLOW-UP TEMPLATE (stored as reference, not per-contact) ============
 FOLLOWUP = """Hi {first_name},
 
