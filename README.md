@@ -16,6 +16,7 @@ The `status` column starts at `ready_to_apply`; update it to `applied` only afte
 
 - `leads.csv`: companies, roles, sources, status, work-authorization notes
 - `contacts.csv`: public professional profiles and provenance
+- `send_ready_contacts.csv`: named people with a publicly documented email and a personal draft. Check each fit note before sending.
 - `outreach/`: company-specific message drafts
 - `Shubh_Jain_Quadrillion_SWE_Intern_Resume.pdf`: first tailored application resume
 - `quadrillion/RESEARCH_2026-12-02.md`: detailed first-company research, competition correction, contacts, and source links
