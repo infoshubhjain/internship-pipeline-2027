@@ -1,0 +1,705 @@
+#!/usr/bin/env python3
+"""Regenerate company_research.csv with guaranteed column alignment.
+Data is dict-based so missing fields are explicit."""
+import csv
+
+COLS = ["company_name","website","industry","sub_industry","company_description",
+"headquarters","founded_year","employee_count","company_stage","funding_amount",
+"latest_funding_round","latest_funding_year","investors","accelerator",
+"uiuc_connection","uiuc_connection_details","relevant_technologies","relevant_products",
+"technical_fit_score","project_relevance_score","relevant_project","internship_potential",
+"internship_status","careers_page","company_status","recommended_outreach_strategy",
+"priority_tier","overall_score","source_ids","research_notes","last_verified"]
+
+D = "2026-12-02"
+R = []
+def c(name, **kw):
+    row = {k: "" for k in COLS}
+    row["company_name"] = name
+    row["last_verified"] = D
+    row.update(kw)
+    R.append(row)
+
+# ---------- UIUC × YC (SearchAnyone SRC-003 + Landuyt SRC-004) ----------
+c("Driver", website="https://www.driver.ai", industry="Software", sub_industry="AI devtools",
+  company_description="Context layer for codebases; helps AI coding tools understand large repositories",
+  headquarters="San Francisco", founded_year="2024", company_stage="seed", accelerator="Y Combinator W24",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Adam Tilton studied at UIUC before YC",
+  relevant_technologies="LLM context; code search; developer tools", relevant_products="codebase context API",
+  technical_fit_score="85", project_relevance_score="85", relevant_project="Mnemostack",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 1", overall_score="88", source_ids="SRC-003",
+  research_notes="YC W24 company; founder Adam Tilton UIUC alumnus per SearchAnyone directory")
+
+c("GovGuard", website="https://govguard.com", industry="Government", sub_industry="Workflow automation",
+  company_description="Automates government workflows starting with FOIA requests",
+  headquarters="San Francisco", founded_year="2026", company_stage="pre-seed/seed", accelerator="Y Combinator P26",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Aditya Sabharwal (UIUC CS Masters) and Gleb Hulting studied at UIUC",
+  relevant_technologies="LLM workflows; document processing; govtech", relevant_products="FOIA automation platform",
+  technical_fit_score="70", project_relevance_score="70", relevant_project="Mega Service Solutions pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 2", overall_score="72", source_ids="SRC-003",
+  research_notes="YC P26; two UIUC founders; Aditya Sabharwal profile on YC directory")
+
+c("Respan", website="https://respan.ai", industry="Software", sub_industry="AI observability",
+  company_description="Self-driving observability, evals, and gateway for AI agents (formerly Keywords AI)",
+  headquarters="San Francisco", founded_year="2024", company_stage="seed", funding_amount="$5M raised",
+  latest_funding_round="seed", latest_funding_year="2025", investors="Y Combinator; Lightspeed India",
+  accelerator="Y Combinator W24",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Andy Li studied at UIUC; ex-Apple",
+  relevant_technologies="LLM observability; evals; API gateway", relevant_products="AI agent observability platform",
+  technical_fit_score="95", project_relevance_score="95", relevant_project="Meter; GroundWorks",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 1", overall_score="92", source_ids="SRC-003;SRC-007",
+  research_notes="YC W24; vcmaps lists Respan (formerly Keywords AI) $5M raised; UIUC founder per SearchAnyone")
+
+c("Signadot", website="https://www.signadot.com", industry="Software", sub_industry="DevOps/validation",
+  company_description="Scalable validation infrastructure for AI agents; testing and verification for agentic systems",
+  headquarters="San Francisco", founded_year="2020", company_stage="growth", funding_amount="$105M raised",
+  latest_funding_round="Series B", latest_funding_year="2024", investors="Kleiner Perkins; others",
+  accelerator="Y Combinator W20",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Arjun Iyer studied at UIUC; ex-Oracle",
+  relevant_technologies="agent validation; testing infra; Kubernetes", relevant_products="agent testing platform",
+  technical_fit_score="90", project_relevance_score="85", relevant_project="GroundWorks",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_engineering_leader",
+  priority_tier="Tier 1", overall_score="86", source_ids="SRC-003;SRC-007",
+  research_notes="YC W20; UIUC founder per SearchAnyone; agent validation infra directly adjacent to GroundWorks")
+
+c("Refresh", website="https://www.refresh.dev", industry="Software", sub_industry="AI training data",
+  company_description="Training gyms and environments for computer-use and software-engineering agents",
+  headquarters="San Francisco", founded_year="2025", company_stage="seed", accelerator="Y Combinator P25",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Christopher Settles studied at UIUC; ex-Uber",
+  relevant_technologies="RL environments; agent training; evals", relevant_products="agent training gyms",
+  technical_fit_score="85", project_relevance_score="80", relevant_project="GroundWorks",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 1", overall_score="82", source_ids="SRC-003",
+  research_notes="YC P25; UIUC founder; agent training environments adjacent to perturbation evals")
+
+c("StableBrowse", website="https://stablebrowse.ai", industry="Software", sub_industry="AI data/evals",
+  company_description="Platform to help frontier labs build better models (data and eval workflows)",
+  headquarters="San Francisco", founded_year="2026", company_stage="pre-seed", accelerator="Y Combinator P26",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Deepit Shah studied at UIUC; ex-Amazon",
+  relevant_technologies="model training data; evals", relevant_products="frontier-lab data platform",
+  technical_fit_score="80", project_relevance_score="80", relevant_project="GroundWorks",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 1", overall_score="80", source_ids="SRC-003",
+  research_notes="YC P26; UIUC founder ex-Amazon")
+
+c("Mod AI", website="https://usemod.ai", industry="Software", sub_industry="Fintech automation",
+  company_description="Automates invoice and accounts-payable processing for growing enterprises",
+  headquarters="San Francisco", founded_year="2025", company_stage="seed", accelerator="Y Combinator F25",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Evan Meyer (ex-LinkedIn) and Sunjeet Chugh (ex-Amazon) are UIUC-affiliated founders; Jeet Chugh current UIUC student",
+  relevant_technologies="document AI; AP automation; data pipelines", relevant_products="touchless AP automation",
+  technical_fit_score="70", project_relevance_score="65", relevant_project="Mega Service Solutions pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 2", overall_score="72", source_ids="SRC-003;SRC-004",
+  research_notes="YC F25; UIUC founders/students per Landuyt Center article")
+
+c("Bluejay", website="https://getbluejay.ai", industry="Software", sub_industry="Voice AI testing",
+  company_description="Test, monitor, and improve voice and chat AI agents",
+  headquarters="San Francisco", founded_year="2025", company_stage="seed", accelerator="Y Combinator P25",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Faraz Siddiqi studied at UIUC; ex-Microsoft",
+  relevant_technologies="voice agent evals; monitoring", relevant_products="agent testing platform",
+  technical_fit_score="85", project_relevance_score="85", relevant_project="GroundWorks",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 1", overall_score="82", source_ids="SRC-003",
+  research_notes="YC P25; UIUC founder ex-Microsoft; agent QA directly relevant")
+
+c("BlueHill Payments", website="https://www.usebluehill.com", industry="Software", sub_industry="Fintech",
+  company_description="Client management, communication, and payments in one platform for agencies",
+  headquarters="San Francisco", founded_year="2022", company_stage="growth", accelerator="Y Combinator S22",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Himanshu Minocha studied at UIUC; ex-HubSpot and Oracle",
+  relevant_technologies="payments; client portal; SaaS", relevant_products="agency payments platform",
+  technical_fit_score="60", project_relevance_score="55", relevant_project="RecallRush full-stack",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="60", source_ids="SRC-003",
+  research_notes="YC S22; UIUC founder ex-HubSpot/Oracle")
+
+c("Omnara", website="https://omnara.com", industry="Software", sub_industry="Agent infrastructure",
+  company_description="Control plane for AI agents; manage and orchestrate coding agents",
+  headquarters="San Francisco", founded_year="2025", company_stage="seed", accelerator="Y Combinator S25",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Ishaan Sehgal studied at UIUC; ex-Microsoft and Roblox",
+  relevant_technologies="agent orchestration; control plane", relevant_products="agent management platform",
+  technical_fit_score="85", project_relevance_score="80", relevant_project="Mnemostack",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 1", overall_score="82", source_ids="SRC-003",
+  research_notes="YC S25; UIUC founder; agent control plane relevant to MCP/code tooling")
+
+c("Kastle", website="https://kastle.ai", industry="Software", sub_industry="AI agents/fintech",
+  company_description="AI agents for mortgage servicing and lending operations",
+  headquarters="San Francisco", founded_year="2024", company_stage="seed", accelerator="Y Combinator S24",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Nitish Poddar studied at UIUC; ex-Verkada",
+  relevant_technologies="LLM agents; mortgage tech; workflow automation", relevant_products="mortgage AI agents",
+  technical_fit_score="75", project_relevance_score="70", relevant_project="Mega Service Solutions pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 2", overall_score="74", source_ids="SRC-003",
+  research_notes="YC S24; UIUC founder ex-Verkada; also appears in SWE tracker")
+
+c("Memoir", website="https://www.trymemoir.ai", industry="Software", sub_industry="Marketing AI",
+  company_description="Generates marketing campaigns from everything a team ships",
+  headquarters="San Francisco", founded_year="2026", company_stage="pre-seed", accelerator="Y Combinator P26",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Maanav Agrawal BS/MCS UIUC; ex-IMC Trading and PwC",
+  relevant_technologies="LLM content generation; marketing automation", relevant_products="AI marketing platform",
+  technical_fit_score="65", project_relevance_score="60", relevant_project="AI learning platform agents",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="66", source_ids="SRC-003",
+  research_notes="YC P26; UIUC founder")
+
+c("Origin", website="https://origin.bio", industry="Healthcare", sub_industry="Biotech AI",
+  company_description="AI and data platform for cancer therapeutics research",
+  headquarters="San Francisco", founded_year="2026", company_stage="pre-seed", accelerator="Y Combinator W26",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Malhar Bhide and Yash Rathod studied at UIUC",
+  relevant_technologies="bioinformatics; ML for therapeutics", relevant_products="cancer research platform",
+  technical_fit_score="60", project_relevance_score="55", relevant_project="Alpha Engine data pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="62", source_ids="SRC-003",
+  research_notes="YC W26; two UIUC founders")
+
+c("AgentPhone", website="https://agentphone.ai", industry="Software", sub_industry="Telecom API",
+  company_description="Phone numbers and voice infrastructure for AI agents",
+  headquarters="San Francisco", founded_year="2026", company_stage="pre-seed", accelerator="Y Combinator P26",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Manav Modi studied at UIUC",
+  relevant_technologies="telecom APIs; voice agents; agent infrastructure", relevant_products="agent telephony platform",
+  technical_fit_score="75", project_relevance_score="70", relevant_project="Meter (agent-facing infra)",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 2", overall_score="74", source_ids="SRC-003",
+  research_notes="YC P26; UIUC founder; infrastructure layer for agents")
+
+c("Aemon", website="https://aemon.ai", industry="Software", sub_industry="AI services",
+  company_description="Forward-deployed AI research engineers embedded with customers",
+  headquarters="San Francisco", founded_year="2026", company_stage="pre-seed", accelerator="Y Combinator W26",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Ray Xu studied at UIUC; ex-IBM",
+  relevant_technologies="forward-deployed AI; applied research", relevant_products="AI engineering services",
+  technical_fit_score="70", project_relevance_score="65", relevant_project="GroundWorks research",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 2", overall_score="70", source_ids="SRC-003",
+  research_notes="YC W26; UIUC founder ex-IBM")
+
+c("Parrot", website="https://www.useparrot.com", industry="Software", sub_industry="Vertical AI",
+  company_description="Agentic operating system for auto repair shops",
+  headquarters="San Francisco", founded_year="2026", company_stage="pre-seed", accelerator="Y Combinator P26",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Liam McBride studied at UIUC",
+  relevant_technologies="vertical AI agents; shop management", relevant_products="auto repair OS",
+  technical_fit_score="65", project_relevance_score="60", relevant_project="ScrollEat vertical backend",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="64", source_ids="SRC-003",
+  research_notes="YC P26; UIUC founder")
+
+c("Rudus", website="https://rudus.ai", industry="Software", sub_industry="Construction tech",
+  company_description="AI takeoffs and estimating for concrete contractors",
+  headquarters="San Francisco", founded_year="2026", company_stage="pre-seed", accelerator="Y Combinator P26",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Rishi Pankhaniya studied at UIUC; ex-Airbnb and Apple",
+  relevant_technologies="document AI; takeoff automation; estimating", relevant_products="construction estimating AI",
+  technical_fit_score="70", project_relevance_score="65", relevant_project="document pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 2", overall_score="70", source_ids="SRC-003",
+  research_notes="YC P26; UIUC founder ex-Airbnb/Apple")
+
+c("Tinfoil", website="https://tinfoil.sh", industry="Software", sub_industry="Privacy infra",
+  company_description="Encrypted AI inference with verifiable privacy guarantees",
+  headquarters="San Francisco", founded_year="2025", company_stage="seed", accelerator="Y Combinator P25",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Tanya Verma studied at UIUC; ex-Cloudflare",
+  relevant_technologies="confidential computing; encrypted inference; security", relevant_products="private AI inference",
+  technical_fit_score="85", project_relevance_score="75", relevant_project="Meter security audit angle",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 1", overall_score="80", source_ids="SRC-003",
+  research_notes="YC P25; UIUC founder ex-Cloudflare; security engineering fit")
+
+c("pap!", website="https://joinpap.com", industry="Consumer", sub_industry="Agentic commerce",
+  company_description="AI agents that earn consumers money when they shop, travel, and live",
+  headquarters="San Francisco", founded_year="2024", company_stage="seed", accelerator="Y Combinator S24",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Weijie Wang studied at UIUC; ex-Wish",
+  relevant_technologies="consumer agents; agentic commerce", relevant_products="shopping agents platform",
+  technical_fit_score="70", project_relevance_score="65", relevant_project="ScrollEat consumer app",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 2", overall_score="70", source_ids="SRC-003",
+  research_notes="YC S24; UIUC founder ex-Wish")
+
+c("MochaCare", website="https://www.mochacare.com", industry="Healthcare", sub_industry="Agentic care",
+  company_description="Agentic care management platform for healthcare organizations",
+  headquarters="San Francisco", founded_year="2026", company_stage="pre-seed", accelerator="Y Combinator W26",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Pranav Uppiliappan studied at UIUC",
+  relevant_technologies="healthcare agents; care coordination", relevant_products="care management agents",
+  technical_fit_score="65", project_relevance_score="60", relevant_project="agent workflows",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="64", source_ids="SRC-003",
+  research_notes="YC W26; UIUC founder")
+
+c("Panacea", website="https://withpanacea.com", industry="Healthcare", sub_industry="Regulatory AI",
+  company_description="AI-native FDA regulatory services and submissions",
+  headquarters="San Francisco", founded_year="2026", company_stage="pre-seed", accelerator="Y Combinator P26",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Yaman Ziadeh (Founder & CTO) studied at UIUC; ex-Bloomberg",
+  relevant_technologies="regulatory AI; document automation; FDA submissions", relevant_products="FDA regulatory platform",
+  technical_fit_score="65", project_relevance_score="60", relevant_project="document pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_cto",
+  priority_tier="Tier 3", overall_score="66", source_ids="SRC-003",
+  research_notes="YC P26; UIUC founder & CTO ex-Bloomberg")
+
+c("Avea Robotics", website="https://www.avearobotics.com", industry="Robotics", sub_industry="Industrial AI",
+  company_description="Human-in-the-loop robot systems for industrial tasks",
+  headquarters="San Francisco", founded_year="2026", company_stage="pre-seed", accelerator="Y Combinator P26",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Vikram Vadrevu studied at UIUC",
+  relevant_technologies="robotics; teleoperation; CV", relevant_products="industrial robot systems",
+  technical_fit_score="55", project_relevance_score="50", relevant_project="AstraSign CV",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="58", source_ids="SRC-003",
+  research_notes="YC P26; UIUC founder")
+
+c("Mbodi AI", website="https://www.mbodi.ai", industry="Robotics", sub_industry="Industrial AI",
+  company_description="Industrial robots that learn and operate like humans",
+  headquarters="San Francisco", founded_year="2025", company_stage="seed", accelerator="Y Combinator P25",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Xavier Chi studied at UIUC; ex-Google",
+  relevant_technologies="robot learning; imitation learning; CV", relevant_products="industrial robots",
+  technical_fit_score="55", project_relevance_score="50", relevant_project="AstraSign CV",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="58", source_ids="SRC-003",
+  research_notes="YC P25; UIUC founder ex-Google")
+
+c("Kaigo Health", website="https://www.kaigohealth.ai", industry="Healthcare", sub_industry="AI care",
+  company_description="AI outpatient care management for older adults; care agents handle outreach and monitoring",
+  headquarters="San Francisco", founded_year="2025", company_stage="seed", accelerator="Y Combinator F25",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Kazuki Shin (M.S. CE) and Peter Chien (B.S. ME) are UIUC alumni",
+  relevant_technologies="healthcare AI agents; remote monitoring", relevant_products="AI care management",
+  technical_fit_score="65", project_relevance_score="60", relevant_project="agent workflows",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="64", source_ids="SRC-003;SRC-004",
+  research_notes="YC F25; UIUC alumni founders per Landuyt article")
+
+c("Nori", website="", industry="Healthcare", sub_industry="Consumer health",
+  company_description="AI health coach aggregating wearables, nutrition, labs into daily plans",
+  headquarters="San Francisco", founded_year="2025", company_stage="seed", accelerator="Y Combinator F25",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Harish Agarwal (B.S. Physics) is UIUC alumnus",
+  relevant_technologies="health data aggregation; LLM coaching", relevant_products="AI health coach",
+  technical_fit_score="60", project_relevance_score="55", relevant_project="AI learning platform",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="60", source_ids="SRC-004",
+  research_notes="YC F25 per Landuyt article; website unverified")
+
+c("Sava", website="", industry="Fintech", sub_industry="Trust admin",
+  company_description="AI agents for trust administration; serves fintech, estate attorneys, advisors",
+  headquarters="San Francisco", founded_year="2025", company_stage="seed", accelerator="Y Combinator F25",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Nimit Maru (CS alumnus) is UIUC alumnus",
+  relevant_technologies="agentic document workflows; compliance", relevant_products="trust administration platform",
+  technical_fit_score="65", project_relevance_score="60", relevant_project="document pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="64", source_ids="SRC-004",
+  research_notes="YC F25 per Landuyt article; website unverified")
+
+c("Flick", website="", industry="Media", sub_industry="AI video",
+  company_description="End-to-end AI filmmaking software for creators producing short films",
+  headquarters="San Francisco", founded_year="2025", company_stage="seed", accelerator="Y Combinator F25",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Ray Wang (CS alumnus) is UIUC alumnus",
+  relevant_technologies="generative video; creator tools", relevant_products="AI film production",
+  technical_fit_score="60", project_relevance_score="55", relevant_project="AstraSign multimodal",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="60", source_ids="SRC-004",
+  research_notes="YC F25 per Landuyt article; website unverified")
+
+c("Multifactor", website="", industry="Security", sub_industry="Auth infra",
+  company_description="Unified vault for passwords, passkeys and 2FA; lets users securely share accounts with AI agents",
+  headquarters="San Francisco", founded_year="2025", company_stage="seed", funding_amount="$15M seed",
+  latest_funding_round="seed", latest_funding_year="2025", investors="Nexus Venture Partners",
+  accelerator="Y Combinator F25",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Vivek Nair (Grainger Engineering alumnus) is UIUC alumnus",
+  relevant_technologies="auth; passkeys; agent permissions", relevant_products="credential vault for agents",
+  technical_fit_score="85", project_relevance_score="80", relevant_project="Meter reservation/auth design",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 1", overall_score="82", source_ids="SRC-004",
+  research_notes="YC F25; $15M seed led by Nexus per Landuyt article; auth-for-agents highly relevant to Meter")
+
+c("Articulate", website="", industry="Construction", sub_industry="AI coordination",
+  company_description="AI platform for construction/solar contractors: catches design discrepancies, automates RFI and procurement",
+  headquarters="San Francisco", founded_year="2025", company_stage="seed", accelerator="Y Combinator F25",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Milind Sagaram (computer engineering alumnus) is UIUC alumnus",
+  relevant_technologies="construction AI; document analysis; workflow automation", relevant_products="contractor coordination AI",
+  technical_fit_score="65", project_relevance_score="60", relevant_project="document pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="64", source_ids="SRC-004",
+  research_notes="YC F25 per Landuyt article; website unverified")
+
+c("Clad Labs", website="https://cladlabs.ai", industry="Software", sub_industry="AI devtools",
+  company_description="Chad IDE: AI coding editor integrating agentic coding workflows, gaming and entertainment into the IDE loop",
+  headquarters="San Francisco", founded_year="2025", company_stage="seed", accelerator="Y Combinator F25",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Kevin Le (M.S. CS, B.S. CE) is UIUC alumnus; ex-Meta",
+  relevant_technologies="AI IDE; coding agents; developer tools", relevant_products="Chad IDE",
+  technical_fit_score="90", project_relevance_score="90", relevant_project="Mnemostack",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 1", overall_score="88", source_ids="SRC-003;SRC-004",
+  research_notes="YC F25; UIUC founder ex-Meta; direct adjacency to Mnemostack code-retrieval work")
+
+c("Mesh", website="https://mesh.ai", industry="Software", sub_industry="Work management",
+  company_description="Performance management platform that fits the way teams work",
+  headquarters="San Francisco", founded_year="2020", company_stage="growth", accelerator="Y Combinator S20",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Saurabh Nangia studied at UIUC; ex-Amazon",
+  relevant_technologies="collaboration; performance management", relevant_products="SaaS platform",
+  technical_fit_score="55", project_relevance_score="50", relevant_project="full-stack SaaS",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="56", source_ids="SRC-003",
+  research_notes="YC S20; UIUC founder ex-Amazon")
+
+c("Kamion", website="https://www.kamion.co", industry="Logistics", sub_industry="Freight marketplace",
+  company_description="Uber for trucks in Turkey; digital freight brokerage",
+  headquarters="Istanbul", founded_year="2022", company_stage="growth", accelerator="Y Combinator S22",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Berkay Adlim studied at UIUC",
+  relevant_technologies="freight marketplace; logistics tech", relevant_products="freight platform",
+  technical_fit_score="55", project_relevance_score="50", relevant_project="data pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="56", source_ids="SRC-003",
+  research_notes="YC S22; UIUC founder")
+
+c("Loop Health", website="https://www.loophealth.com", industry="Healthcare", sub_industry="Insurtech",
+  company_description="Technology-first health insurance for employees in India",
+  headquarters="Bangalore", founded_year="2020", company_stage="growth", accelerator="Y Combinator W20",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Ryan Singh studied at UIUC",
+  relevant_technologies="health insurance; insurtech platform", relevant_products="health benefits platform",
+  technical_fit_score="55", project_relevance_score="50", relevant_project="backend SaaS",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="56", source_ids="SRC-003",
+  research_notes="YC W20; UIUC founder")
+
+c("Vena Vitals", website="https://venavitals.com", industry="Healthcare", sub_industry="Wearables",
+  company_description="Small wearable sticker that monitors blood pressure continuously",
+  headquarters="San Francisco", founded_year="2020", company_stage="seed", accelerator="Y Combinator S20",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Josh Kim (UIUC) and Ray Liu (ex-Siemens) are UIUC-affiliated founders",
+  relevant_technologies="wearable sensors; health monitoring", relevant_products="continuous BP wearable",
+  technical_fit_score="45", project_relevance_score="45", relevant_project="AstraSign CV",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 4", overall_score="48", source_ids="SRC-003",
+  research_notes="YC S20; UIUC founders")
+
+c("Quicket Solutions", website="", industry="Government", sub_industry="SaaS",
+  company_description="Cloud-based applications for local government data capture and management",
+  headquarters="Chicago", founded_year="2013", company_stage="small business",
+  accelerator="EnterpriseWorks 2015-2018",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Co-founders Christiaan Burner and Akshay Singh are UIUC graduates",
+  relevant_technologies="govtech SaaS; data management", relevant_products="government data platform",
+  technical_fit_score="55", project_relevance_score="55", relevant_project="Mega Service Solutions pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="58", source_ids="SRC-005",
+  research_notes="EnterpriseWorks graduate per UIUC Research Park; website needs verification")
+
+# inactive / acquired UIUC-YC companies (kept for coverage)
+for nm, site, desc, batch, acc, note in [
+ ("Nestybox","https://www.nestybox.com","Enables Linux containers to act as super fast efficient VMs","S20","Y Combinator S20","YC S20; acquired by Docker; UIUC founder Rodny Molina"),
+ ("FutureAdvisor","http://futureadvisor.com","Online financial management service","S10","Y Combinator S10","YC S10; acquired by BlackRock; UIUC founder Bo Lu"),
+ ("FirstIgnite","https://firstignite.com","AI-powered business development for scientific organizations","S21","Y Combinator S21","YC S21; acquired; UIUC founder Cody Pawlowski"),
+ ("TaxProper","https://taxproper.com","Property tax software for institutional real estate investors","S19","Y Combinator S19","YC S19; acquired by Opendoor 2022; UIUC founder Thomas Dowling (now FullSeam CEO)"),
+ ("Glimmer","https://www.withglimmer.com","AI search for massive PDFs","W24","Y Combinator W24","YC W24; appears inactive; UIUC founders Arman Rafati and Praneeth Guduguntla"),
+ ("Revery AI","https://revery.ai","TikTok for fashion designers","S21","Y Combinator S21","YC S21; appears inactive; UIUC founders Kedan Li and Min Jin Chong"),
+ ("Mezli","https://www.mezli.com","Autonomous restaurants","W21","Y Combinator W21","YC W21; appears inactive; UIUC founder Alex Gruebele"),
+ ("RedCarpetUp","http://redcarpetup.com","Credit cards for Indians that banks cannot see","S15","Y Combinator S15","YC S15; likely inactive; UIUC founder Kartik Venkataraman"),
+]:
+    c(nm, website=site, industry="Software", company_description=desc,
+      accelerator=acc, uiuc_connection="founder_alumnus",
+      uiuc_connection_details="UIUC alumnus founder(s) per SearchAnyone directory",
+      internship_potential="low", internship_status="monitor_future_opening",
+      company_status="acquired" if "acquired" in note.lower() or "Docker" in note or "BlackRock" in note or "Opendoor" in note else "inactive",
+      recommended_outreach_strategy="low_priority", priority_tier="Tier 4", overall_score="30",
+      source_ids="SRC-003", research_notes=note)
+
+c("FullSeam", website="https://fullseam.com", industry="Software", sub_industry="AI agents/accounting",
+  company_description="AI agents for corporate accounting teams: AP, AR, reconciliation automation",
+  headquarters="San Francisco", founded_year="2026", company_stage="seed", accelerator="Y Combinator W26",
+  uiuc_connection="founder_alumnus", uiuc_connection_details="Thomas Dowling has BA from UIUC and MSc from Oxford (Rhodes Scholar); previously co-founded TaxProper (acquired by Opendoor)",
+  relevant_technologies="AI agents; accounting automation; LLM workflows", relevant_products="accounting agents platform",
+  technical_fit_score="75", project_relevance_score="70", relevant_project="agent workflows; document pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 2", overall_score="74", source_ids="SRC-009",
+  research_notes="YC W26; UIUC alumnus founder; small team (high founder accessibility)")
+
+# ---------- AI eval / observability / infra (SRC-006, SRC-007) ----------
+EVAL = "Software"
+evals = [
+ ("Galileo","https://galileo.ai","AI evals","AI evaluation, observability, and guardrails platform for GenAI apps and agents; now part of Cisco","San Francisco","2021","growth","$68M raised","Series B","2024","Battery Ventures; Scale Ventures; Databricks Ventures","","Vikram Chatterji CEO (ex-Google AI); Atindriyo Sanyal CPO; Yash Sheth CTO","LLM evals; observability; guardrails","evaluation platform","95","95","GroundWorks","https://galileo.ai/careers","acquired","contact_engineering_leader; apply via Cisco careers","Tier 1","90","SRC-006","AI eval leader; acquired by Cisco per founder LinkedIn"),
+ ("Braintrust","https://www.braintrust.dev","AI evals","End-to-end platform for building AI apps: tracing, evals, and production observability","San Francisco","2023","growth","$121M raised","Series A","2025","Elad Gil; others","","Ankur Goyal founder/CEO (ex-Impira/Figma, ex-SingleStore)","LLM evals; observability; prompt management","evals platform","95","90","GroundWorks","","operating","contact_founder","Tier 1","90","SRC-006","AI eval leader ~$36M ARR per industry reporting"),
+ ("Patronus AI","https://www.patronus.ai","AI evals","Behavioral research lab for AI: evals, simulation environments, and digital world models for agents","San Francisco","2023","growth","$70M raised","Series B","2026","Greenfield Partners; Lightspeed; Notable Capital; Datadog; Samsung","","Anand Kannappan CEO; Rebecca Qian CTO","agent evals; simulation; world models","evals and simulation platform","95","95","GroundWorks","","operating","contact_founder","Tier 1","92","SRC-006","Closest analog to GroundWorks; $50M Series B June 2026; ~63 employees"),
+ ("Arize AI","https://arize.com","ML/LLM observability","AI observability, evaluation, and guardrails; creators of Phoenix open-source eval framework","Berkeley","2020","growth","$70M+ raised","Series B","2023","Battery Ventures; others","","Jason Lopatecki CEO; Aparna Dhinakaran CPO","LLM observability; evals; guardrails","Phoenix and AX platform","85","85","GroundWorks","","operating","contact_founder","Tier 1","84","SRC-006","Established AI observability player"),
+ ("Raindrop","https://www.raindrop.ai","Agent monitoring","Monitoring and observability for AI agents; Simulations replay production traffic against agent changes","San Francisco","2023","seed/Series A","$50M raised","Series A","2026","CRV; Lightspeed; Y Combinator","","Zubin Koticha CEO; Ben Hylak CTO; Alexis Gauba","agent monitoring; anomaly detection; simulations","agent reliability platform","95","90","GroundWorks","","operating","contact_founder","Tier 1","90","SRC-006","Series A Sep 2026; 17 employees; agent failure detection matches GroundWorks"),
+ ("Confident AI","https://confident-ai.com","LLM evals","AI quality platform: evals, monitoring, red teaming for LLM apps and agents; makers of DeepEval","San Francisco","2023","seed","$2.2M raised","seed","2025","Y Combinator W25; Flex Capital; January Capital","Y Combinator W25","Jeffrey Ip CEO (DeepEval creator); Kritin Vongthongsri CTO","LLM evals; DeepEval; CI/CD evals","evaluation platform","90","90","GroundWorks","","operating","contact_founder","Tier 1","86","SRC-003;SRC-006","YC W25; DeepEval leading OSS LLM eval framework"),
+ ("Langfuse","https://langfuse.com","LLM observability","Open-source LLM engineering platform: tracing, evals, prompt management, metrics","Berlin/Remote","2023","growth","","acquired","2026","ClickHouse","Y Combinator W23","Marc Klingen CEO; Max Deichmann CTO; Clemens Rawert","LLM tracing; evals; prompt management","open-source LLM platform","85","85","GroundWorks","","acquired","monitor; product team now inside ClickHouse","Tier 2","72","SRC-006","Acquired by ClickHouse Jan 2026"),
+ ("OpenRouter","https://openrouter.ai","LLM infrastructure","First and largest LLM router/marketplace: one API for 500+ models across 80+ providers","New York","2023","growth","$153M raised","Series B","2026","a16z; others","","Alex Atallah CEO (ex-OpenSea); Louis Vichy CTO (Plasmo); Chris Clark COO","LLM routing; model marketplace; API aggregation","LLM gateway platform","90","85","Meter dual-protocol routing","","acquired","apply via Stripe; merger closed Nov 2026","Tier 1","82","SRC-006","Acquired by/merged with Stripe Nov 2026 per LinkedIn"),
+ ("LiteLLM (Berri AI)","https://www.litellm.ai","LLM infrastructure","Open-source AI gateway: one OpenAI-compatible API to 140+ providers with cost tracking and guardrails","San Francisco","2023","seed","$1.6M+ raised","seed","2023","Y Combinator W23; Gravity Fund; Pioneer Fund","Y Combinator W23","Krrish Dholakia CEO; Ishaan Jaffer CTO","LLM gateway; proxy; cost tracking","AI gateway and SDK","95","90","Meter","","operating","contact_founder","Tier 1","86","SRC-003;SRC-006","YC W23; 60k+ GitHub stars; direct analog to Meter proxy"),
+ ("Factory","https://factory.ai","Software","AI coding agents","Agent-native software development: Droids for enterprise engineering teams","San Francisco","2023","growth","$220M raised","growth round","2026","Blackstone; Khosla; Sequoia; Insight","","Matan Grinberg CEO; Eno Reyes CTO","coding agents; enterprise devtools","agentic SDLC platform","85","85","Mnemostack","","operating","contact_founder","Tier 1","82","SRC-006","$200M raise Sep 2026 at $5B valuation per Reuters"),
+ ("Cognition","https://cognition.ai","Software","AI coding agents","Maker of Devin autonomous AI software engineer and Devin Desktop (formerly Windsurf)","San Francisco","2023","late stage","$1.6B+ raised","Series D","2025","Founders Fund; others","","Scott Wu CEO; Steven Hao; Walden Yan","autonomous coding agents; AI SWE","Devin platform","85","85","Mnemostack","","operating","apply_via_careers","Tier 2","80","SRC-006","Reported valuations vary ($26B-$48B); formal hiring mainly"),
+ ("Anysphere (Cursor)","https://cursor.com","Software","AI devtools","AI-first code editor Cursor with agentic coding, Bugbot review; acquired by SpaceX Aug 2026","San Francisco","2022","late stage","","acquisition","2026","Thrive; others","","Michael Truell CEO; Sualeh Asif; Arvid Lunnemark; Aman Sanger","AI IDE; coding agents; code review","Cursor editor","90","85","Mnemostack","","acquired","SpaceX subsidiary; formal hiring only","Tier 2","74","SRC-006","Acquired by SpaceX Aug 14 2026; ~$9B valuation"),
+ ("Poolside","https://poolside.ai","Software","AI coding models","AI coding models and agents for enterprise software development","San Francisco/Paris","2023","growth","$626M raised","Series B","2025","BCG; others","","Jason Warner (ex-GitHub CTO); Eiso Kant","code LLMs; coding agents","model and agent platform","80","80","Mnemostack","","operating","contact_founder","Tier 2","78","SRC-006","Enterprise coding models"),
+ ("Magic","https://magic.dev","Software","AI coding agents","Frontier coding models and agents (LTM) for software engineering","San Francisco","2022","growth","$465M raised","Series C","2025","Eric Schmidt others","","Eric Steinberger CEO; Sebastian De Ro CTO","code generation models; agents","coding model API","80","80","Mnemostack","","operating","contact_founder","Tier 2","78","SRC-006","$1.5B valuation reported"),
+ ("Augment Code","https://www.augmentcode.com","Software","AI devtools","AI coding assistant for large enterprise codebases; context engine","Palo Alto","2022","growth","$252M raised","Series B","2025","Sutter Hill; others","","Igor Ostrovsky CEO; Guy Gur-Ari; Scott Dietzen","codebase context; AI coding assistant","enterprise coding assistant","85","80","Mnemostack","","operating","contact_founder","Tier 2","80","SRC-006","Context engine for large codebases parallels Mnemostack retrieval"),
+ ("Sourcegraph","https://sourcegraph.com","Software","Code intelligence","Code search and understanding platform; now building AI coding agents (Amp)","San Francisco","2013","growth","$245M raised","Series D","2021","Sequoia; others","","Quinn Slack CEO; Beyang Liu CTO","code search; code intelligence; AI agents","Amp and search platform","80","80","Mnemostack","","operating","contact_cto","Tier 2","76","SRC-006","Code intelligence pioneer; Amp agent product"),
+ ("Tessl","https://tessl.io","Software","Spec-driven devtools","Spec-centric software development platform; AI-native specs for code","London","2024","seed","$125M raised","seed","2025","Sequoia; others","","Guy Podjarny CEO (Snyk founder)","spec-driven development; AI tooling","spec platform","75","75","Mnemostack","","operating","contact_founder","Tier 2","74","SRC-006","$750M valuation reported"),
+ ("LangChain","https://www.langchain.com","Software","LLM frameworks","LangChain framework and LangSmith platform for building and observing LLM apps and agents","San Francisco","2022","growth","$260M raised","Series B","2025","Sequoia; others","","Harrison Chase CEO","LLM frameworks; agent orchestration; observability","LangSmith platform","85","80","GroundWorks","","operating","contact_founder","Tier 1","82","SRC-006","LangSmith default observability for LangChain users"),
+ ("Fireworks AI","https://fireworks.ai","Software","Inference cloud","Platform for training and serving custom/open models; specialized intelligence","San Mateo","2022","late stage","$1.5B raised","Series D","2026","Atreides; Index; TCV; Lightspeed; NVIDIA","","Lin Qiao CEO; researchers incl. UIUC prof Chris Re","model serving; fine-tuning; inference","Fireworks platform","80","80","Alpha Engine pipelines","","operating","apply_via_careers","Tier 2","76","SRC-006","$17.5B valuation Jul 2026; Chris Re UIUC affiliation noted"),
+ ("Baseten","https://www.baseten.co","Software","Inference infra","Inference infrastructure to run AI models in production at scale","San Francisco","2019","late stage","$1.5B raised","Series F","2026","Altimeter; Conviction; Spark; Sands; Wellington","","Tuhin Srivastava CEO; Amir Haghighat; Phil Howes; Pankaj Gupta","model inference; deployment","model serving platform","75","75","Alpha Engine infra","","operating","apply_via_careers","Tier 2","74","SRC-006","$13B valuation Jun 2026"),
+ ("DeepInfra","https://deepinfra.com","Software","Inference cloud","Inference cloud for open-source models: OpenAI-compatible APIs, GPU infrastructure","San Francisco","2022","growth","$107M raised","Series B","2026","500 Global; Georges Harik; Felicis; NVIDIA","","Founder details unverified this batch","inference APIs; GPU infra","DeepInfra platform","75","75","Alpha Engine infra","","operating","contact_founder","Tier 2","72","SRC-006","$107M Series B May 2026"),
+ ("Traceloop","https://www.traceloop.com","Software","LLM observability","OpenLLMetry and Traceloop Hub: open telemetry for LLM apps and agents","San Francisco","","seed","$4M raised","seed","2023","Y Combinator","Y Combinator","Nir Gazit co-founder and CEO","LLM tracing; OpenTelemetry","observability platform","80","80","GroundWorks","","operating","contact_founder","Tier 2","74","SRC-007","YC company; OpenLLMetry widely adopted"),
+ ("Promptfoo","https://www.promptfoo.dev","Software","LLM evals","Open-source tool for testing and evaluating LLM apps; promptfoo eval framework","San Francisco","2023","seed","$23.4M raised","seed","2024","Y Combinator","Y Combinator","Ian Webster founder","LLM evals; red teaming; CI evals","promptfoo framework","85","85","GroundWorks","","operating","contact_founder","Tier 2","80","SRC-007","Leading OSS LLM eval/red-team tool"),
+ ("Cleanlab","https://cleanlab.ai","Software","Data-centric AI","Data-centric AI platform: find and fix label errors and data issues for ML","Somerville MA","2017","growth","$30M raised","Series A","2022","others","","MIT spinout; founder details unverified this batch","data quality; label errors; ML reliability","data platform","75","75","GroundWorks measurement rigor","","operating","contact_founder","Tier 2","72","SRC-007","MIT spinout; data-quality for ML"),
+ ("Comet (Opik)","https://www.comet.com","Software","ML/LLM observability","Comet ML platform; Opik open-source LLM evaluation and tracing","Tel Aviv","2017","growth","$63M raised","Series B","2023","Scale Venture Partners","","Gideon Mendels CEO; Irfan Alibegovic","ML/LLM observability; evals","Opik platform","80","80","GroundWorks","","operating","contact_founder","Tier 2","76","SRC-007","Opik is major OSS LLM eval/tracing tool"),
+ ("Maxim AI","https://www.getmaxim.ai","Software","LLM evals","LLM evaluation and observability platform with prompt testing and agent evals","San Francisco","2023","seed","$3M raised","seed","2023","Y Combinator","Y Combinator","Founder details unverified this batch","LLM evals; prompt testing","evaluation platform","80","80","GroundWorks","","operating","contact_founder","Tier 2","74","SRC-007","YC company per vcmaps"),
+ ("HoneyHive","https://www.honeyhive.ai","Software","LLM observability","LLM observability and evaluation platform for AI engineers","San Francisco","2023","seed","$7.4M raised","seed","2024","Y Combinator","Y Combinator","Founder details unverified this batch","LLM evals; tracing","evaluation platform","80","80","GroundWorks","","operating","contact_founder","Tier 2","74","SRC-007","YC company per vcmaps; founder details unverified"),
+ ("Future AGI","https://www.futureagi.com","Software","LLM evals","LLM evaluation and observability platform for production AI","San Francisco","2023","seed","","","","others","","Founder details unverified this batch","LLM evals; observability","evaluation platform","78","78","GroundWorks","","operating","contact_founder","Tier 2","72","SRC-007","vcmaps listed; eval niche"),
+ ("Athina AI","https://www.athina.ai","Software","LLM evals","Evaluation-driven development platform for LLM apps","San Francisco","2023","seed","$4.1M raised","seed","2023","others","","Founder details unverified this batch","LLM evals; monitoring","evaluation platform","78","78","GroundWorks","","operating","contact_founder","Tier 2","72","SRC-007","vcmaps listed"),
+ ("LangWatch","https://www.langwatch.ai","Software","LLM evals","Open-source LLM engineering platform: tracing, evals, prompt management","Paris/Remote","2024","seed","","","","others","","Founder details unverified this batch","LLM evals; tracing","evaluation platform","75","75","GroundWorks","","operating","contact_founder","Tier 2","70","SRC-007","vcmaps listed"),
+ ("Openlayer","https://www.openlayer.com","Software","ML/LLM monitoring","Monitoring and evaluation for ML/LLM systems in production","San Francisco","2023","seed","$14.5M raised","seed","2025","First Round; others","","Founder details unverified this batch","ML monitoring; evals","monitoring platform","75","75","GroundWorks","","operating","contact_founder","Tier 2","70","SRC-007","vcmaps listed"),
+ ("Martian","https://withmartian.com","Software","LLM routing","Model router and LLM cost/latency optimization layer","San Francisco","2023","seed","$9M raised","seed","2024","others","","Founder details unverified this batch","LLM routing; cost optimization","routing layer","80","75","Meter cost governance","","operating","contact_founder","Tier 2","74","SRC-007","vcmaps listed; cost-optimization niche adjacent to Meter"),
+ ("Unify","https://www.unify.ai","Software","LLM routing","LLM routing across providers optimizing cost and quality","San Francisco","2023","seed","$8M raised","seed","2024","others","","Founder details unverified this batch","LLM routing","routing platform","78","75","Meter","","operating","contact_founder","Tier 2","72","SRC-007","vcmaps listed"),
+]
+for t in evals:
+    t = list(t)
+    if len(t) == 26:  # has explicit industry field at idx 2 (always "Software")
+        t = t[:2] + t[3:]
+    (nm,site,subind,desc,hq,fy,stage,famt,round,fyr,inv,acc,team,tech,prod,fit,pscore,proj,careers,cstat,strat,tier,score,src,note) = t
+    c(nm, website=site, industry=EVAL, sub_industry=subind, company_description=desc,
+      headquarters=hq, founded_year=fy, company_stage=stage, funding_amount=famt,
+      latest_funding_round=round, latest_funding_year=fyr, investors=inv, accelerator=acc,
+      uiuc_connection="partial" if "Chris Re" in team else "not_uiuc",
+      uiuc_connection_details=("UIUC professor Chris Re among research collaborators" if "Chris Re" in team else team),
+      relevant_technologies=tech, relevant_products=prod,
+      technical_fit_score=fit, project_relevance_score=pscore, relevant_project=proj,
+      internship_potential="speculative", internship_status="speculative_outreach",
+      careers_page=careers, company_status=cstat, recommended_outreach_strategy=strat,
+      priority_tier=tier, overall_score=score, source_ids=src, research_notes=note)
+
+# ---------- UIUC Research Park / OTM (SRC-005) ----------
+c("Lanward", website="", industry="Construction", sub_industry="Site screening",
+  company_description="AI platform screening substation capacity for developers in 48 hours",
+  headquarters="Champaign IL", founded_year="2025", company_stage="small",
+  accelerator="Research Park", uiuc_connection="not_uiuc",
+  uiuc_connection_details="UIUC Research Park tenant; founders students/recent grads",
+  relevant_technologies="site screening; infrastructure data", relevant_products="power infrastructure platform",
+  technical_fit_score="60", project_relevance_score="55", relevant_project="data pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="60", source_ids="SRC-005",
+  research_notes="UIUC Research Park startup per RP news Aug 2026; website unverified")
+
+c("Hisia Space", website="", industry="Climate", sub_industry="Climate intelligence",
+  company_description="AI-powered climate intelligence platform: satellite+IoT data infrastructure for resilience",
+  headquarters="Champaign IL", founded_year="2025", company_stage="small",
+  accelerator="Research Park", uiuc_connection="not_uiuc",
+  uiuc_connection_details="UIUC Research Park tenant",
+  relevant_technologies="climate data; AI analytics", relevant_products="climate intelligence platform",
+  technical_fit_score="60", project_relevance_score="55", relevant_project="Alpha Engine data pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="60", source_ids="SRC-005",
+  research_notes="UIUC Research Park startup; contact aganze@illinois.edu published on RP page; website unverified")
+
+c("Archean Sciences", website="https://archean.bio", industry="Biotech", sub_industry="Alternative computing",
+  company_description="Biocomputing company enabling faster predictive drug testing via biological computation",
+  headquarters="Champaign IL", founded_year="2025", company_stage="small",
+  accelerator="Research Park", uiuc_connection="not_uiuc",
+  uiuc_connection_details="UIUC Research Park tenant at 60 Hazelwood Dr",
+  relevant_technologies="biocomputing; drug testing", relevant_products="biological computing",
+  technical_fit_score="50", project_relevance_score="50", relevant_project="Alpha Engine pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="52", source_ids="SRC-005",
+  research_notes="UIUC Research Park tenant; contact austin@archean.bio published on RP page")
+
+c("HexaF Innovations", website="https://hexaf.io", industry="Space", sub_industry="Aerospace AI",
+  company_description="Resilion: physics-integrated AI platform turning space-environment data into decisions",
+  headquarters="Champaign IL", founded_year="2025", company_stage="small",
+  accelerator="Research Park", uiuc_connection="not_uiuc",
+  uiuc_connection_details="UIUC Research Park tenant",
+  relevant_technologies="space situational awareness; AI", relevant_products="space data platform",
+  technical_fit_score="55", project_relevance_score="55", relevant_project="data pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="56", source_ids="SRC-005",
+  research_notes="UIUC Research Park tenant; contact frazbashir@hexaf.io published")
+
+c("Globi Social", website="", industry="Social", sub_industry="Consumer app",
+  company_description="Social application (details TBD); UIUC Research Park tenant",
+  headquarters="Champaign IL", founded_year="2025", company_stage="small",
+  accelerator="Research Park", uiuc_connection="not_uiuc",
+  uiuc_connection_details="UIUC Research Park tenant",
+  relevant_technologies="consumer app", relevant_products="TBD",
+  technical_fit_score="50", project_relevance_score="50", relevant_project="ScrollEat mobile",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="50", source_ids="SRC-005",
+  research_notes="UIUC Research Park tenant; early stage; details sparse")
+
+c("EarthSense", website="https://earthsense.co", industry="AgTech", sub_industry="AI+robotics",
+  company_description="AI and robotics for agriculture challenges; UIUC IP-based startup",
+  headquarters="Champaign IL", founded_year="2010s", company_stage="growth",
+  accelerator="UIUC OTM", uiuc_connection="not_uiuc",
+  uiuc_connection_details="Launched from UIUC IP via Office of Technology Management",
+  relevant_technologies="agricultural AI; robotics", relevant_products="precision ag platform",
+  technical_fit_score="55", project_relevance_score="50", relevant_project="data pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="56", source_ids="SRC-005",
+  research_notes="UIUC OTM startup; established company")
+
+c("IntelinAir", website="https://www.intelinair.com", industry="AgTech", sub_industry="Ag analytics",
+  company_description="Automated crop intelligence from aerial imagery and sensors",
+  headquarters="Champaign IL", founded_year="2014", company_stage="growth",
+  accelerator="UIUC OTM", uiuc_connection="not_uiuc",
+  uiuc_connection_details="UIUC IP-based startup",
+  relevant_technologies="aerial analytics; agtech", relevant_products="crop intelligence",
+  technical_fit_score="60", project_relevance_score="55", relevant_project="Alpha Engine data pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="60", source_ids="SRC-005",
+  research_notes="UIUC OTM startup; historically raised Series B")
+
+c("Habiterre", website="https://habiterre.com", industry="AgTech", sub_industry="Ag analytics",
+  company_description="Environmental and productivity insights for agriculture from satellite data",
+  headquarters="Champaign IL", founded_year="2014", company_stage="small",
+  accelerator="UIUC OTM", uiuc_connection="not_uiuc",
+  uiuc_connection_details="UIUC IP-based startup",
+  relevant_technologies="satellite ag analytics", relevant_products="ag analytics platform",
+  technical_fit_score="55", project_relevance_score="55", relevant_project="Alpha Engine pipelines",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="56", source_ids="SRC-005",
+  research_notes="UIUC OTM startup")
+
+c("Epicore Biosystems", website="https://epicorebiosystems.com", industry="Healthcare", sub_industry="Wearables",
+  company_description="Biowearable sweat-sensing for hydration, nutrition, stress biomarkers",
+  headquarters="Champaign IL", founded_year="2015", company_stage="growth",
+  accelerator="UIUC OTM", uiuc_connection="not_uiuc",
+  uiuc_connection_details="UIUC IP-based startup",
+  relevant_technologies="biowearables; sensor analytics", relevant_products="epicore wearable",
+  technical_fit_score="45", project_relevance_score="45", relevant_project="AstraSign CV",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="50", source_ids="SRC-005",
+  research_notes="UIUC OTM startup")
+
+c("SpectroClick", website="https://spectroclick.com", industry="AgTech", sub_industry="Hardware+software",
+  company_description="Handheld spectrometer tools measuring soil/water composition instantly",
+  headquarters="Champaign IL", founded_year="2014", company_stage="small",
+  accelerator="UIUC OTM", uiuc_connection="not_uiuc",
+  uiuc_connection_details="UIUC IP-based startup",
+  relevant_technologies="spectroscopy; field instruments", relevant_products="spectroclick device",
+  technical_fit_score="45", project_relevance_score="45", relevant_project="hardware+software",
+  internship_potential="speculative", internship_status="speculative_outreach",
+  company_status="operating", recommended_outreach_strategy="contact_founder",
+  priority_tier="Tier 3", overall_score="48", source_ids="SRC-005",
+  research_notes="UIUC OTM startup")
+
+# ---------- Big tech / growth (SRC-008) — brief rows; tracker holds detail ----------
+for _ in [
+ ("OpenAI","https://openai.com","AI","Frontier AI research and deployment company","San Francisco","2015","large","LLM APIs; agents; infra","ChatGPT/API platform","70","60","GroundWorks + Meter","72","Big Tech/AI lab; formal recruiting channels"),
+ ("Anthropic","https://www.anthropic.com","AI","AI safety company building Claude models and agents","San Francisco","2021","large","LLM APIs; agents; safety","Claude platform","70","60","GroundWorks + Meter","72","Big Tech/AI lab; formal recruiting"),
+ ("Perplexity","https://www.perplexity.ai","AI","AI answer engine and assistant with search and agent capabilities","San Francisco","2022","growth","search AI; agents; answer engine","Perplexity platform","70","65","GroundWorks","70","May already be in tracker; merged row"),
+ ("Harvey","https://www.harvey.ai","Software","AI platform for legal work: research, drafting, review","San Francisco","2022","growth","legal AI; document analysis; agents","legal AI platform","75","70","document pipelines","74","Legal AI leader"),
+ ("Sierra","https://sierra.ai","Software","AI customer service agents platform for enterprises","San Francisco","2023","growth","customer service agents; conversational AI","agent platform","75","70","GroundWorks","74","Agent platform"),
+ ("Glean","https://www.glean.com","Software","Workplace AI search and assistant connecting enterprise data","Palo Alto","2019","growth","enterprise search; AI assistant","work AI platform","70","65","RecallRush + search","70","Enterprise search leader"),
+ ("Replit","https://replit.com","Software","Browser-based IDE and AI app builder; Agent coding assistant","San Francisco","2016","growth","AI IDE; app builder; agents","Replit platform","75","75","Mnemostack","74","Coding agents relevant; likely in tracker"),
+ ("Lovable","https://lovable.dev","Software","AI app builder: describe and ship full-stack web apps","Stockholm","2023","growth","AI app generation; full-stack","generative app builder","70","70","full-stack Next.js","70","Vibe-coding leader; hires internationally"),
+ ("Hebbia","https://www.hebbia.ai","Software","Enterprise AI","Matrix: AI platform for complex knowledge work in finance/legal","New York","2020","growth","document AI; enterprise search","Hebbia Matrix","70","65","document pipelines","70","Enterprise doc AI"),
+ ("Mercor","https://mercor.com","Software","AI recruiting/data","AI-powered recruiting and data platform connecting experts with AI labs","San Francisco","2023","growth","talent marketplace; data labeling","expert network platform","55","50","data pipelines","62","Likely in tracker"),
+ ("Handshake","https://joinhandshake.com","Software","Campus recruiting","Campus recruiting platform connecting students with employers","San Francisco","2014","growth","recruiting platform; career network","Handshake platform","55","50","edtech","60","Likely in tracker"),
+ ("Whatnot","https://www.whatnot.com","Consumer","Live shopping","Live video shopping marketplace","San Francisco","2019","growth","live commerce; real-time video","shopping platform","60","55","ScrollEat consumer","64","In tracker (YC W18)"),
+ ("Discord","https://discord.com","Consumer","Communication","Voice/chat platform for communities; 200M+ MAU","San Francisco","2015","large","real-time communication; social","Discord platform","55","50","real-time systems","60","May be in tracker"),
+ ("Roblox","https://www.roblox.com","Consumer","UGC platform","UGC gaming platform and creator economy","San Mateo","2004","large","game engine; UGC; real-time","Roblox platform","60","55","real-time + mobile","62","In tracker"),
+]:
+    if len(_) == 14:
+        _ = list(_)[:3] + [""] + list(_)[3:]
+    nm,site,ind,sub,desc,hq,fy,stage,tech,prod,fit,pscore,proj,score,note = _
+    c(nm, website=site, industry=ind, sub_industry=sub, company_description=desc, headquarters=hq,
+      founded_year=fy, company_stage=stage, relevant_technologies=tech,
+      relevant_products=prod, technical_fit_score=fit, project_relevance_score=pscore,
+      relevant_project=proj, internship_potential="verified_listing" if nm in ("Perplexity","Harvey","Sierra","Glean","Replit","Mercor","Handshake","Whatnot","Roblox","Discord","xAI") else "speculative",
+      internship_status="open_listings" if nm in ("Perplexity","Harvey","Sierra","Glean","Replit","Mercor","Handshake","Whatnot","Roblox","Discord","xAI") else "speculative_outreach",
+      company_status="operating", recommended_outreach_strategy="apply_via_careers",
+      priority_tier="Tier 2" if score>="70" else "Tier 3", overall_score=score,
+      source_ids="SRC-008", research_notes=note)
+
+# ---------- Existing outreach targets (migrated drafts, SRC-010) ----------
+c("Quadrillion Labs", website="https://quadrillion.ai", industry="Software", sub_industry="AI research agents",
+  company_description="Qualia: research-agent platform; Lemma evaluates whether failed experiments rule out ideas",
+  headquarters="", company_stage="startup", accelerator="Y Combinator",
+  relevant_technologies="research agents; LLM evals; experiment tracking", relevant_products="Qualia platform",
+  technical_fit_score="90", project_relevance_score="90", relevant_project="GroundWorks",
+  internship_potential="verified_listing", internship_status="open_listings",
+  careers_page="https://quadrillion.ai/", company_status="operating",
+  recommended_outreach_strategy="contact_founder", priority_tier="Tier 1", overall_score="88",
+  source_ids="SRC-010", research_notes="Summer 2027 engineering internship live; Agent Engineering group; drafts exist for Trenton Chang, E Chi, Ethan Sunshine, general inbox")
+c("Wajo AI", website="https://wajo.ai", industry="Software", sub_industry="Action agents",
+  company_description="fo: action agents for real-world tasks; hiring research intern to evaluate agent task completion",
+  company_stage="startup", relevant_technologies="action agents; evaluation; traces",
+  relevant_products="fo agent platform", technical_fit_score="90", project_relevance_score="90",
+  relevant_project="GroundWorks", internship_potential="verified_listing",
+  internship_status="open_listings", company_status="operating",
+  recommended_outreach_strategy="contact_founder", priority_tier="Tier 1", overall_score="86",
+  source_ids="SRC-010", research_notes="Research internship posted Oct 2026 on MIT CSAIL jobs page; Rianna Zhou contact verified")
+c("Corello", website="https://corello.ai", industry="Manufacturing", sub_industry="Industrial AI",
+  company_description="Sophia: AI assistant for manufacturers; integrates years of scattered records into usable answers",
+  company_stage="startup", relevant_technologies="data integration; document AI; CRM pipelines",
+  relevant_products="Sophia assistant", technical_fit_score="80", project_relevance_score="80",
+  relevant_project="Mega Service Solutions pipelines", internship_potential="speculative",
+  internship_status="speculative_outreach", company_status="operating",
+  recommended_outreach_strategy="contact_founder", priority_tier="Tier 2", overall_score="78",
+  source_ids="SRC-010", research_notes="Founding engineer role published on MIT CSAIL jobs page; speculative intern inquiry; Carlos Maiguel verified")
+c("Circleback", website="https://circleback.ai", industry="Software", sub_industry="Meeting AI",
+  company_description="AI meeting assistant with folders, API, MCP, and CLI surfaces",
+  company_stage="startup", accelerator="Y Combinator", relevant_technologies="meeting AI; API; MCP",
+  relevant_products="meeting platform", technical_fit_score="80", project_relevance_score="80",
+  relevant_project="QuantHQ API/MCP/CLI surfaces", internship_potential="verified_listing",
+  internship_status="open_listings", company_status="operating",
+  recommended_outreach_strategy="contact_founder", priority_tier="Tier 1", overall_score="80",
+  source_ids="SRC-010", research_notes="Summer 2027 SWE internship live; Kevin Jacyna email publicly listed (deliverability unconfirmed)")
+c("CTGT", website="https://www.ctgt.ai", industry="Software", sub_industry="Agentic compliance",
+  company_description="Agentic compliance platform; Policy Engine; Concordance research on agent consistency",
+  company_stage="startup", accelerator="Y Combinator", relevant_technologies="compliance AI; agent evals; policy engine",
+  relevant_products="Policy Engine", technical_fit_score="95", project_relevance_score="95",
+  relevant_project="GroundWorks", internship_potential="verified_listing",
+  internship_status="open_listings", company_status="operating",
+  recommended_outreach_strategy="contact_founder", priority_tier="Tier 1", overall_score="90",
+  source_ids="SRC-010", research_notes="Summer 2027 SWE internship live (YC jobs); Cyril Gorlla verified; >200 applicants noted")
+c("Pure", website="https://pure.com", industry="Consumer", sub_industry="Precious metals marketplace",
+  company_description="Visible-price order-book marketplace for precious metals",
+  company_stage="startup", accelerator="Y Combinator", relevant_technologies="marketplace; order book; pricing",
+  relevant_products="metals marketplace", technical_fit_score="75", project_relevance_score="75",
+  relevant_project="QuantHQ market-data work", internship_potential="verified_listing",
+  internship_status="open_listings", company_status="operating",
+  recommended_outreach_strategy="contact_founder", priority_tier="Tier 1", overall_score="78",
+  source_ids="SRC-010", research_notes="Summer 2027 product engineering internship live; Trey Benedict verified; visa terms need clarification")
+
+with open("company_research.csv","w",newline="",encoding="utf-8") as f:
+    w = csv.DictWriter(f, fieldnames=COLS)
+    w.writeheader()
+    for r in R:
+        w.writerow(r)
+print("wrote", len(R), "companies")

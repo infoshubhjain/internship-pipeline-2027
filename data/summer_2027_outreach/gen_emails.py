@@ -1,0 +1,531 @@
+#!/usr/bin/env python3
+"""Generate outreach_emails.csv — personalized drafts for batch-1 contacts.
+
+Every email references a real, verified company fact and a real project from
+the candidate profile. Nothing is sent by this script; status stays not_sent.
+"""
+import csv
+
+SIG = ("\n\nBest,\nShubh Jain\n"
+       "UIUC Computer Science (Class of 2028) | shubhj3@illinois.edu\n"
+       "Portfolio: https://infoshubhjain.github.io/ | "
+       "LinkedIn: https://www.linkedin.com/in/infoshubhjain/ | "
+       "GitHub: https://github.com/infoshubhjain")
+
+# fields: contact_id, company_name, person_name, channel, to, subject, body, hook_src, opp_type
+E = []
+def e(contact_id, company, person, channel, to, subject, body, hook_src, opp="speculative"):
+    E.append(dict(contact_id=contact_id, company_name=company, person_name=person,
+                  channel=channel, to=to, subject=subject,
+                  complete_email=body.rstrip() + SIG,
+                  personalization_source_url=hook_src, opportunity_type=opp))
+
+GW = "https://openreview.net/forum?id=AB5kRc0EkX"
+
+# ============ MIGRATED EXISTING DRAFTS (SRC-010) ============
+e("CT-0056","Quadrillion Labs","Trenton Chang","email","ctrenton@umich.edu",
+  "A question about evaluating research agents",
+  """Hi Trenton,
+
+Your question about what it means for an agent to actually do research caught my attention. In GroundWorks, our UIUC team found that agents can finish the original task but fail after a plausible change to the conversation or a tool result. I ran evaluations and analyzed cases where their account of what happened no longer matched the evidence.
+
+I'm interested in Quadrillion's Summer 2027 engineering internship. Lemma seems to face a harder version of the same problem: an agent needs to decide whether a failed experiment rules out an idea or whether the experiment itself went wrong. How does your team evaluate that distinction? I'd enjoy talking about it and, if there's a fit, contributing to the engineering work this summer.
+
+GroundWorks: https://openreview.net/forum?id=AB5kRc0EkX""",
+  "https://www.linkedin.com/in/trenton-chang","formal_internship")
+
+e("CT-0057","Wajo AI","Rianna Zhou","email","rianna@wajo.ai",
+  "Testing when fo says it finished a task",
+  """Hi Rianna,
+
+Your post about action agents needing a different kind of evaluation stuck with me. A call getting answered or a browser flow reaching the last page doesn't necessarily mean the user's task was done correctly. That's the failure mode I worked on in GroundWorks at UIUC: we changed requirements or tool outcomes mid-conversation, then checked the agent's claims against the recorded evidence. I ran the evaluations and analyzed the failures across five agents.
+
+Your internship post asks someone to run fo, read traces, make a change, and check whether the improvement holds up. That's exactly the cycle I want to work on. I'm a CS student rather than a PhD student, but I can show you the evaluation work I've done. Are you still considering applicants for this role?
+
+Paper: https://openreview.net/forum?id=AB5kRc0EkX""",
+  "https://www.linkedin.com/in/ruohua","formal_internship")
+
+e("CT-0058","Corello","Carlos Maiguel","email","carlos.maiguel@corello.ai",
+  "Corello's scattered-data problem and a summer internship",
+  """Hi Carlos,
+
+Your conversation about manufacturers having years of data but much of the useful know-how still living in people's heads caught my attention. The integration problem felt familiar. At MegaSVS, I help build Python pipelines to move more than 1,000 HubSpot and PandaDoc records into a Supabase-backed CRM. The hard part is making data from different sources usable together without losing what each record means.
+
+I saw Corello's founding engineer role, but I'm still a UIUC CS student. Would you consider a Summer 2027 intern to help with integrations, data quality, or testing what Sophia can reliably answer from a manufacturer's records? I'd be glad to share my work.""",
+  "https://thecorridor.coqui.vc/episodes/c-014-carlos-maiguel","speculative")
+
+e("CT-0059","Circleback","Kevin Jacyna","email","kevin@circleback.ai",
+  "Circleback folders and the Summer 2027 internship",
+  """Hi Kevin,
+
+I saw Circleback's recent release of folders across the app, API, MCP, and CLI. The part I find interesting is keeping one sharing rule consistent whether someone moves a meeting in the UI or an agent updates it through MCP. I have worked on similar interface boundaries: at QuantHQ, I exposed a Python research engine through CLI, HTTP, and MCP, with 1,009 tests across the system.
+
+I'm a UIUC CS student applying for your Summer 2027 software engineering internship. I would be excited to work on the API and product foundations behind features like folders and search. My resume is attached; if you think my background fits, I would appreciate a chance to speak with the team.""",
+  "https://circleback.ai/releases/folders","formal_internship")
+
+e("CT-0060","CTGT","Cyril Gorlla","email","cyril@ctgt.ai",
+  "Your Concordance finding and a Summer 2027 internship",
+  """Hi Cyril,
+
+I read your Concordance write-up. The detail that stuck with me was that the model gave the same answer to identical requests, but changing upload IDs upstream still changed which obligations the pipeline recorded. It is a useful reminder that an AI system can fail outside the model call.
+
+I worked on a related problem in GroundWorks at UIUC. We changed requirements and tool outcomes during multi-turn tasks, then checked agents' claims against what actually happened. I helped run and analyze the evaluations across five agents and 1,040 paired scenarios.
+
+I'm a UIUC CS student interested in CTGT's Summer 2027 software engineering internship. I'd like to work on the testing and infrastructure around the Policy Engine. Is there someone on the team I could speak with about the role? I've linked the paper and my work below.
+
+GroundWorks: https://openreview.net/forum?id=AB5kRc0EkX""",
+  "https://www.ctgt.ai/research/concordance","formal_internship")
+
+e("CT-0061","Pure","Trey Benedict","email","trey@collectpure.com",
+  "Pure's order book and the Summer 2027 product internship",
+  """Hi Trey,
+
+I saw your post about bringing visible prices and an order-book-style marketplace to precious metals. That is a much harder product problem than just putting listings online: a buyer has to trust the price, the item, and the handoff after the trade.
+
+I'm a UIUC CS student applying for Pure's Summer 2027 product engineering internship. At QuantHQ, I built Python research tools for market data and caught survivorship conditioning that made a backtest look better than it was. At MegaSVS, I'm working on Python data migration into a Supabase-backed CRM. I'd be interested in the backend and data-integrity work behind Pure's pricing, seller tools, or order flows.
+
+I plan to apply through YC as well. Would you be open to a brief conversation about what the engineering team wants an intern to own this summer?""",
+  "https://www.ycombinator.com/companies/pure","formal_internship")
+
+e("CT-0062","Quadrillion Labs","E Chi","x_dm","https://x.com/echinaceous",
+  "GroundWorks researcher interested in Qualia's agent engineering internship",
+  """Hi E, I'm a UIUC CS student applying for Quadrillion's Summer 2027 engineering internship. Your move from research on language models for trading to building Qualia stood out to me because my own work has crossed financial backtesting and agent evaluation.
+
+At QuantHQ, I reran a 6,788-signal backtest after finding survivorship conditioning behind an apparent edge. In GroundWorks, I helped implement and run 1,040 paired evaluations to test whether agents' claims matched changing task and tool evidence. Qualia's focus on traceable research results is the part of the product I most want to help build.
+
+Your site directs applicants to the careers page, and I'm using that route. If you're open to it, I'd appreciate a brief conversation about what the agent engineering team needs from an intern.
+
+https://infoshubhjain.github.io/""",
+  "https://x.com/echinaceous","formal_internship")
+
+e("CT-0063","Quadrillion Labs","Ethan Sunshine","linkedin_message","https://www.linkedin.com/in/ethansunshine",
+  "Research workflows at Quadrillion",
+  """Hi Ethan,
+
+Your description of Qualia evolving from a notebook tool into a command center for many agents caught my attention. I've worked on both sides of that problem: Python research pipelines at QuantHQ and GroundWorks, where we tested whether agents kept their claims grounded when tasks or tool results changed.
+
+I'm a UIUC CS student applying for Quadrillion's Summer 2027 engineering internship. I'm curious what has been hardest about making research workflows dependable as Qualia grew. If you're open to a short conversation, I'd appreciate hearing how the engineering team approaches it.
+
+https://infoshubhjain.github.io/""",
+  "https://www.linkedin.com/in/ethansunshine","formal_internship")
+
+e("CT-0064","Quadrillion Labs","Quadrillion team","email","hello@quadrillion.io",
+  "Summer 2027 engineering internship | GroundWorks and Python research tools",
+  """Hi Quadrillion team,
+
+I'm a UIUC CS student applying for your Summer 2027 software engineering internship, especially the Agent Engineering group. I helped implement and run GroundWorks, a study of agent behavior across 1,040 paired multi-turn evaluations. I also built Python research tooling at QuantHQ and local code-retrieval tools in Mnemostack.
+
+What interests me about Qualia is making long-running experiments reliable. Your recent releases added experiment graphs and agent-built dashboards; I care about whether the conclusions shown there can be traced back to what the agents actually ran. I'm preparing my application through your careers page, and I've attached my resume. If there's someone on Agent Engineering I should speak with, I'd appreciate an introduction.""",
+  "https://quadrillion.ai/changelog","formal_internship")
+
+# ============ NON-YC AI EVAL / INFRA FOUNDERS ============
+e("CT-0046","Patronus AI","Anand Kannappan","linkedin_message","https://www.linkedin.com/in/anandnkannappan",
+  "GroundWorks evals work and Patronus's simulation environments",
+  """Hi Anand,
+
+I read about Patronus's move from static eval datasets toward dynamic simulation environments for agents. That's the direction I've been working in from the other side: in GroundWorks at UIUC, we built 30 perturbation operators that change requirements and tool outcomes mid-task, then ran 1,040 paired evaluations across five agents to check whether agents' claims still matched the recorded evidence. We found a 47% average failure rate on perturbed scenarios, and I'm a fourth author on the paper submitted to ICLR 2027.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Your Digital World Model work is the closest thing I've seen to what we were approximating with perturbations. If you're open to it, I'd love to hear how the eval/simulation team thinks about failure coverage.""",
+  "https://www.patronus.ai/company")
+
+e("CT-0047","Raindrop","Zubin Singh Koticha","linkedin_message","https://www.linkedin.com/in/zkoticha",
+  "Agent failure detection and GroundWorks perturbation evals",
+  """Hi Zubin,
+
+Raindrop Simulations replaying production traffic against agent changes is a great framing for the problem I worked on in GroundWorks at UIUC: we systematically perturbed multi-turn agent tasks (changed requirements, tool outcomes, and evidence mid-conversation) and measured whether agents' final claims still matched what actually happened. Across 1,040 paired evaluations and five agents, the average failure rate on perturbed scenarios was 47%. The paper is submitted to ICLR 2027 and I'm a fourth author.
+
+I'm a UIUC CS student (Class of 2028) looking at Summer 2027 engineering roles. I'm curious how you think about eval coverage vs. production anomaly detection as complementary signals. Would you be open to a short chat?""",
+  "https://www.raindrop.ai/blog/series-a/")
+
+e("CT-0048","Confident AI","Jeffrey Ip","linkedin_message","https://www.linkedin.com/in/jeffreyipp",
+  "DeepEval metrics and perturbation-based agent evals",
+  """Hi Jeffrey,
+
+DeepEval growing to millions of monthly eval runs is impressive, and your CI/CD angle is exactly where evals need to live. I'm a UIUC CS student who worked on GroundWorks, a study of agent reliability under perturbation: 30 operators that mutate requirements, tool outputs, and conversation state mid-task, 1,040 paired evaluations across five agents, ~47% average failure on perturbed scenarios. I'm a fourth author on the ICLR 2027 submission.
+
+I'm exploring Summer 2027 engineering internships and Confident AI's agent evals (multi-agent, MCP, voice) are the closest product match to my work. Would you be open to a brief conversation about what the team is hiring for?""",
+  "https://www.ycombinator.com/companies/confident-ai")
+
+e("CT-0049","Braintrust","Ankur Goyal","linkedin_message","https://www.linkedin.com/in/ankrgyl",
+  "Eval-driven development and GroundWorks agent evaluation",
+  """Hi Ankur,
+
+Your First Round interview point about evals being how teams avoid shipping regressions stuck with me, because that's exactly what we measured in GroundWorks at UIUC: agents that pass the original task but fail after a plausible mid-task perturbation. We built 30 perturbation operators and ran 1,040 paired evaluations across five agents; the paper is submitted to ICLR 2027 and I'm a fourth author.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering roles. Braintrust's evals-plus-observability loop is the product philosophy closest to my research. If you're open to it, I'd enjoy a short conversation about where the team sees the biggest eval gaps for agents.""",
+  "https://review.firstround.com/podcast/what-braintrust-got-right-about-product-market-fit/")
+
+e("CT-0050","OpenRouter","Alex Atallah","linkedin_message","https://www.linkedin.com/in/alexatallah",
+  "LLM routing infrastructure and a cost-governance proxy I built",
+  """Hi Alex,
+
+OpenRouter processing trillions of tokens weekly across hundreds of models is a wild scale for a company that started as "a platform to aggregate LLMs." I built Meter, a FastAPI LLM cost-governance proxy: reservation/ledger system, SSE parsing, circuit breaker, security audit, Docker + GitHub Actions. Routing, fallback, and per-request cost accounting are exactly the layer I spent a semester hardening.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Now that OpenRouter is part of Stripe, I'm curious whether engineering roles route through Stripe's org or if there's still a standalone team to talk to. Either way, I'd love to hear how you think about reliability at the routing layer.""",
+  "https://research.contrary.com/report/openrouter")
+
+e("CT-0052","LiteLLM (Berri AI)","Krrish Dholakia","email","krrish@berri.ai",
+  "Meter proxy and LiteLLM's gateway controls",
+  """Hi Krrish,
+
+Your YC page mentions krrish@berri.ai for provider integrations, so I'm writing here directly. I built Meter, a FastAPI LLM cost-governance proxy with a reservation/ledger system, SSE parsing, circuit breaker, and a security audit — essentially the same problem LiteLLM's gateway solves (cost tracking, guardrails, load balancing across 140+ providers) at smaller scope. Reading LiteLLM's architecture was genuinely useful when I designed the reservation flow.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would the Berri AI team consider a student engineer this summer? Happy to share the Meter codebase and tests.""",
+  "https://www.ycombinator.com/companies/litellm")
+
+e("CT-0053","Factory","Matan Grinberg","linkedin_message","https://www.linkedin.com/in/matan-grinberg",
+  "Coding agents and the retrieval layer I built",
+  """Hi Matan,
+
+Factory's Droids owning planning through shipping is the agentic SDLC direction I've been building tooling for. My most relevant project is Mnemostack: dependency-aware code retrieval using tree-sitter parsing, FAISS HNSW vector search, SQLite FTS5/BM25, reciprocal-rank fusion, and two-hop call-graph BFS — eight MCP tools, 150+ tests. It's the retrieval/context layer a coding agent needs before it can safely edit a large repo.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. With Factory at ~$5B and hiring across research and product, I'd love to know whether there's a path for a student engineer on the agent infra side.""",
+  "https://factory.ai")
+
+e("CT-0054","Cognition","Scott Wu","linkedin_message","https://www.linkedin.com/in/scott-wu-8b94ab96",
+  "Devin's intern pipeline and code retrieval work",
+  """Hi Scott,
+
+Cognition's claim that Devin's team works with ~5 Devins each is the kind of dogfooding I want to build toward. My relevant work is Mnemostack, a dependency-aware code-retrieval system (tree-sitter, FAISS HNSW, BM25 fusion, call-graph BFS, MCP tools, 150+ tests) — the layer that gives an agent accurate context before it writes code.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. I know Cognition hires primarily through formal channels, so I'll also apply through careers — but if there's any path for a student engineer on Devin's infra or evals side, I'd be grateful for a pointer.""",
+  "https://cognition.ai")
+
+e("CT-0055","Galileo","Vikram Chatterji","linkedin_message","https://www.linkedin.com/in/vikram-chatterji",
+  "GroundWorks agent evals and Galileo's eval platform",
+  """Hi Vikram,
+
+Congrats on the Cisco outcome — Galileo's eval/observability platform reaching that scale validates the category. My work sits right in it: GroundWorks at UIUC is a perturbation-based agent evaluation study — 30 operators mutating requirements and tool outcomes mid-task, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering roles. Now that Galileo is part of Cisco, I'm curious whether eval engineering roles route through Cisco careers or if the Galileo team still hires independently. Either way I'd love to connect.""",
+  "https://galileo.ai/about")
+
+# ============ UIUC × YC FOUNDERS ============
+e("CT-0001","Driver","Adam Tilton","linkedin_message","https://www.linkedin.com/in/adamktilton/",
+  "Codebase context and the retrieval system I built",
+  """Hi Adam,
+
+Driver's bet that codebase context is the bottleneck for coding agents matches what I ran into building Mnemostack: a dependency-aware code-retrieval system using tree-sitter parsing, FAISS HNSW vector search, SQLite FTS5/BM25, reciprocal-rank fusion, and two-hop call-graph BFS — exposed as eight MCP tools with 150+ tests. The hard part wasn't embeddings; it was keeping retrieval precise enough that an agent's edits stayed grounded.
+
+I'm a UIUC CS student (Class of 2028), and Driver was on my list precisely because we work on the same layer from different angles. Would you be open to a short chat about what the team's hiring plans look like for Summer 2027?""",
+  "https://www.driver.ai")
+
+e("CT-0002","GovGuard","Aditya Sabharwal","linkedin_message","https://www.linkedin.com/in/aditya-sabharwal-a2454a1ab/",
+  "FOIA automation and the data pipelines I built at MegaSVS",
+  """Hi Aditya,
+
+GovGuard starting with FOIA is a sharp wedge — it's a workflow where the document handling is genuinely hard, not just the LLM call. At Mega Service Solutions I've been building Python pipelines migrating 1,000+ HubSpot CRM records into a Supabase-backed CRM: field mappings, validation rules, exception reporting. The lesson that transfers to FOIA is that the pipeline's reliability matters more than the model's cleverness.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would the GovGuard team consider a student engineer this summer?""",
+  "https://govguard.com")
+
+e("CT-0004","Respan","Andy Li","linkedin_message","https://www.linkedin.com/in/hanheli/",
+  "AI-agent observability and the Meter proxy I built",
+  """Hi Andy,
+
+Respan's "self-driving observability, evals, and gateway for AI agents" is almost exactly the layer I've been building toward. My project Meter is a FastAPI LLM cost-governance proxy: reservation/ledger system, SSE parsing, circuit breaker, security audit, Docker + GitHub Actions. I also worked on GroundWorks at UIUC, a perturbation-based agent evaluation study (1,040 paired evals, ~47% failure on perturbed scenarios, ICLR 2027 submission).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Respan is the closest product match to my projects that I've found — would you be open to a short conversation?""",
+  "https://respan.ai")
+
+e("CT-0005","Signadot","Arjun Iyer","linkedin_message","https://www.linkedin.com/in/arjun-iyer-916332/",
+  "Agent validation infra and GroundWorks perturbation evals",
+  """Hi Arjun,
+
+Signadot's validation infrastructure for AI agents is the category I keep circling. In GroundWorks at UIUC we built 30 perturbation operators that mutate requirements, tool outcomes, and conversation state mid-task, then ran 1,040 paired evaluations across five agents — ~47% average failure on perturbed scenarios, ICLR 2027 submission (fourth author). The finding that matters for validation infra: agents pass the original task but fail after plausible mid-task changes.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Is Signadot hiring interns this summer, and is there someone on the agent-validation side I should talk to?""",
+  "https://www.signadot.com")
+
+e("CT-0006","Refresh","Christopher Settles","linkedin_message","https://www.linkedin.com/in/christopher-settles/",
+  "Training gyms for SWE agents and eval work",
+  """Hi Christopher,
+
+Refresh building training environments for software-engineering agents is a great bet — environments are where evals become training signal. My relevant work is GroundWorks at UIUC: 30 perturbation operators that change requirements and tool outcomes mid-task, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios (ICLR 2027 submission, fourth author). I also built RecallRush, an adaptive study app with Bayesian-style difficulty adaptation, so the learn-from-failure loop is familiar territory.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering roles. Would Refresh consider a student engineer this summer?""",
+  "https://www.refresh.dev")
+
+e("CT-0007","StableBrowse","Deepit Shah","linkedin_message","https://www.linkedin.com/in/deepit-shah/",
+  "Frontier-lab data/evals and GroundWorks",
+  """Hi Deepit,
+
+StableBrowse helping frontier labs build better models is the kind of unglamorous data-and-eval work that's actually decisive. My closest experience is GroundWorks at UIUC: perturbation-based agent evaluation — 30 operators mutating requirements and tool outcomes mid-task, 1,040 paired evals across five agents, ~47% failure rate on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. If StableBrowse is hiring this summer, I'd love to hear what kind of eval/data work the team needs.""",
+  "https://stablebrowse.ai")
+
+e("CT-0008","Mod AI","Evan Meyer","linkedin_message","https://www.linkedin.com/in/evanameyer/",
+  "AP automation and the CRM data migration I lead",
+  """Hi Evan,
+
+Mod AI automating invoice/AP processing is a data-pipeline problem before it's an AI problem — invoices arrive in every format imaginable and the extraction has to be reliable. At Mega Service Solutions I lead three engineers migrating 1,000+ HubSpot CRM records into a Supabase-backed CRM: field mappings, validation, exception reporting. Same muscle: making messy real-world records usable by a system.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Mod AI consider a student engineer this summer?""",
+  "https://usemod.ai")
+
+e("CT-0010","Bluejay","Faraz Siddiqi","linkedin_message","https://www.linkedin.com/in/farazmsiddiqi/",
+  "Voice/chat agent testing and GroundWorks evals",
+  """Hi Faraz,
+
+Bluejay testing voice and chat agents is the agent-QA category I know best from research. In GroundWorks at UIUC we built perturbation-based evaluations for agents: 30 operators that mutate requirements, tool outcomes, and conversation state mid-task; 1,040 paired evaluations across five agents; ~47% failure on perturbed scenarios; ICLR 2027 submission (fourth author). Voice agents add the audio layer, but the "does the agent's claim match what happened" problem is identical.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Bluejay consider a student engineer this summer?""",
+  "https://getbluejay.ai")
+
+e("CT-0011","BlueHill Payments","Himanshu Minocha","linkedin_message","https://www.linkedin.com/in/himanshu-m-2a8329ab/",
+  "Payments SaaS and full-stack product work",
+  """Hi Himanshu,
+
+BlueHill consolidating client management, communication, and payments for agencies is a real full-stack SaaS problem. My background is product engineering: RecallRush (Next.js/TypeScript/Supabase adaptive study app where I managed five student developers), ScrollEat (React Native/Expo + FastAPI + PostgreSQL), and a FastAPI LLM cost-governance proxy called Meter with 1,009-test-scale rigor at QuantHQ.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would BlueHill consider a student engineer this summer?""",
+  "https://www.usebluehill.com")
+
+e("CT-0012","Omnara","Ishaan Sehgal","linkedin_message","https://www.linkedin.com/in/ishaan-sehgal/",
+  "Agent control plane and MCP tooling",
+  """Hi Ishaan,
+
+Omnara as the control plane for coding agents is infrastructure I find genuinely interesting — someone has to own session state, permissions, and observability across agents. I built Mnemostack, a code-retrieval system exposed as eight MCP tools (tree-sitter parsing, FAISS HNSW, BM25 fusion, call-graph BFS; 150+ tests), and Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting. Both are the kind of agent-facing plumbing a control plane needs.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Omnara consider a student engineer this summer?""",
+  "https://omnara.com")
+
+e("CT-0013","Kastle","Nitish Poddar","linkedin_message","https://www.linkedin.com/in/nitish-poddar/",
+  "Mortgage agents and reliable document workflows",
+  """Hi Nitish,
+
+Kastle putting agents on mortgage servicing is a domain where a wrong answer has real cost — which is why the workflow reliability matters more than the model. My relevant experience: at MegaSVS I lead migration of 1,000+ HubSpot records into a Supabase-backed CRM with validation and exception reporting; and in GroundWorks at UIUC I studied how agents' claims drift from recorded evidence under perturbation (1,040 paired evals, ICLR 2027 submission).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Kastle consider a student engineer this summer?""",
+  "https://kastle.ai")
+
+e("CT-0015","Memoir","Maanav Agrawal","linkedin_message","https://www.linkedin.com/in/maanav-agrawal/",
+  "Marketing agents and multi-agent backends",
+  """Hi Maanav,
+
+Memoir generating campaigns from what a team ships is a nice closed loop — the product improves as the customer's output grows. My relevant build is an adaptive learning platform with a seven-agent FastAPI backend (Bayesian Knowledge Tracing, OpenAI API, Supabase/Postgres, deployed on Cloud Run + Vercel). Orchestrating multiple LLM agents with distinct roles and shared state is the same pattern, different domain.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Memoir consider a student engineer this summer?""",
+  "https://www.trymemoir.ai")
+
+e("CT-0016","Origin","Malhar Bhide","linkedin_message","https://www.linkedin.com/in/malhar-bhide-9002791a7/",
+  "Cancer-therapeutics data platform and research pipelines",
+  """Hi Malhar,
+
+Origin applying AI to cancer therapeutics is the kind of data-heavy problem where pipeline rigor decides whether the model learns anything real. My relevant work is Alpha Engine at QuantHQ: a deterministic multi-asset research engine — 22 analyzers, 25+ data sources, no-lookahead backtesting, CLI/HTTP/MCP interfaces, 1,009 tests. The discipline of never letting future data leak into a decision is the same discipline therapeutic data needs.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Origin consider a student engineer this summer?""",
+  "https://origin.bio")
+
+e("CT-0018","AgentPhone","Manav Modi","linkedin_message","https://www.linkedin.com/in/manav2modi/",
+  "Phone infrastructure for agents and Meter's agent-facing proxy",
+  """Hi Manav,
+
+AgentPhone giving agents real phone numbers is a reminder that agent infrastructure is mostly unglamorous plumbing — telephony, auth, billing, reliability. I built Meter, a FastAPI LLM cost-governance proxy with reservation/ledger accounting, SSE parsing, circuit breaker, and security audit (Docker + GitHub Actions). It's the same genre: a boring, correct layer that agents depend on.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would AgentPhone consider a student engineer this summer?""",
+  "https://agentphone.ai")
+
+e("CT-0019","Aemon","Ray Xu","linkedin_message","https://www.linkedin.com/in/yifei-ray-xu/",
+  "Forward-deployed AI engineering and research background",
+  """Hi Ray,
+
+Aemon's forward-deployed AI research engineer model is interesting because it keeps the engineer close to the customer's actual failure modes. My background is research-adjacent engineering: GroundWorks at UIUC (agent perturbation evals, 1,040 paired evaluations, ICLR 2027 submission — fourth author), plus shipped full-stack systems at MegaSVS and through independent projects.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering roles. Would Aemon consider a student engineer this summer?""",
+  "https://aemon.ai")
+
+e("CT-0020","Parrot","Liam McBride","linkedin_message","https://www.linkedin.com/in/ljmcb/",
+  "Vertical AI agents and full-stack product work",
+  """Hi Liam,
+
+Parrot bringing an agentic OS to auto repair is vertical AI done right — pick a workflow with real money attached and own it end to end. My product-engineering background is ScrollEat, a React Native/Expo + FastAPI + PostgreSQL app with recommendation scoring, group voting, and SQLAlchemy/Alembic migrations, plus RecallRush where I PM'd five student developers on a Next.js/Supabase adaptive study app.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Parrot consider a student engineer this summer?""",
+  "https://www.useparrot.com")
+
+e("CT-0021","Rudus","Rishi Pankhaniya","linkedin_message","https://www.linkedin.com/in/rishi-pankhaniya-b69649183/",
+  "AI takeoffs and document-extraction pipelines",
+  """Hi Rishi,
+
+Rudus automating concrete takeoffs is a document-understanding problem with zero tolerance for quiet errors — a missed rebar spec is a real cost. My relevant experience is building Python data pipelines at MegaSVS (1,000+ CRM records migrated with validation and exception reporting) and Alpha Engine at QuantHQ, where deterministic analyzers over 25+ data sources needed the same "no silent wrong answers" discipline.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Rudus consider a student engineer this summer?""",
+  "https://rudus.ai")
+
+e("CT-0022","Tinfoil","Tanya Verma","linkedin_message","https://www.linkedin.com/in/tanya-verma-130a23124/",
+  "Encrypted inference and the security work in Meter",
+  """Hi Tanya,
+
+Tinfoil's verifiable-privacy approach to AI inference is the security layer the whole industry will need. My relevant project is Meter, a FastAPI LLM cost-governance proxy where I implemented a reservation/ledger system, SSE parsing, circuit breaker, and a security audit — Docker + GitHub Actions throughout. The unsexy version of "trustworthy AI infra" is exactly the kind of work I like.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Tinfoil consider a student engineer this summer?""",
+  "https://tinfoil.sh")
+
+e("CT-0023","pap!","Weijie Wang","linkedin_message","https://www.linkedin.com/in/wjwang2/",
+  "Consumer agents and the app I shipped",
+  """Hi Weijie,
+
+pap! having agents earn consumers money is a fun inversion of the usual agent story — the agent's value is measured in dollars saved, not tasks completed. My shipped consumer-facing work is ScrollEat, a React Native/Expo app with a Python/FastAPI backend, PostgreSQL, recommendation filters, and group voting; and RecallRush, a Next.js/Supabase adaptive study app I project-managed.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would pap! consider a student engineer this summer?""",
+  "https://joinpap.com")
+
+e("CT-0024","MochaCare","Pranav Uppiliappan","linkedin_message","https://www.linkedin.com/in/pranav-uppiliappan/",
+  "Care-management agents and agent workflow design",
+  """Hi Pranav,
+
+MochaCare's agentic care management is a domain where agent reliability is a care-quality issue, not just a metric. My closest work is GroundWorks at UIUC: we studied how agents' claims drift from recorded evidence when requirements and tool outcomes change mid-task — 30 perturbation operators, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would MochaCare consider a student engineer this summer?""",
+  "https://www.mochacare.com")
+
+e("CT-0025","Panacea","Yaman Ziadeh","linkedin_message","https://www.linkedin.com/in/yaman-ziadeh/",
+  "FDA regulatory AI and document pipelines",
+  """Hi Yaman,
+
+Panacea making FDA regulatory work AI-native is a document-understanding problem with compliance stakes — the kind where an incorrect extraction can matter years later. My relevant experience: Python data pipelines at MegaSVS (1,000+ records, validation, exception reporting) and document-adjacent agent work in GroundWorks at UIUC (ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Panacea consider a student engineer this summer?""",
+  "https://withpanacea.com")
+
+e("CT-0026","Avea Robotics","Vikram Vadrevu","linkedin_message","https://www.linkedin.com/in/vikramvadrevu/",
+  "Human-in-the-loop robots and applied CV",
+  """Hi Vikram,
+
+Avea keeping humans in the loop for industrial tasks is the pragmatic version of robotics AI — the model proposes, the human disposes, and the telemetry improves both. My CV-adjacent work is AstraSign, a real-time ASL/speech translator using React/TypeScript, FastAPI, MediaPipe, TensorFlow.js, Whisper, and Gemini — plus Llama Naturals/REVAMP, a DistilBERT compliance classifier across 15 FDA/FTC categories.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Avea consider a student engineer this summer?""",
+  "https://www.avearobotics.com")
+
+e("CT-0027","Mbodi AI","Xavier Chi","linkedin_message","https://www.linkedin.com/in/xavierchi/",
+  "Robot learning and applied CV work",
+  """Hi Xavier,
+
+Mbodi's robots learning to operate like humans is imitation learning plus a lot of unglamorous data plumbing. My applied ML work includes AstraSign (real-time ASL/speech translation: MediaPipe, TensorFlow.js, Whisper, Gemini, ElevenLabs) and Llama Naturals/REVAMP (DistilBERT compliance classifier, 15 FDA/FTC categories). Both are "make a model reliable on real inputs" problems.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Mbodi consider a student engineer this summer?""",
+  "https://www.mbodi.ai")
+
+e("CT-0028","Kaigo Health","Kazuki Shin","linkedin_message","https://www.linkedin.com/in/kazuki-shin/",
+  "AI outpatient care and agent workflows",
+  """Hi Kazuki,
+
+Kaigo's care agents handling outreach and monitoring for older adults is agentic AI where the cost of a wrong action is a missed appointment or worse. My closest work is GroundWorks at UIUC: perturbation-based agent evaluation — agents that finish the original task but fail after plausible mid-task changes (1,040 paired evals, ~47% failure, ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Kaigo consider a student engineer this summer?""",
+  "https://www.kaigohealth.ai")
+
+e("CT-0029","Mesh","Saurabh Nangia","linkedin_message","https://www.linkedin.com/in/saurabhnangia/",
+  "Performance-management SaaS and full-stack background",
+  """Hi Saurabh,
+
+Mesh fitting performance management to how teams actually work is a product-design problem as much as an engineering one. My full-stack background: RecallRush (Next.js/TypeScript/Supabase adaptive study app, five student developers PM'd), ScrollEat (React Native/Expo + FastAPI + PostgreSQL), and a FastAPI LLM proxy with reservation/ledger accounting at QuantHQ.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Mesh consider a student engineer this summer?""",
+  "https://mesh.ai")
+
+e("CT-0030","Kamion","Berkay Adlim","linkedin_message","https://www.linkedin.com/in/badlim/",
+  "Freight marketplace and data-pipeline experience",
+  """Hi Berkay,
+
+Kamion being the Uber for trucks in Turkey is a two-sided marketplace with brutal data and logistics constraints — matching empty trucks to loads across a country is a pipeline problem before it's an app problem. My relevant experience is Python data pipelines at MegaSVS (1,000+ records migrated with validation and exception reporting) and Alpha Engine's 25+ data-source ingestion at QuantHQ.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Kamion consider a student engineer this summer?""",
+  "https://www.kamion.co")
+
+e("CT-0031","Loop Health","Ryan Singh","linkedin_message","https://www.linkedin.com/in/ryanpreetsingh/",
+  "Insurtech platform and backend experience",
+  """Hi Ryan,
+
+Loop Health's technology-first insurance for Indian employees is a backend-heavy insurtech problem — policy data, claims, integrations. My backend experience: FastAPI services (Meter LLM proxy, adaptive-learning platform with seven-agent orchestration, Supabase/Postgres data layer) and Python pipeline work at MegaSVS.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Loop Health consider a student engineer this summer?""",
+  "https://www.loophealth.com")
+
+e("CT-0032","Vena Vitals","Josh Kim","linkedin_message","https://www.linkedin.com/in/joshkim599/",
+  "Continuous BP wearable and applied CV/sensor work",
+  """Hi Josh,
+
+Vena Vitals putting clinical-grade BP monitoring in a wearable sticker is a sensor-fusion problem — the hard part is extracting a reliable signal from noisy physiology. My applied ML work is AstraSign (real-time ASL/speech translation with MediaPipe, TensorFlow.js, Whisper, Gemini) and a DistilBERT compliance classifier across 15 FDA/FTC categories at Llama Naturals.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Vena Vitals consider a student engineer this summer?""",
+  "https://venavitals.com")
+
+e("CT-0034","Clad Labs","Kevin Le","linkedin_message","https://www.linkedin.com/in/lekevin2/",
+  "AI coding IDE and the retrieval layer I built",
+  """Hi Kevin,
+
+Clad Labs' Chad IDE is the AI-coding-editor bet I find most interesting as a fellow UIUC CS student — the IDE is where agent context either works or doesn't. My most relevant project is Mnemostack: dependency-aware code retrieval using tree-sitter, FAISS HNSW, SQLite FTS5/BM25, reciprocal-rank fusion, and two-hop call-graph BFS, exposed as eight MCP tools with 150+ tests. It's literally the retrieval layer an AI IDE needs.
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Clad Labs consider a student engineer this summer? I'd love to compare notes on what retrieval quality actually requires.""",
+  "https://cladlabs.ai")
+
+e("CT-0035","FullSeam","Thomas Dowling","linkedin_message","https://www.linkedin.com/in/thomas-dowling-2a3aabb7/",
+  "Accounting agents and reliable document workflows",
+  """Hi Thomas,
+
+FullSeam putting agents on corporate accounting is a domain where "mostly right" isn't good enough — a miscategorized invoice or a missed reconciliation has real cost. My relevant work: at MegaSVS I lead migration of 1,000+ HubSpot records into a Supabase-backed CRM with validation and exception reporting; and in GroundWorks at UIUC I studied how agents' claims drift from recorded evidence under perturbation (ICLR 2027 submission, fourth author).
+
+I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would FullSeam consider a student engineer this summer?""",
+  "https://fullseam.com")
+
+# ============ FOLLOW-UP TEMPLATE (stored as reference, not per-contact) ============
+FOLLOWUP = """Hi {first_name},
+
+Following up on my note about {hook} — I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
+
+No worries either way — thanks for your time."""
+
+FIELDS = ["email_id","contact_id","company_id","company_name","person_name","to_email_or_channel",
+          "subject_line","complete_email","personalization_source_url","company_hook",
+          "project_connection","opportunity_type","recommended_send_date","follow_up_date",
+          "follow_up_template","status","notes"]
+
+def main():
+    # company_id lookup from companies.csv
+    comp = {}
+    import os
+    here = os.path.dirname(os.path.abspath(__file__))
+    with open(os.path.join(here,"companies.csv"), newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            comp[r["company_name"].lower()] = r["company_id"]
+    # contact_id -> company_name map from contacts.csv
+    cname = {}
+    with open(os.path.join(here,"contacts.csv"), newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            cname[r["contact_id"]] = r["company_name"]
+
+    from datetime import date, timedelta
+    today = date.today()
+    rows = []
+    for i, m in enumerate(E, 1):
+        company = cname.get(m["contact_id"], m["company_name"])
+        rows.append({
+            "email_id": f"EM-{i:04d}",
+            "contact_id": m["contact_id"],
+            "company_id": comp.get(company.lower(), ""),
+            "company_name": company,
+            "person_name": m["person_name"],
+            "to_email_or_channel": m["to"],
+            "subject_line": m["subject"],
+            "complete_email": m["complete_email"],
+            "personalization_source_url": m["personalization_source_url"],
+            "company_hook": m["complete_email"].split("\n\n")[1][:160] if "\n\n" in m["complete_email"] else "",
+            "project_connection": "",
+            "opportunity_type": m["opportunity_type"],
+            "recommended_send_date": today.isoformat(),
+            "follow_up_date": (today + timedelta(days=7)).isoformat(),
+            "follow_up_template": FOLLOWUP,
+            "status": "not_sent",
+            "notes": "linkedin_message channel: paste into LinkedIn DM, not email" if m["channel"]=="linkedin_message" else ("x_dm channel: public post or DM on X" if m["channel"]=="x_dm" else ""),
+        })
+    out = os.path.join(here,"outreach_emails.csv")
+    with open(out,"w",newline="",encoding="utf-8") as f:
+        w=csv.DictWriter(f,fieldnames=FIELDS)
+        w.writeheader(); w.writerows(rows)
+    print("wrote",len(rows),"emails ->",out)
+
+if __name__ == "__main__":
+    main()
