@@ -359,6 +359,11 @@
     "discovered_on": "2026-09-06",
     "jobs_at_discovery": 29
   },
+  "ashby:podium-automation": {
+    "company": "Podium Automation",
+    "discovered_on": "2026-12-04",
+    "jobs_at_discovery": 9
+  },
   "ashby:poshmark": {
     "company": "Poshmark",
     "discovered_on": "2026-09-06",
@@ -624,6 +629,11 @@
     "discovered_on": "2026-09-17",
     "jobs_at_discovery": 10
   },
+  "greenhouse:cellsignalingtechnology79": {
+    "company": "Cell Signaling Technology",
+    "discovered_on": "2026-12-04",
+    "jobs_at_discovery": 18
+  },
   "greenhouse:chaosindustries": {
     "company": "CHAOS Industries",
     "discovered_on": "2026-09-09",
@@ -788,6 +798,16 @@
     "company": "Glean",
     "discovered_on": "2026-10-02",
     "jobs_at_discovery": 130
+  },
+  "greenhouse:glencoreuk": {
+    "company": "Glencore",
+    "discovered_on": "2026-12-04",
+    "jobs_at_discovery": 6
+  },
+  "greenhouse:gofundme": {
+    "company": "GoFundMe",
+    "discovered_on": "2026-12-04",
+    "jobs_at_discovery": 27
   },
   "greenhouse:graphcore-early-careers": {
     "company": "Graphcore",
@@ -988,6 +1008,11 @@
     "company": "Perpay",
     "discovered_on": "2026-09-21",
     "jobs_at_discovery": 18
+  },
+  "greenhouse:podium81": {
+    "company": "Podium",
+    "discovered_on": "2026-12-04",
+    "jobs_at_discovery": 69
   },
   "greenhouse:point72": {
     "company": "Cubist Systematic Strategies",
@@ -1383,6 +1408,11 @@
     "company": "SoloPulse",
     "discovered_on": "2026-10-09",
     "jobs_at_discovery": 10
+  },
+  "lever:sonatype": {
+    "company": "Sonatype",
+    "discovered_on": "2026-12-04",
+    "jobs_at_discovery": 13
   },
   "lever:tri": {
     "company": "Toyota Research Institute",
