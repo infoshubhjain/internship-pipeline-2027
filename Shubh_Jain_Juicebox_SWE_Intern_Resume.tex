@@ -1,0 +1,91 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[letterpaper,left=0.60in,right=0.60in,top=0.43in,bottom=0.43in]{geometry}
+\usepackage{fontspec}
+\setmainfont[Ligatures=NoCommon]{Times New Roman}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=12pt,label=\textbullet,topsep=1.5pt,itemsep=1.5pt,parsep=0pt,partopsep=0pt}
+\titleformat{\section}{\fontsize{10.5}{12}\selectfont\bfseries}{}{0pt}{}[\vspace{-4pt}\rule{\linewidth}{0.5pt}]
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+\newcommand{\entry}[3]{\textbf{#1}\hfill #2\par{\fontsize{9.5}{11}\selectfont #3\par}}
+\newcommand{\role}[3]{\textbf{#1} | #2\hfill #3\par}
+\newcommand{\entrygap}{\vspace{3pt}}
+\begin{document}
+\fontsize{10}{11.3}\selectfont
+\raggedright
+\begin{center}
+{\fontsize{25}{27}\selectfont Shubh Jain}\\[3pt]
+{\fontsize{9.5}{11}\selectfont
++1 (217) 979-5689\enspace|\enspace\href{mailto:shubhj3@illinois.edu}{shubhj3@illinois.edu}\enspace|\enspace
+\href{https://www.linkedin.com/in/infoshubhjain/}{LinkedIn}\enspace|\enspace
+\href{https://github.com/infoshubhjain}{GitHub}\enspace|\enspace
+\href{https://infoshubhjain.github.io/}{Website}}
+\end{center}
+\vspace{-8pt}
+
+UIUC computer science undergraduate building search and AI systems. Experience with retrieval ranking, MCP tools, PostgreSQL-backed APIs, automated testing, and product-focused team delivery.
+
+\section*{EDUCATION}
+\textbf{University of Illinois Urbana-Champaign}\hfill Urbana, IL\par
+B.S. Computer Science\enspace|\enspace GPA: 3.83/4.0\enspace|\enspace Dean's List, James Scholar\hfill Expected May 2028\par
+\textbf{Coursework:} Data Structures \& Algorithms, Computer Architecture, Systems Design, Probability \& Statistics, Linear Algebra
+
+\section*{PROFESSIONAL EXPERIENCE}
+\role{Mega Service Solutions (Revamp UIUC client project)}{Software Engineering Lead}{Aug 2026 - Present}
+\begin{itemize}
+\item Lead three engineers within a 10+ person project team building Python pipelines for an ongoing migration of 1,000+ HubSpot CRM records to an in-house CRM backed by Supabase.
+\item Design field mappings preserving record identifiers, company hierarchies, and deal/contact associations; develop CSV validation and exception reports to flag duplicates and uncertain relationships before import.
+\end{itemize}
+\entrygap
+\role{ConvAI Lab, UIUC}{Undergraduate Researcher}{Aug 2026 - Present}
+\begin{itemize}
+\item Implement and run GroundWorks agent evaluations in Python, testing five agents across 30 perturbation operators and 1,040 paired multi-turn scenarios with predefined outcomes.
+\item Analyze agent grounding and tool-evidence failures; fourth author of \href{https://openreview.net/forum?id=AB5kRc0EkX}{GroundWorks, an ICLR 2027 submission}.
+\end{itemize}
+\entrygap
+\role{OnCARE Lab, UIUC}{Undergraduate Researcher}{Aug 2026 - Present}
+\begin{itemize}
+\item Designed, prepared, and ran an exploratory pilot on AI-assisted learning and student wellbeing with Veda Duddu and Prof. Koustuv Saha, investigating how educational AI use could be studied in practice.
+\item Incorporated co-design into pilot planning and execution, translating an open-ended research question into an exploratory study with student-centered input.
+\end{itemize}
+\entrygap
+\role{QuantHQ}{Software Engineering Intern}{May 2026 - Aug 2026}
+\begin{itemize}
+\item Built a Python research engine with 22 analyzers and 25+ data sources, provider failover, and CLI, HTTP, and MCP interfaces; validated behavior with 1,009 tests across 57 suites.
+\item Evaluated 6,788 signals across seven assets and up to five years with no-lookahead replay; traced an apparent 10\% edge to survivorship conditioning and documented the corrected null result.
+\end{itemize}
+\entrygap
+\role{The HDF Group}{Software Engineer (Part-time)}{May 2026 - Aug 2026}
+\begin{itemize}
+\item Built an LLM refactoring engine generating verified patches for HDF5, enforcing API/export invariants and reducing repeat-call cost approximately 80\% through prompt caching.
+\item Parallelized independent Claude/GPT-4o reviews to halve per-diff wall time; routed disagreements to human review, checked citation evidence, and authored approximately 280 unit and mocked end-to-end tests.
+\end{itemize}
+
+\section*{PROJECTS}
+\entry{\href{https://meter-three-beta.vercel.app/}{Meter} | LLM Cost Governance Proxy}{Aug 2026}{Python, FastAPI, asyncio, PostgreSQL, Docker, GitHub Actions}
+\begin{itemize}
+\item Built an OpenAI/Anthropic proxy with concurrency-safe budget reservations and streaming accounting; tested 40 simultaneous requests and approximately 400 requests/sec with zero dropped ledger writes across 5,000 requests.
+\end{itemize}
+\entrygap
+\entry{\href{https://github.com/Switchblack-Labs/Mnemostack}{Mnemostack} | Local Code Retrieval}{Jun 2026 - Aug 2026}{Python, tree-sitter, FAISS, BM25, MCP}
+\begin{itemize}
+\item Built code indexing and retrieval with tree-sitter, dependency graphs, FAISS/BM25 ranking, and eight MCP tools; validated retrieval and tooling with 150+ tests.
+\end{itemize}
+\entrygap
+\entry{RecallRush | Architecture \& Project Management}{Aug 2026 - Present}{CS124 Honors, UIUC | Next.js, TypeScript, Supabase/PostgreSQL, Zod}
+\begin{itemize}
+\item Designed a three-layer adaptive study app and managed five student developers through MVP integration; isolated real-time gameplay from AI calls and specified schema validation, bounded retries, and offline fixtures.
+\end{itemize}
+
+\section*{TECHNICAL SKILLS}
+\textbf{Languages:} TypeScript, JavaScript, Python, SQL, C, C++, Java, Rust, Kotlin\par
+\textbf{Backend \& APIs:} Node.js, FastAPI, REST APIs, HTTP, MCP, Server-Sent Events (SSE), SQLAlchemy, Zod, asyncio\par
+\textbf{Frontend \& Mobile:} React, React Native, Next.js, Expo, HTML, CSS, Tailwind CSS\par
+\textbf{Search \& Data:} FAISS, BM25, tree-sitter, PostgreSQL, Supabase, SQLite, Alembic, pandas, NumPy, ChromaDB\par
+\textbf{Cloud \& Testing:} Docker, GitHub Actions, CI/CD, Google Cloud Run, Vercel, Git, pytest, unit/integration testing\par
+\textbf{AI \& Engineering:} PyTorch, HuggingFace Transformers, LLM APIs, agent evaluation, RAG, data pipelines, concurrency, API design
+\end{document}
