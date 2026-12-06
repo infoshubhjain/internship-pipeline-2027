@@ -1107,7 +1107,7 @@ for ct, comp, person, ch, to, subj, body in B4:
 
 # ============ BATCH 5: small consulting / dev studios / AI agencies ============
 B5 = [
-("CT-0203","BroutonLab","Mikhail Iurushkin","email","hello@broutonlab.com",
+("CT-0203","BroutonLab","Michael Yurushkin","email","hello@broutonlab.com",
  "BroutonLab's production-AI delivery model",
  "Hi Mikhail,\n\nBroutonLab's dedicated senior teams shipping production agents and voice AI for vertical founders is a model where a strong junior engineer can own real systems early. My relevant experience is agent backends, evals, and production delivery: GroundWorks at UIUC (ICLR 2027 submission) and a seven-agent FastAPI system.\n\n"+ASK+" Would BroutonLab consider a student engineer this summer?"),
 ("CT-0206","WE BUILD AI","Frederic Bauerfeind","email","frederic.bauerfeind@we-build-ai.de",
@@ -1197,7 +1197,7 @@ B5 = [
 ("CT-0263","Middly","Michał Kukiełka","email","hello@middly.dev",
  "Middly's web/mobile product studio",
  "Hi Michał,\n\nYour Gdansk product studio's discovery-to-launch process for startup apps is a clean environment for a student engineer. My relevant experience is React/Next.js, NestJS, and mobile product work.\n\n"+ASK+" Would Middly consider a student engineer this summer?"),
-("CT-0264","DevPulse","Dev Sundar","email","hello@devpulse.co.nz",
+("CT-0264","DevPulse","Dev Sundar","linkedin_message","https://nz.linkedin.com/in/kumarnz",
  "DevPulse's NZ business AI solutions",
  "Hi Dev,\n\nYour direct client model for web, cloud, data, and AI solutions for NZ businesses is the kind of ownership-oriented work I want. My relevant experience is full-stack development and AI integrations.\n\n"+ASK+" Would DevPulse consider a student engineer this summer?"),
 ("CT-0266","Jyosa Labs","Vipul Maheshwari","email","hello@jyosalabs.ai",
@@ -1221,7 +1221,7 @@ B5 = [
 ("CT-0278","Smart AI Workspace","Tariq Osmani","email","tosmani@smartaiworkspace.tech",
  "Smart AI Workspace's agentic workflows",
  "Hi Tariq,\n\nYour founder-led model building Claude/OpenAI agents and n8n agentic workflows for B2B teams is precisely my area. My relevant experience is agent backends, n8n-style orchestration, and RAG pipelines.\n\n"+ASK+" Would Smart AI Workspace consider a student engineer this summer?"),
-("CT-0279","Sudo Sapient","Sabari K","email","hello@sudosapient.com",
+("CT-0279","Sudo Sapient","Sabari K","linkedin_message","https://in.linkedin.com/in/sabari8956",
  "Sudo Sapient's audit-first agent builds",
  "Hi Sabari,\n\nYour audit-first approach — watch the work, find the hours, build one AI fix — is honest applied AI consulting. My relevant experience is agent backends, workflow automation, and production reliability.\n\n"+ASK+" Would Sudo Sapient consider a student engineer this summer?"),
 ("CT-0281","Paradoqx","Kedar Gaikwad","email","connect@paradoqx.com",
@@ -1249,10 +1249,10 @@ B5 = [
  "AI Infinity's RPA + AI practice",
  "Hi AI Infinity team,\n\nYour 11 years of RPA+AI delivery — UiPath, ML/NLP, deep learning — is a mature practice where a student engineer can contribute to real client systems. My relevant experience is automation, LLM integrations, and backend development.\n\n"+ASK+" Would AI Infinity consider a student engineer this summer?"),
 # LinkedIn-only drafts for high-fit consulting contacts
-("CT-0201","Peak AI","Dan Stinga","linkedin_message","https://www.peak-ai.ai",
+("CT-0201","Peak AI","Dan Stinga","linkedin_message","https://ro.linkedin.com/in/dan-stinga",
  "Peak AI's production AI delivery",
  "Hi Dan,\n\nPeak AI's discovery-sprint-to-production model for agents and retrieval systems is a delivery structure where a student engineer can own real systems. My relevant experience is agent backends, evals, and MLOps-style reliability work.\n\n"+ASK+" Would Peak AI consider a student engineer this summer?"),
-("CT-0212","eMediaAI","Lee Pomerantz","linkedin_message","https://emediaai.com/about/",
+("CT-0212","eMediaAI","Lee Pomerantz","linkedin_message","https://www.linkedin.com/in/leepomerantz",
  "eMediaAI's AI Opportunity Blueprint",
  "Hi Lee,\n\nYour AI Opportunity Blueprint as a fixed-price entry point is a smart wedge — and the implementations behind it need engineers who can build what the blueprint describes. My relevant experience is AI systems, agent backends, and workflow automation.\n\n"+ASK+" Would eMediaAI consider a student engineer this summer?"),
 ("CT-0219","ACME AI Consulting","Ben Kruger","linkedin_message","https://linkedin.com/in/benkruger",
@@ -1261,7 +1261,7 @@ B5 = [
 ("CT-0220","PixelForge Labs","John Akhilomen","linkedin_message","https://linkedin.com/in/johnakhilomen",
  "PixelForge's multi-agent client systems",
  "Hi John,\n\nYour multi-agent systems, RAG pipelines, and CRM automation for business clients is applied AI delivery. My relevant experience is agent backends, RAG, and workflow automation.\n\n"+ASK+" Would PixelForge Labs consider a student engineer this summer?"),
-("CT-0221","Uptick Systems","Vaughn DiMarco","linkedin_message","https://www.uptick.systems/about",
+("CT-0221","Uptick Systems","Vaughn DiMarco","linkedin_message","https://ca.linkedin.com/in/vaughndimarco",
  "Uptick's productized AI audits",
  "Hi Vaughn,\n\nYour productized audit-to-build arc for founders and operators is a clean consulting model. My relevant experience is agent backends and workflow automation — happy to contribute on a scoped build.\n\n"+ASK+" Would Uptick Systems consider a student engineer this summer?"),
 ("CT-0224","NexoSync AI","Rahat Antu","linkedin_message","https://linkedin.com/in/rahatantu-ai-automation",
@@ -1288,16 +1288,16 @@ B5 = [
 ("CT-0243","Qylogix","Jason Morris","linkedin_message","https://linkedin.com/in/jasmor",
  "Qylogix's edge AI and async agents",
  "Hi Jason,\n\nYour fractional CTO work on local models, edge hardware, and fault-tolerant async agent workflows is the infrastructure layer I find most interesting. My relevant experience is distributed systems and agent backends.\n\n"+ASK+" Would Qylogix consider a student engineer this summer?"),
-("CT-0246","Cloudburst Studio","Zack Steven","linkedin_message","https://cloudburststudio.com/about",
+("CT-0246","Cloudburst Studio","Zack Steven","linkedin_message","https://www.linkedin.com/in/zacksteven",
  "Cloudburst's people+agents delivery",
  "Hi Zack,\n\nYour people-plus-agents delivery model for custom software is a realistic take on AI-assisted dev shops. My relevant experience is full-stack development and AI-assisted workflows — I'd be a good test case for the model.\n\n"+ASK+" Would Cloudburst Studio consider a student engineer this summer?"),
-("CT-0265","Yunque Dev Studio","Kevin E. Sánchez","linkedin_message","https://yunquedevstudio.com/en/about",
+("CT-0265","Yunque Dev Studio","Kevin E. Sánchez","linkedin_message","https://www.linkedin.com/in/kevin-e-sanchez",
  "Yunque's reliability-first software",
  "Hi Kevin,\n\nYour Signal Corps discipline applied to business software — reliability as a feature, AI assists but people decide — is the engineering culture I want. My relevant experience is backend systems and AI automation.\n\n"+ASK+" Would Yunque Dev Studio consider a student engineer this summer?"),
-("CT-0267","Evergrow","Soumya Swaraj","linkedin_message","https://soumyaswaraj.com/",
+("CT-0267","Evergrow","Soumya Swaraj","linkedin_message","https://in.linkedin.com/in/isoumyaswaraj",
  "Evergrow's agentic content OS",
  "Hi Soumya,\n\nYour agentic workflows for AI-search content on AWS, from a JPMorgan-scale engineering background, is exactly the profile-to-work match I admire. My relevant experience is LLM agents, RAG, and AWS-native systems.\n\n"+ASK+" Would Evergrow consider a student engineer this summer?"),
-("CT-0268","4Loop Studio","Robert Barrueco","linkedin_message","https://4loop.studio/",
+("CT-0268","4Loop Studio","Robert Barrueco","linkedin_message","https://www.linkedin.com/in/robertbarrueco",
  "4Loop's production agent systems",
  "Hi Robert,\n\nYour five agent systems in production since 2023 for a 150-location business is real operational AI. My relevant experience is agent backends, LLM integration, and observability.\n\n"+ASK+" Would 4Loop Studio consider a student engineer this summer?"),
 ("CT-0280","Fullspec Studio","Brandon Johnson","linkedin_message","https://linkedin.com/in/brandonbjohnson",
@@ -1315,7 +1315,7 @@ B5 = [
 ("CT-0291","AGE AI","Luke Ijebor","linkedin_message","https://linkedin.com/in/lukeijebor",
  "AGE AI's agentic systems practice",
  "Hi Luke,\n\nYour founding-partner work on agentic systems and semantic technologies for complex organizations is deep applied AI. My relevant experience is agent backends, knowledge systems, and workflow automation.\n\n"+ASK+" Would AGE AI consider a student engineer this summer?"),
-("CT-0293","CodeByFlo","Sebastian Flores","linkedin_message","http://www.codebyflo.com/",
+("CT-0293","CodeByFlo","Sebastian Flores","linkedin_message","https://www.linkedin.com/in/sebastian-flores-996a075b",
  "CodeByFlo's engineering + AI integrations",
  "Hi Sebastian,\n\nYour engineering practice across automotive analytics, edtech, and AI integrations — plus the teaching side — is a well-rounded background. My relevant experience is full-stack development and LLM integrations.\n\n"+ASK+" Would CodeByFlo consider a student engineer this summer?"),
 ("CT-0294","Harpreet Singh","Harpreet Singh","linkedin_message","https://linkedin.com/in/harpreet-singh-74884b166",
@@ -1336,32 +1336,48 @@ No worries either way. Thanks for your time."""
 FIELDS = ["email_id","contact_id","company_id","company_name","person_name","to_email_or_channel",
           "subject_line","complete_email","personalization_source_url","company_hook",
           "project_connection","opportunity_type","recommended_send_date","follow_up_date",
-          "follow_up_template","status","notes"]
+          "follow_up_template","status","notes","email_quality_status",
+          "send_readiness","review_notes"]
 
 def main():
     # company_id lookup from companies.csv
     comp = {}
     import os
     here = os.path.dirname(os.path.abspath(__file__))
+    out = os.path.join(here,"outreach_emails.csv")
+    try:
+        with open(out, newline="", encoding="utf-8") as f:
+            previous = {}
+            for r in csv.DictReader(f):
+                previous.setdefault(r["contact_id"], r)
+    except FileNotFoundError:
+        previous = {}
+    with open(os.path.join(here, "email_rewrites.csv"), newline="", encoding="utf-8") as f:
+        rewrites = {r["contact_id"]: r for r in csv.DictReader(f)}
     with open(os.path.join(here,"companies.csv"), newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             comp[r["company_name"].lower()] = r
     # contact_id -> company_name map from contacts.csv
-    cname = {}
+    contacts = {}
     with open(os.path.join(here,"contacts.csv"), newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
-            cname[r["contact_id"]] = r["company_name"]
+            contacts[r["contact_id"]] = r
 
-    from datetime import date, timedelta
-    today = date.today()
+    next_id = max((int(r["email_id"].split("-")[1]) for r in previous.values()), default=0) + 1
     rows = []
-    for i, m in enumerate(E, 1):
-        company = cname.get(m["contact_id"], m["company_name"])
+    seen_contacts = set()
+    for m in E:
+        if m["contact_id"] in seen_contacts:
+            continue
+        seen_contacts.add(m["contact_id"])
+        contact = contacts.get(m["contact_id"], {})
+        company = contact.get("company_name", m["company_name"])
         crow = comp.get(company.lower(), {})
+        old = previous.get(m["contact_id"])
         rows.append({
-            "email_id": f"EM-{i:04d}",
+            "email_id": old["email_id"] if old else f"EM-{next_id:04d}",
             "contact_id": m["contact_id"],
-            "company_id": crow.get("company_id",""),
+            "company_id": contact.get("company_id") or crow.get("company_id",""),
             "company_name": company,
             "person_name": m["person_name"],
             "to_email_or_channel": m["to"],
@@ -1371,13 +1387,40 @@ def main():
             "company_hook": crow.get("company_description","")[:160],
             "project_connection": crow.get("relevant_project",""),
             "opportunity_type": m["opportunity_type"],
-            "recommended_send_date": today.isoformat(),
-            "follow_up_date": (today + timedelta(days=7)).isoformat(),
+            "recommended_send_date": "",
+            "follow_up_date": "",
             "follow_up_template": FOLLOWUP,
             "status": "not_sent",
             "notes": "linkedin_message channel: paste into LinkedIn DM, not email" if m["channel"]=="linkedin_message" else ("x_dm channel: public post or DM on X" if m["channel"]=="x_dm" else ""),
+            "email_quality_status": "needs_review",
+            "send_readiness": "needs_review",
+            "review_notes": "",
         })
-    out = os.path.join(here,"outreach_emails.csv")
+        if not old:
+            next_id += 1
+        if old:
+            rows[-1]["status"] = old["status"]
+            if old["status"] != "not_sent":
+                rows[-1]["subject_line"] = old["subject_line"]
+                rows[-1]["complete_email"] = old["complete_email"]
+                rows[-1]["recommended_send_date"] = old["recommended_send_date"]
+                rows[-1]["follow_up_date"] = old["follow_up_date"]
+                rows[-1]["notes"] = old["notes"]
+                rows[-1]["email_quality_status"] = old.get("email_quality_status", "needs_review")
+                rows[-1]["send_readiness"] = old.get("send_readiness", "needs_review")
+                rows[-1]["review_notes"] = old.get("review_notes", "")
+        rewrite = rewrites.get(m["contact_id"])
+        if rewrite and rows[-1]["status"] == "not_sent":
+            rows[-1].update({k: rewrite[k] for k in ("subject_line", "complete_email", "personalization_source_url")})
+            if rewrite.get("recipient"):
+                rows[-1]["to_email_or_channel"] = rewrite["recipient"]
+                if rewrite.get("outreach_channel") == "linkedin_message":
+                    rows[-1]["notes"] = "linkedin_message channel: paste into LinkedIn DM, not email"
+                elif rewrite.get("outreach_channel") == "email":
+                    rows[-1]["notes"] = ""
+            rows[-1]["email_quality_status"] = "copy_reviewed"
+            rows[-1]["send_readiness"] = rewrite.get("send_readiness", "needs_review")
+            rows[-1]["review_notes"] = rewrite.get("review_notes", "")
     with open(out,"w",newline="",encoding="utf-8") as f:
         w=csv.DictWriter(f,fieldnames=FIELDS)
         w.writeheader(); w.writerows(rows)

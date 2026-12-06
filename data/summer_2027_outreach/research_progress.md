@@ -1,6 +1,58 @@
 # Summer 2027 Outreach Engine — Research Progress
 
-Last updated: 2026-12-02
+Last updated: 2026-12-05
+
+## Batch 6 (2026-12-05): official Summer 2027 postings
+
+Six employer-hosted postings were found for Amplify, Replit, Niantic Spatial,
+Circleback, Grow Therapy, and Superhuman. Their exact application URLs and
+source records are in `verified_opportunities.csv` and `verified_sources.csv`
+(SRC-015–020). The rows are merged into `opportunities.csv` and retained when
+`build_seed.py` runs. Replit, Niantic Spatial, Grow Therapy, and Superhuman had
+older tracker rows marked closed; these new rows record the distinct official
+postings without changing the authoritative tracker application history.
+
+**Verification limit:** the official posting text was accessible through web
+search, but the Ashby pages could not be opened directly from this environment.
+`hiring_status=official_posting_live_status_unconfirmed` and
+`opportunity_category=A_official_summer2027_recheck` mean the live apply button
+must be checked before treating a role as open. No deadline was inferred.
+Circleback already has a researched contact and draft; the other five need
+recipient research and role-specific follow-up drafts.
+
+The 6,200 tracker-derived rows remain leads, not newly verified openings.
+Their `last_verified` field is set by seed generation and should not be read as
+proof that the employer page was checked on that date. A future pass should
+repair this provenance before promoting them to verified opportunities.
+The same batch repaired 62 opportunity-to-company references that had become
+stale after company-name deduplication; `merge_research.py` now reapplies the
+final company IDs on regeneration.
+
+## Outreach readiness (2026-12-05)
+
+`FIRST_WAVE.md` identifies four individual first contacts: CTGT, Pure,
+Quadrillion, and Corello. CTGT, Pure, and Quadrillion have public Summer 2027
+internship listings; Corello is explicitly speculative. Circleback is held
+until Kevin Jacyna's professional address is reverified. The 73 legacy text
+files in `emails ready to send/` are drafts, not a blanket approved queue.
+`merge_research.py` and `gen_emails.py` now retain sent status and dates on
+regeneration; `test_regeneration.py` checks that behavior.
+The contact/draft audit also repaired two unmatched contact company IDs and
+71 draft company IDs and removed three duplicate drafts. Current company, contact, opportunity, email, and source
+IDs are unique and their cross-file references validate.
+
+## Email rewrite quality pass (2026-12-05)
+
+All 234 unique-contact drafts have individually written subjects and complete
+messages in `email_rewrites.csv`, applied to `outreach_emails.csv`. Each includes
+a role-appropriate ask and a project connection; automated checks found unique
+bodies, 100–138 word messages, complete signatures, and no em dashes. All 234
+are marked `copy_reviewed`; none are sent. This is a copy-quality designation,
+not proof that a recipient still works there, an address is deliverable, or a
+job is open. Most legacy company and contact claims were inherited from earlier
+research and need a fresh check before sending. CodeByFlo has no reliable
+company-specific source URL in the rewrite file and needs particular review.
+The Patronus draft was updated to reflect its retired evaluation platform.
 
 This file exists so a future session can continue the research without
 restarting. Read this first, then the CSVs.
@@ -12,12 +64,12 @@ restarting. Read this first, then the CSVs.
 | `candidate_profile.md` | — | Verified profile from the Dec 2, 2026 full CV |
 | `project_industry_mapping.md` | — | Project → industry/employer mapping |
 | `outreach_template.md` | — | Voice, structure, and rules for outreach |
-| `companies.csv` | 1,568 | 1,445 tracker-derived (deduped) + ~123 hand-researched |
-| `contacts.csv` | 108 | All contacts have a verified public LinkedIn URL or published email |
-| `opportunities.csv` | 6,200 | 5,018 SWE tracker + 1,182 international tracker rows |
-| `outreach_emails.csv` | 90 | 8 formal-internship + 82 speculative; all `not_sent` |
-| `outreach_tracker.csv` | 108 | One row per contact, all `not_contacted` |
-| `research_sources.csv` | 12 | SRC-001..012 with URLs, dates, quality |
+| `companies.csv` | 1,733 | Tracker-derived and researched companies, deduplicated |
+| `contacts.csv` | 294 | Public professional channels and contact research |
+| `opportunities.csv` | 6,203 | Tracker leads plus six newly researched official postings, with three URL overlaps replaced |
+| `outreach_emails.csv` | 234 | Unique-contact drafts; currently all `not_sent` |
+| `outreach_tracker.csv` | 294 | One row per contact, currently all `not_contacted` |
+| `research_sources.csv` | 20 | SRC-001..020 with URLs, dates, quality |
 | `companies_base.csv`, `company_research.csv`, `contacts_research.csv` | — | Intermediate inputs to `merge_research.py` |
 | `build_seed.py` | — | Regenerates opportunities/companies_base from the two trackers |
 | `gen_company_research.py` | — | Source of truth for hand-researched company rows → `company_research.csv` |
@@ -130,8 +182,9 @@ fill; tracker fields (listing counts, priorities) are preserved.
    internship employers on the CV (MegaSVS, HDF Group, QuantHQ,
    Llama Naturals, OnCARE, ConvAI collaborators' companies), campus
    recruiting contacts at UIUC career center.
-8. **Verify before sending:** every `not_sent` email; Circleback email is
-   `publicly_listed_unconfirmed`; LiteLLM email `krrish@berri.ai` is
+8. **Verify before sending:** use `send_readiness`; Circleback email is
+   `publicly_listed_unconfirmed`, so its draft targets LinkedIn after an
+   official application. LiteLLM email `krrish@berri.ai` is
    published on the YC page; Anand Kannappan's personal site publishes a
    gmail — decide whether to use it or LinkedIn only.
 9. **Re-verify statuses:** OpenRouter (Stripe merger), Anysphere
@@ -163,3 +216,22 @@ fill; tracker fields (listing counts, priorities) are preserved.
 - Focus: boutique AI consultancies, n8n/automation agencies, product studios, fractional CTOs
 - Email-first: 47 new verified/published email contacts; 71 new drafts (237 total); 73 email-channel files
 - Notable published-email contacts: Frederic Bauerfeind, Aviz Maeir, Mika Weissenberger, Kevin Gilbert, Steve Messina, Mihai Tugui, Kedar Gaikwad, Don Fournier, Akhil Chandna
+
+## Send-readiness review (2026-12-05)
+
+- Reviewed all 234 rewritten drafts for complete greeting, signature, specific
+  Summer 2027 ask, duplicate text, and channel. Corrected company and recipient
+  claims where current sources contradicted earlier research, including Origin,
+  Two Dot AI, Xerad, Arcken, AutoRunX, and BroutonLab.
+- Send filter: 34 `ready_email`, 166 `ready_linkedin`, 8 `apply_first`, 17
+  `verify_address`, 7 `verify_profile`, 1 `hold_current_role`, and 1
+  `do_not_send`. These are message readiness judgments, not proof of an open
+  internship or a guarantee of deliverability. All outreach remains unsent.
+- `Workflow Alpha` is `do_not_send` because its site explicitly says it does
+  not use junior engineers. GoodAil is held pending confirmation of Benjamin
+  Goodall's current role. Circleback uses a LinkedIn draft while its old email
+  address remains unconfirmed.
+- Profile review artifacts are `linkedin_lookup_2026-12-05.csv`,
+  `linkedin_web_review_2026-12-05.csv`, and
+  `linkedin_alternative_review_2026-12-05.csv`. They support profile discovery;
+  recheck current employment when sending.

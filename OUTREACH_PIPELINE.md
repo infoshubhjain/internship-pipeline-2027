@@ -1,5 +1,11 @@
 # Summer 2027 internship pipeline
 
+**Start cold outreach here:**
+[`data/summer_2027_outreach/FIRST_WAVE.md`](data/summer_2027_outreach/FIRST_WAVE.md)
+is the current reviewed sequence. The older `send_ready_contacts.csv` and
+`emails ready to send/` files are draft archives; their opportunity and contact
+claims still need a current check before use.
+
 One row per live role in `leads.csv`. Keep contact research in `contacts.csv` and drafts in `outreach/`. Never guess an email address or mark a role as sponsorship-friendly unless its employer says so. A blank sponsorship field means unverified, not approved.
 
 ## Workflow

@@ -13,14 +13,14 @@ Outputs:
   research_sources.csv - all sources
   outreach_tracker.csv - one row per contact, initialized not_contacted
 """
-import csv, os, re
+import csv, os, re, unicodedata
 from datetime import date
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 TODAY = date.today().isoformat()
 
 def norm(name):
-    n = re.sub(r"[^a-z0-9]", "", name.lower())
+    n = re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", name.lower()).encode("ascii", "ignore").decode())
     return n
 
 def load(name):
@@ -128,7 +128,8 @@ def main():
     for c in merged:
         comp_lookup[norm(c["company_name"])] = c["company_id"]
     # extra aliases for contact->company matching
-    comp_alias = {"litellmberriai": "litellm", "anyspherecursor": "cursor", "cometopik": "comet"}
+    comp_alias = {"litellmberriai": "litellm", "anyspherecursor": "cursor", "cometopik": "comet",
+                  "harpreetsingh": "harpreetsinghautomation"}
     out_contacts = []
     for ct in contacts:
         key = norm(ct["company_name"])
@@ -140,6 +141,7 @@ def main():
         out_contacts.append(ct)
 
     # outreach tracker from contacts
+    previous_tracker = {r["contact_id"]: r for r in load("outreach_tracker.csv")}
     tracker_rows = []
     for ct in out_contacts:
         tracker_rows.append({
@@ -152,6 +154,9 @@ def main():
             "response_received": "", "response_summary": "", "next_action": "",
             "referral_status": "", "interview_status": "", "notes": "",
         })
+        if ct["contact_id"] in previous_tracker:
+            tracker_rows[-1].update({k: v for k, v in previous_tracker[ct["contact_id"]].items()
+                                     if k not in ("company_id", "company_name", "person_name", "contact_method")})
 
     comp_fields = ["company_id","company_name","website","industry","sub_industry",
         "company_description","headquarters","other_locations","founded_year",
@@ -189,9 +194,15 @@ def main():
         ("SRC-011","LinkedIn/YC/news batch-2 contact verification","linkedin.com; ycombinator.com; company blogs","company","web","Multifactor, Nori, Sava, Helonic, LangChain, Poolside, Magic, Augment/Harness, Tessl, Fireworks, Baseten, DeepInfra, Comet, Maxim/Bifrost, HoneyHive/Elastic, Future AGI, LangWatch, Openlayer, Martian, Unify, Promptfoo/OpenAI, Traceloop/ServiceNow","2026","","Founder names, LinkedIn URLs, funding, acquisition statuses","high",TODAY,"Acquisitions found: Augment->Harness, Traceloop->ServiceNow, Promptfoo->OpenAI, HoneyHive->Elastic; renames: Articulate->Helonic, Maxim->Bifrost; departures: Athina founders->Gooseworks, Beyang Liu->Amp, Igor Ostrovsky->Harness"),
         ("SRC-012","LinkedIn/company-site batch-3 niche verification","linkedin.com; company sites","company","web","Greptile, Graphite, Qodo, Zed, Temporal, Inngest, LiveKit, Supabase, Turso, Neon, Convex, Upstash, PlanetScale, Snyk, Drata, Socket, Apollo, Attio, Gong, Navan, Cline, Freeplay, Vals AI, TrueFoundry, Restate, Fivetran/dbt, Hightouch","2026","","Founder names, LinkedIn URLs, funding, M&A statuses","high",TODAY,"Acquisitions found: Graphite->Cursor->SpaceXAI, Turso->Supabase, Neon->Databricks ($1B), Wiz->Google ($32B), dbt Labs->Fivetran, Airtable->Bending Spoons; closures: Freeplay Apr 2026; CEO changes: Apollo (Matt Curl), Snyk (interim)"),
     ]
-    src_rows = src_seed + [dict(zip(src_fields, s)) for s in new_sources]
+    src_rows = src_seed + [dict(zip(src_fields, s)) for s in new_sources] + load("research_sources_extra.csv")
 
     write("companies.csv", merged, comp_fields)
+    # Base company IDs can disappear when spelling variants are deduplicated.
+    opportunities = load("opportunities.csv")
+    opportunity_fields = list(opportunities[0]) if opportunities else []
+    for opportunity in opportunities:
+        opportunity["company_id"] = comp_lookup.get(norm(opportunity["company_name"]), opportunity["company_id"])
+    write("opportunities.csv", opportunities, opportunity_fields)
     write("contacts.csv", out_contacts, contact_fields)
     write("research_sources.csv", src_rows, src_fields)
     write("outreach_tracker.csv", tracker_rows, tracker_fields)
