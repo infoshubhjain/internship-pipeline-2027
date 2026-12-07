@@ -643,7 +643,7 @@ Martian's router plus the interpretability lab is a rare combination: you optimi
 I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Martian consider a student engineer this summer?""",
   "https://withmartian.com")
 
-e("CT-0084","Unify","Daniel Lenton","linkedin_message","https://linkedin.com/in/daniellenton",
+e("CT-0084","Unify","Daniel Lenton","email","daniel.lenton@unify.ai",
   "Continual learning for agents and eval-driven iteration",
   """Hi Daniel,
 
@@ -671,15 +671,6 @@ Sava's pitch that trust administration runs on paper, phone calls, and PDFs an e
 I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Sava consider a student engineer this summer?""",
   "https://www.linkedin.com/posts/nimit_sava-trust-company-launch-activity-7521223559021498369-nUqz")
 
-e("CT-0084","Unify","Daniel Lenton","email","hello@unify.ai",
-  "Continual learning for agents and eval-driven iteration",
-  """Hi Daniel,
-
-Unify's pivot to continual learning, where every user interaction trains the model driving the agent, is a compelling flywheel. The hard part is knowing whether each update actually helped, which is the eval problem I worked on in GroundWorks at UIUC: perturbation-based agent evaluation, 1,040 paired evaluations across five agents, ~47% failure on perturbed scenarios, ICLR 2027 submission (fourth author).
-
-I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internships. Would Unify consider a student engineer this summer?""",
-  "https://www.ycombinator.com/companies/unify")
-
 e("CT-0102","Vals AI","Rayan Krishnan","email","contact@vals.ai",
   "Independent benchmarks and GroundWorks methodology",
   """Hi Rayan,
@@ -690,7 +681,7 @@ I'm a UIUC CS student (Class of 2028) exploring Summer 2027 engineering internsh
   "https://www.vals.ai/")
 
 # ============ BATCH 3: devtools / agent infra / data / product / security ============
-e("CT-0086","Greptile","Daksh Gupta","linkedin_message","https://linkedin.com/in/dakshg",
+e("CT-0086","Greptile","Daksh Gupta","email","daksh@greptile.com",
   "Codebase context and Mnemostack's retrieval layer",
   """Hi Daksh,
 
@@ -1332,6 +1323,2758 @@ FOLLOWUP = """Hi {first_name},
 Following up on my note about {hook}. I know things get busy, so I'll keep this short. I'm still very interested in {company}'s Summer 2027 engineering opportunities, and happy to share more about my work (GroundWorks agent evals, Meter LLM proxy, Mnemostack code retrieval) if useful.
 
 No worries either way. Thanks for your time."""
+
+
+# Batch 7: recent YC AI and developer-infrastructure companies (2026-12-06).
+e("CT-0295","Lemma","Jerry Zhang","email","jerry@uselemma.ai",
+  "Trace audits and the GroundWorks failure data",
+  """Hi Jerry,
+
+Lemma's loop, auditing each trace against the agent's instructions, clustering recurring failures into issues, then creating an online eval after a fix, is the part of agent observability I care about. In GroundWorks at UIUC I worked on perturbation-based evaluations: 30 operators that rewrite requirements and tool outcomes mid-task, 1,040 paired runs across five agents, and roughly 47% average failure on the perturbed versions. The result that stuck with me was that agents usually reported success anyway, which is exactly the gap a trace audit has to catch.
+
+I'm a CS sophomore at UIUC (May 2028) looking for a Summer 2027 engineering internship. I also built Meter, a FastAPI proxy for LLM cost control, and Mnemostack, a code-retrieval service exposed as MCP tools. Would Lemma consider an intern on the engineering team this summer?""",
+  "https://www.uselemma.ai/")
+
+e("CT-0296","Lemma","Cole Gawin","linkedin_message","https://www.linkedin.com/in/colegawin",
+  "Silent agent failures and the Lemma audit loop",
+  """Hi Cole,
+
+The example on Lemma's site, where an agent invents placeholder customer IDs and still returns success, is a good illustration of why trace-level auditing beats pass/fail tests. My closest work is GroundWorks at UIUC, where we ran 1,040 paired agent evaluations under 30 perturbation operators and found about 47% average failure, often with the agent reporting success. I also built Mnemostack, a code-retrieval system exposed as eight MCP tools, so I have spent time on both the failure and the retrieval side of agents.
+
+I'm a UIUC CS sophomore (May 2028) interested in a Summer 2027 engineering internship. With a team of two, I imagine interns get real ownership. Would you be open to a short conversation about what Lemma needs this summer?""",
+  "https://www.uselemma.ai/")
+
+e("CT-0297","Promptless","Prithvi Ramakrishnan","email","prithvi@gopromptless.ai",
+  "Session traces into better agent instructions",
+  """Hi Prithvi,
+
+Promptless for agent instructions is the idea I keep coming back to: every session trace should leave the whole fleet a little smarter. In GroundWorks at UIUC we ran 1,040 paired evaluations on five agents under 30 perturbation operators that change requirements and tool outcomes mid-task, and about 47% of perturbed runs failed even though the agents reported success. Those failures cluster into repeatable patterns, which is the raw material an instruction-updating system needs.
+
+I'm a CS sophomore at UIUC (May 2028) applying for Summer 2027 engineering internships. I built Meter, a FastAPI LLM cost-governance proxy with a reservation ledger, and Mnemostack, a code-retrieval service with eight MCP tools. Would Promptless consider a student engineer this summer?""",
+  "https://promptless.ai/")
+
+e("CT-0298","Promptless","Frances Liu","linkedin_message","https://linkedin.com/in/frances-liu-1a426057",
+  "Promptless triggers and the integration surface",
+  """Hi Frances,
+
+Promptless being triggerable from a new PR, a support ticket, or a Slack tag is a smart way to meet teams where work already happens. I have built in that direction: Meter is a FastAPI LLM cost-governance proxy with reservation accounting, streaming SSE parsing, and a circuit breaker, and Mnemostack exposes code retrieval as eight MCP tools so an agent can call it mid-task. Both taught me how much product quality depends on where the integration point sits.
+
+I'm a UIUC CS sophomore (May 2028) looking for a Summer 2027 engineering internship. Would you be open to a short conversation about the engineering work at Promptless this summer?""",
+  "https://promptless.ai/jobs")
+
+e("CT-0299","Mirrors","Aryan Singhal","linkedin_message","https://www.linkedin.com/in/aisinghal",
+  "Runtime rules and our 1,040 perturbation evals",
+  """Hi Aryan,
+
+Mirrors' framing, that a rule can be written but you cannot control whether the agent sees it when it matters, matches what I saw in evaluation work. At UIUC's GroundWorks I helped run 1,040 paired agent evaluations under 30 perturbation operators, and about 47% failed after plausible mid-task changes, usually while reporting success. That pushed me toward retrieval and context delivery: I built Mnemostack, which parses a repo with tree-sitter and serves hybrid search through eight MCP tools.
+
+I'm a CS sophomore at UIUC (May 2028) interested in a Summer 2027 engineering internship. Mirrors is early, so I would expect broad ownership. Would you be open to a short conversation?""",
+  "https://www.runmirrors.com/")
+
+e("CT-0300","Mirrors","Aditya Gupta","linkedin_message","https://www.linkedin.com/in/aditya-gupta-6a771a231/",
+  "Held-out comparisons and no-lookahead measurement",
+  """Hi Aditya,
+
+The held-out comparison in Mirrors is the part I find most convincing: a rule is only worth shipping if outcomes move on conversations it was not tuned on. I worked on that measurement problem in GroundWorks at UIUC, running 1,040 paired evaluations across five agents with 30 perturbation operators. I also built Alpha Engine, a deterministic research engine with 22 analyzers and no-lookahead backtesting across 25+ data sources, which is where I learned to keep future information out of a measurement loop.
+
+I'm a UIUC CS sophomore (May 2028) looking for a Summer 2027 engineering internship. Would you be open to a short conversation about what the Mirrors team needs this summer?""",
+  "https://www.runmirrors.com/")
+
+e("CT-0301","Autosana","Yuvan Sundrani","email","founders@autosana.ai",
+  "Sentence-level test flows and mobile brittleness",
+  """Hi Yuvan,
+
+Autosana's pitch, that a flow written in a sentence runs on every PR with the coding agent executing it locally through the CLI or MCP, solves a real maintenance problem. I have built on both sides of that: ScrollEat is a React Native and Expo app with a FastAPI and PostgreSQL backend, so I know how brittle mobile test scripts get, and Mnemostack exposes repository tools over MCP so agents can act on code rather than guess.
+
+I'm a CS sophomore at UIUC (May 2028) applying for Summer 2027 engineering internships. Would Autosana consider a student engineer this summer?""",
+  "https://autosana.ai")
+
+e("CT-0302","Autosana","Jason Steinberg","linkedin_message","https://www.linkedin.com/in/jason-steinberg-6018261b6/",
+  "One test layer across five app surfaces",
+  """Hi Jason,
+
+One testing layer across iOS, Android, web, extensions, and App Clips is the right abstraction, because the hard part is not recording a flow, it is keeping it valid as the app changes. I have shipped mobile and web surfaces: ScrollEat on React Native and Expo with a FastAPI and PostgreSQL backend, and RecallRush on Next.js, TypeScript, and Supabase, where I also coordinated five student developers. Keeping shared test flows valid across those platforms is the work I would want to do.
+
+I'm a UIUC CS sophomore (May 2028) interested in a Summer 2027 engineering internship. Would you be open to a short conversation about Autosana's engineering work?""",
+  "https://autosana.ai")
+
+e("CT-0303","Hyperspell","Conor Brennan-Burke","linkedin_message","https://www.linkedin.com/in/conorbrennanburke/",
+  "Company context as an agent-readable filesystem",
+  """Hi Conor,
+
+Hyperspell surfacing company context as a filesystem any agent can read is a clean interface choice, and the permission-aware part is what makes it usable in practice. I built something smaller in the same direction: Mnemostack parses a codebase with tree-sitter and serves hybrid retrieval, FAISS HNSW plus BM25 with call-graph expansion, through eight MCP tools and 150+ tests. The lesson was that retrieval quality depends more on structure than on the embedding model.
+
+I'm a UIUC CS sophomore (May 2028) looking for a Summer 2027 engineering internship. Would you be open to a short conversation about what Hyperspell needs this summer?""",
+  "https://hyperspell.com/")
+
+e("CT-0304","Hyperspell","Manu Ebert","linkedin_message","https://linkedin.com/in/maebert",
+  "Continuous context and retrieval quality",
+  """Hi Manu,
+
+Hyperspell's continuous learning idea, where relevant answers reinforce the context of future queries, is the difference between a search index and something that behaves like memory. My closest build is Mnemostack: tree-sitter parsing, FAISS HNSW and BM25 fusion, call-graph BFS for retrieval, exposed as eight MCP tools with 150+ tests. Getting recall right without drifting into noise was most of the work, and that tradeoff is the one your product has to manage at company scale.
+
+I'm a UIUC CS sophomore (May 2028) interested in a Summer 2027 engineering internship. Would you be open to a short conversation about the engineering work at Hyperspell?""",
+  "https://hyperspell.com/")
+
+e("CT-0305","traceroot","Xinwei He","linkedin_message","https://www.linkedin.com/in/xinwei-he-586512134/",
+  "Trace to detector to verified patch",
+  """Hi Xinwei,
+
+traceroot closing the loop from trace to detector to a coding agent that reproduces the failure in a sandbox and verifies a patch against evals is the version of agent observability that actually changes behavior. In GroundWorks at UIUC I worked on the failure side: 30 perturbation operators, 1,040 paired evaluations across five agents, about 47% failure after mid-task changes. I also built Meter, a FastAPI LLM proxy with per-run token and cost accounting, which is the kind of data your traces surface.
+
+I'm a CS sophomore at UIUC (May 2028) looking for a Summer 2027 engineering internship. Would you be open to a short conversation about contributing this summer?""",
+  "https://traceroot.ai/")
+
+e("CT-0306","Dedalus Labs","Cathy Di","linkedin_message","https://www.linkedin.com/in/cathydi",
+  "50ms agent VMs and service-layer correctness",
+  """Hi Cathy,
+
+Dedalus Machines booting a full Linux VM in 50ms with persistent storage and VM-level isolation is a systems problem I would enjoy. My relevant work is heavier on the service layer: Meter is a FastAPI LLM cost-governance proxy with reservation and ledger accounting, SSE parsing, a circuit breaker, and Docker plus GitHub Actions deployment. Alpha Engine is a deterministic research engine with CLI, HTTP, and MCP interfaces and 1,009 tests. I like infrastructure where correctness and latency are both visible.
+
+I'm a UIUC CS sophomore (May 2028) applying for Summer 2027 engineering internships. Would Dedalus consider a student engineer this summer?""",
+  "https://www.dedaluslabs.ai/")
+
+e("CT-0307","Dedalus Labs","Windsor Nguyen","linkedin_message","https://linkedin.com/in/windsornguyen",
+  "Snapshot, restore, and explicit failure states",
+  """Hi Windsor,
+
+Scale to zero with free sleep and instant wake sounds simple until you own the snapshot and restore path. I have not built a hypervisor, but I have built systems where state transitions had to be exact: Meter, a FastAPI LLM cost-governance proxy with reservation and ledger accounting, and Alpha Engine, a deterministic research engine with no-lookahead backtesting and 1,009 tests. Both were exercises in making failure states explicit rather than hoping they do not happen.
+
+I'm a UIUC CS sophomore (May 2028) interested in a Summer 2027 engineering internship. Would you be open to a short conversation about what Dedalus needs this summer?""",
+  "https://www.dedaluslabs.ai/")
+
+e("CT-0308","Ambral","Sam Brickman","linkedin_message","https://www.linkedin.com/in/sam-brickman-086341136/",
+  "Production traces into evals and model choice",
+  """Hi Sam,
+
+Ambral turning production traffic into evals and then using them to decide when a cheaper model clears the quality bar is the cost problem I have been working on from the other side. I built Meter, a FastAPI LLM cost-governance proxy with reservation and ledger accounting, streaming SSE handling, a circuit breaker, and per-run cost tracking. Ambral's version is harder, because quality rather than just budget decides the routing.
+
+I'm a CS sophomore at UIUC (May 2028) looking for a Summer 2027 engineering internship. Would you be open to a short conversation about the engineering work at Ambral this summer?""",
+  "https://www.ambral.com/")
+
+e("CT-0309","Ambral","Jack Stettner","linkedin_message","https://www.linkedin.com/in/jackstettner/",
+  "An OpenAI-compatible endpoint is harder than it looks",
+  """Hi Jack,
+
+Ambral's integration story, change the base URL and keep everything else, is the right constraint for adoption, and capturing every call, tool invocation, and outcome as a trace is what makes the evals possible later. I built Meter as an OpenAI-compatible FastAPI proxy, so I know the work behind that promise: reservation and ledger accounting, SSE streaming, timeouts, and a circuit breaker. I also ran 1,040 paired agent evaluations in GroundWorks at UIUC.
+
+I'm a UIUC CS sophomore (May 2028) interested in a Summer 2027 engineering internship. Would you be open to a short conversation about Ambral this summer?""",
+  "https://www.ambral.com/")
+
+e("CT-0310","Attune","Xin Ding","email","team@attunehq.com",
+  "API budget enforcement and the Meter proxy",
+  """Hi Xin,
+
+Tidegate enforcing a budget on every API call is almost exactly the problem I built Meter for: a FastAPI LLM cost-governance proxy with reservation and ledger accounting, per-run token and cost tracking, streaming SSE parsing, and a circuit breaker for upstream failures. Mine was scoped to model calls inside one product. Tidegate has to do it across whatever a customer's stack calls, which is a harder audit and enforcement problem. A budget check that can be bypassed is worse than none, and that is the constraint I would want to work on.
+
+I'm a CS sophomore at UIUC (May 2028) applying for Summer 2027 engineering internships. Would Attune consider a student engineer this summer, on Tidegate or elsewhere?""",
+  "https://attunehq.com")
+
+
+
+# Batch 8: harvested company emails (2026-12-06). needs_review.
+e("CT-0311","1stCollab","1stCollab team","email","hello@1stcollab.com",
+  "ScrollEat and RecallRush at 1stCollab",
+  """Hi 1stCollab team,
+
+I have been looking at 1stCollab: Performance-Optimized Influencer Marketing at Scale. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.1stcollab.com/")
+
+e("CT-0312","Adapted","Adapted team","email","hello@adapted.app",
+  "ScrollEat and RecallRush at Adapted",
+  """Hi Adapted team,
+
+Your team at Adapted is working on this: AI physical therapy for athletes. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://adapted.app/")
+
+e("CT-0313","Adri AI","Adri AI team","email","founders@getadri.ai",
+  "ScrollEat and RecallRush at Adri AI",
+  """Hi Adri AI team,
+
+Adri AI keeps coming up for me: Your AI Partner for SAP Development. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.getadri.ai/")
+
+e("CT-0314","Alai","Alai team","email","founders@getalai.com",
+  "ScrollEat and RecallRush at Alai",
+  """Hi Alai team,
+
+The problem Alai is taking on is this: Create high quality presentations quickly using AI. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://getalai.com/")
+
+e("CT-0315","Andy AI","Andy AI team","email","hello@with-andy.com",
+  "Mnemostack code retrieval at Andy AI",
+  """Hi Andy AI team,
+
+I have been looking at Andy AI: Faster clinical documentation for home health nurses. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://with-andy.com/")
+
+e("CT-0316","Arcimus","Hussein Syed","email","hussein@arcimus.com",
+  "ScrollEat and RecallRush at Arcimus",
+  """Hi Hussein,
+
+Your team at Arcimus is working on this: A stream of engineering candidates who ship. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.arcimus.com/")
+
+e("CT-0317","Artie","Artie team","email","hi@artie.com",
+  "Meter LLM gateway at Artie",
+  """Hi Artie team,
+
+Artie keeps coming up for me: Software that streams data from databases to warehouses in real-time. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.artie.com/")
+
+e("CT-0318","Artisan","Artisan team","email","hello@artisan.co",
+  "Alpha Engine at Artisan",
+  """Hi Artisan team,
+
+The problem Artisan is taking on is this: AI employees that take on real work, starting with sales. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.artisan.co/contact-us")
+
+e("CT-0319","Attunement","Attunement team","email","partners@attunement.ai",
+  "Mnemostack code retrieval at Attunement",
+  """Hi Attunement team,
+
+I have been looking at Attunement: Attunement turns fragmented behavioral health records into structured…. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://attunementclinical.com")
+
+e("CT-0320","Automorphic","Automorphic team","email","founders@automorphic.ai",
+  "Mnemostack code retrieval at Automorphic",
+  """Hi Automorphic team,
+
+Your team at Automorphic is working on this: Infuse knowledge into language models with just 10 samples. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://automorphic.ai/")
+
+e("CT-0321","Backdrop","Backdrop team","email","hello@backdropagent.com",
+  "ScrollEat and RecallRush at Backdrop",
+  """Hi Backdrop team,
+
+Backdrop keeps coming up for me: Building your AI coworkers for any team, workflow, or industry. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.backdropagent.com/")
+
+e("CT-0322","Benchmark","Benchmark team","email","hello@withbenchmark.com",
+  "Meter LLM gateway at Benchmark",
+  """Hi Benchmark team,
+
+The problem Benchmark is taking on is this: Decision infrastructure for investment firms. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.withbenchmark.com/")
+
+e("CT-0323","Bilanc","Bilanc team","email","hello@bilanc.co",
+  "ScrollEat and RecallRush at Bilanc",
+  """Hi Bilanc team,
+
+I have been looking at Bilanc: AI-Powered Engineering Productivity. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://bilanc.co/")
+
+e("CT-0324","Bluedot","Bluedot team","email","info@thebluedot.co",
+  "Alpha Engine at Bluedot",
+  """Hi Bluedot team,
+
+Your team at Bluedot is working on this: Bluedot is a single payment platform for EV drivers and fleets. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.thebluedot.co/")
+
+e("CT-0325","Blyss","Blyss team","email","founders@blyss.dev",
+  "ScrollEat and RecallRush at Blyss",
+  """Hi Blyss team,
+
+Blyss keeps coming up for me: End-to-end encrypted AI. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://blyss.dev/")
+
+e("CT-0326","Bolto","Bolto team","email","info@bolto.com",
+  "ScrollEat and RecallRush at Bolto",
+  """Hi Bolto team,
+
+The problem Bolto is taking on is this: AI Powered All-In-One Payroll, HR + Recruiting. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.bolto.com/")
+
+e("CT-0327","Breez Labs","Breez Labs team","email","founders@breezlabs.com",
+  "GroundWorks agent evals at Breez Labs",
+  """Hi Breez Labs team,
+
+I have been looking at Breez Labs: Helping Companies Deploy Email Agents in High Trust Domains. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.breezlabs.com/")
+
+e("CT-0328","camfer","camfer team","email","founders@camfer.dev",
+  "ScrollEat and RecallRush at camfer",
+  """Hi camfer team,
+
+Your team at camfer is working on this: Building the world’s first AI mechanical engineer. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://camfer.dev/")
+
+e("CT-0329","Cardinal Gray","Muhammad Khattak","email","muhammad@cardinalgray.com",
+  "ScrollEat and RecallRush at Cardinal Gray",
+  """Hi Muhammad,
+
+Cardinal Gray keeps coming up for me: Streamlined DMV lien filing for auto lenders. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.cardinalgray.com/")
+
+e("CT-0330","Cedalio","Cedalio team","email","info@cedalio.com",
+  "GroundWorks agent evals at Cedalio",
+  """Hi Cedalio team,
+
+The problem Cedalio is taking on is this: AI agents that automate AP, procurement, and finance. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.cedalio.com/")
+
+e("CT-0331","Cedana","Cedana team","email","contact@cedana.ai",
+  "ScrollEat and RecallRush at Cedana",
+  """Hi Cedana team,
+
+I have been looking at Cedana: Fast, reliable, reproducible AI with GPU live migration. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://cedana.com/")
+
+e("CT-0332","Cembla","Cembla team","email","contact@cembla.com",
+  "ScrollEat and RecallRush at Cembla",
+  """Hi Cembla team,
+
+Your team at Cembla is working on this: AI for legal & government. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.cembla.com/")
+
+e("CT-0333","Centauri AI","Centauri AI team","email","contact@centauri-ai.tech",
+  "GroundWorks agent evals at Centauri AI",
+  """Hi Centauri AI team,
+
+Centauri AI keeps coming up for me: Helps teams work effectively with AI coding agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://centauri-ai.tech/")
+
+e("CT-0334","Chart","Chart team","email","info@trychart.com",
+  "GroundWorks agent evals at Chart",
+  """Hi Chart team,
+
+The problem Chart is taking on is this: Realtime Access to Verified Tax Records. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.trychart.com/")
+
+e("CT-0335","Cheers","Cheers team","email","info@cheers.tech",
+  "ScrollEat and RecallRush at Cheers",
+  """Hi Cheers team,
+
+I have been looking at Cheers: Helping AI choose the best local business. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.cheers.tech/")
+
+e("CT-0336","ClaimSorted","ClaimSorted team","email","info@claimsorted.com",
+  "ScrollEat and RecallRush at ClaimSorted",
+  """Hi ClaimSorted team,
+
+Your team at ClaimSorted is working on this: Making it easy for insurance companies to process claims. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://claimsorted.com/")
+
+e("CT-0337","Clarum","Anton Otaner","email","anton@clarum.ai",
+  "Mnemostack code retrieval at Clarum",
+  """Hi Anton,
+
+Clarum keeps coming up for me: AI agents for private market diligence, monitoring, and reporting. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://clarum.ai/")
+
+e("CT-0338","Cloudglue","Cloudglue team","email","hello@cloudglue.dev",
+  "Mnemostack code retrieval at Cloudglue",
+  """Hi Cloudglue team,
+
+The problem Cloudglue is taking on is this: The video context layer for AI. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://cloudglue.dev/")
+
+e("CT-0339","Cognitio Labs","Cognitio Labs team","email","hello@cognitioiq.com",
+  "ScrollEat and RecallRush at Cognitio Labs",
+  """Hi Cognitio Labs team,
+
+I have been looking at Cognitio Labs: AI back office for food product quality and manufacturing teams. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.cognitioiq.com/")
+
+e("CT-0340","Coldreach","Coldreach team","email","shen@coldreach.ai",
+  "ScrollEat and RecallRush at Coldreach",
+  """Hi Coldreach team,
+
+Your team at Coldreach is working on this: Find the best leads with custom intent signals. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://coldreach.ai/")
+
+e("CT-0341","CombineHealth","CombineHealth team","email","info@combinehealth.ai",
+  "ScrollEat and RecallRush at CombineHealth",
+  """Hi CombineHealth team,
+
+CombineHealth keeps coming up for me: Automating Healthcare Revenue Cycle Management with AI Workforce. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.combinehealth.ai/")
+
+e("CT-0342","Common Paper","Common Paper team","email","team@commonpaper.com",
+  "ScrollEat and RecallRush at Common Paper",
+  """Hi Common Paper team,
+
+The problem Common Paper is taking on is this: The SAFE for commercial contracts. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://commonpaper.com/")
+
+e("CT-0343","Constructable","Constructable team","email","info@constructable.ai",
+  "ScrollEat and RecallRush at Constructable",
+  """Hi Constructable team,
+
+I have been looking at Constructable: Building the next Procore. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://constructable.ai/contact")
+
+e("CT-0344","Consul","Consul team","email","hello@onconsul.com",
+  "ScrollEat and RecallRush at Consul",
+  """Hi Consul team,
+
+Your team at Consul is working on this: The Stablecoin Payouts Platform. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://onconsul.com/")
+
+e("CT-0346","Copper Health","Copper Health team","email","hello@copperhealth.co",
+  "GroundWorks agent evals at Copper Health",
+  """Hi Copper Health team,
+
+The problem Copper Health is taking on is this: Modern patient engagement and remote therapeutic monitoring platform. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://copperhealth.co/")
+
+e("CT-0347","Coval","Brooke Hopkins","email","brooke@coval.dev",
+  "GroundWorks agent evals at Coval",
+  """Hi Brooke,
+
+I have been looking at Coval: Simulation & Evaluation that scales voice and chat AI agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.coval.ai/")
+
+e("CT-0348","DigitalCarbon","DigitalCarbon team","email","founders@digitalcarbon.ai",
+  "ScrollEat and RecallRush at DigitalCarbon",
+  """Hi DigitalCarbon team,
+
+Your team at DigitalCarbon is working on this: Transform Images And Videos Into Immersive 3D With AI. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.digitalcarbon.ai/")
+
+e("CT-0349","Dodo","Dodo team","email","founders@dodo.ai",
+  "GroundWorks agent evals at Dodo",
+  """Hi Dodo team,
+
+Dodo keeps coming up for me: AI agents that handle communications for clinics. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://dodo.ai/contact/")
+
+e("CT-0350","Downlink","Downlink team","email","hello@downlink.dev",
+  "Meter LLM gateway at Downlink",
+  """Hi Downlink team,
+
+The problem Downlink is taking on is this: Make your LLMs 3x faster. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://downlink.dev/")
+
+e("CT-0351","Draftaid","Draftaid team","email","contactus@draftaid.io",
+  "Meter LLM gateway at Draftaid",
+  """Hi Draftaid team,
+
+I have been looking at Draftaid: Go from 3D models to CAD drawings using AI. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://draftaid.io/")
+
+e("CT-0352","DryMerge","DryMerge team","email","founders@drymerge.com",
+  "Alpha Engine at DryMerge",
+  """Hi DryMerge team,
+
+Your team at DryMerge is working on this: AI that updates your CRM for you. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://drymerge.com/contact")
+
+e("CT-0353","Duckie","Duckie team","email","hello@duckie.ai",
+  "GroundWorks agent evals at Duckie",
+  """Hi Duckie team,
+
+Duckie keeps coming up for me: Build AI Support Agents in Minutes. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://duckie.ai/")
+
+e("CT-0354","Educato","Educato team","email","hey@educato.com",
+  "ScrollEat and RecallRush at Educato",
+  """Hi Educato team,
+
+The problem Educato is taking on is this: Worldwide exam-prep platform. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.educato.com/lang/en")
+
+e("CT-0356","Ellipsis","Ellipsis team","email","team@ellipsis.dev",
+  "GroundWorks agent evals at Ellipsis",
+  """Hi Ellipsis team,
+
+Your team at Ellipsis is working on this: Model Agnostic Managed Agent Platform. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.ellipsis.dev/support")
+
+e("CT-0357","Empirical Health","Empirical Health team","email","hello@empirical.health",
+  "ScrollEat and RecallRush at Empirical Health",
+  """Hi Empirical Health team,
+
+Empirical Health keeps coming up for me: Don't die of heart disease. Empirical is the first AI-native heart…. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.empirical.health/contact")
+
+e("CT-0358","Fairway Health","Moses Im","email","moses@fairwayhealth.co",
+  "ScrollEat and RecallRush at Fairway Health",
+  """Hi Moses,
+
+The problem Fairway Health is taking on is this: AI Co-Pilot for Health Insurers to Authorize Treatment Faster. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.fairwayhealth.co/contact-us")
+
+e("CT-0359","Feldy","Zayne Sagar","email","zayne@feldy.ai",
+  "ScrollEat and RecallRush at Feldy",
+  """Hi Zayne,
+
+I have been looking at Feldy: Field-First AI for home services. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://feldy.ai/about")
+
+e("CT-0360","Fiber AI","Adi Agashe","email","adi@fiber.ai",
+  "Meter LLM gateway at Fiber AI",
+  """Hi Adi,
+
+Your team at Fiber AI is working on this: The freshest data APIs for AI sales, recruiting, & growth products. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.fiber.ai/integrations#apis")
+
+e("CT-0361","Flint","Flint team","email","trevor@flintk12.com",
+  "ScrollEat and RecallRush at Flint",
+  """Hi Flint team,
+
+Flint keeps coming up for me: Personalized learning built for schools. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://flintk12.com/contact-us")
+
+e("CT-0362","Forge","Forge team","email","hello@forgehq.com",
+  "ScrollEat and RecallRush at Forge",
+  """Hi Forge team,
+
+The problem Forge is taking on is this: AI native freight forwarder and customs broker. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.forgehq.com/")
+
+e("CT-0364","Gauge","Gauge team","email","company@withgauge.com",
+  "ScrollEat and RecallRush at Gauge",
+  """Hi Gauge team,
+
+Your team at Gauge is working on this: Gauge helps you get recommended and implemented by AI. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.withgauge.com/")
+
+e("CT-0365","Glide","Glide team","email","founders@buildwithglide.com",
+  "Meter LLM gateway at Glide",
+  """Hi Glide team,
+
+Glide keeps coming up for me: Crypto Deposits, Wallet Funding, and Pay-with-crypto Infra. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://buildwithglide.com/")
+
+e("CT-0366","GloGlo","GloGlo team","email","contact@gloglo.com",
+  "ScrollEat and RecallRush at GloGlo",
+  """Hi GloGlo team,
+
+The problem GloGlo is taking on is this: Solving autoimmune diseases with AI, starting with type 1 diabetes. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://gloglo.com/")
+
+e("CT-0367","Gooseworks","Gooseworks team","email","goose@gooseworks.ai",
+  "ScrollEat and RecallRush at Gooseworks",
+  """Hi Gooseworks team,
+
+I have been looking at Gooseworks: Self-Improving Marketing Harness. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://gooseworks.ai/")
+
+e("CT-0368","Guide Labs","Guide Labs team","email","info@guidelabs.ai",
+  "GroundWorks agent evals at Guide Labs",
+  """Hi Guide Labs team,
+
+Your team at Guide Labs is working on this: Frontier models and agents you can learn from, audit, and steer. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.guidelabs.ai/")
+
+e("CT-0369","Hadrius","Hadrius team","email","hello@hadrius.com",
+  "ScrollEat and RecallRush at Hadrius",
+  """Hi Hadrius team,
+
+Hadrius keeps coming up for me: Automating Securities Compliance. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.hadrius.com/")
+
+e("CT-0370","Healia","Healia team","email","info@healiahealth.com",
+  "ScrollEat and RecallRush at Healia",
+  """Hi Healia team,
+
+The problem Healia is taking on is this: Modern health insurance for dual income families. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://healiahealth.com/")
+
+e("CT-0371","Helicone","Helicone team","email","contact@helicone.ai",
+  "GroundWorks agent evals at Helicone",
+  """Hi Helicone team,
+
+I have been looking at Helicone: LLM Observability for Developers. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.helicone.ai/")
+
+e("CT-0372","Hexclave","Hexclave team","email","team@hexclave.com",
+  "Meter LLM gateway at Hexclave",
+  """Hi Hexclave team,
+
+Your team at Hexclave is working on this: The user infrastructure platform. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.hexclave.com/")
+
+e("CT-0373","Hippo Scribe","Hippo Scribe team","email","hello@gethipposcribe.com",
+  "Mnemostack code retrieval at Hippo Scribe",
+  """Hi Hippo Scribe team,
+
+Hippo Scribe keeps coming up for me: AI assisted documentation for PT/OT/SLP. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://gethipposcribe.com/")
+
+e("CT-0374","ideate.xyz","ideate.xyz team","email","founders@ideate.xyz",
+  "ScrollEat and RecallRush at ideate.xyz",
+  """Hi ideate.xyz team,
+
+The problem ideate.xyz is taking on is this: ideate.xyz is an AI-powered 3D art suite on the web. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://ideate.xyz/")
+
+e("CT-0375","Kino AI","Kino AI team","email","hello@kino.ai",
+  "GroundWorks agent evals at Kino AI",
+  """Hi Kino AI team,
+
+I have been looking at Kino AI: A video editor your team and coding agents work in together. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://kino.ai/")
+
+e("CT-0377","LaunchFlow","Josh Tanke","email","josh@launchflow.com",
+  "GroundWorks agent evals at LaunchFlow",
+  """Hi Josh,
+
+LaunchFlow keeps coming up for me: Collaborative workspace for internal tools and agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.launchflow.com/")
+
+e("CT-0378","Layup","Layup team","email","hello@layuplabs.ai",
+  "ScrollEat and RecallRush at Layup",
+  """Hi Layup team,
+
+The problem Layup is taking on is this: Guide your users. Right in your product. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://layuplabs.ai/")
+
+e("CT-0379","Letterbook","Letterbook team","email","hello@letterbook.ai",
+  "ScrollEat and RecallRush at Letterbook",
+  """Hi Letterbook team,
+
+I have been looking at Letterbook: AI-native customer support platform. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.letterbook.ai/contact")
+
+e("CT-0380","Lightski","Lightski team","email","founders@lightski.com",
+  "Mnemostack code retrieval at Lightski",
+  """Hi Lightski team,
+
+Your team at Lightski is working on this: Transform Document Workflows with AI Agents. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.lightski.com/")
+
+e("CT-0381","Linum","Linum team","email","hello@linum.ai",
+  "ScrollEat and RecallRush at Linum",
+  """Hi Linum team,
+
+Linum keeps coming up for me: type text, dream video. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.linum.ai/contact")
+
+e("CT-0382","Lucible","Lucible team","email","info@luciblefi.com",
+  "ScrollEat and RecallRush at Lucible",
+  """Hi Lucible team,
+
+The problem Lucible is taking on is this: Combined checking and investment account. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.luciblefi.com/")
+
+e("CT-0383","Lumetric","Lumetric team","email","founders@lumetric.ai",
+  "ScrollEat and RecallRush at Lumetric",
+  """Hi Lumetric team,
+
+I have been looking at Lumetric: The AI Analyst For Deal Teams. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.lumetric.ai/")
+
+e("CT-0384","Magic Loops","Magic Loops team","email","humans@magicloops.dev",
+  "ScrollEat and RecallRush at Magic Loops",
+  """Hi Magic Loops team,
+
+Your team at Magic Loops is working on this: Program computers with natural language. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://magicloops.dev/")
+
+e("CT-0385","Metalware","Metalware team","email","info@metalware.com",
+  "Meter LLM gateway at Metalware",
+  """Hi Metalware team,
+
+Metalware keeps coming up for me: Firmware cybersecurity. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.metalware.com/")
+
+e("CT-0386","Metofico","Metofico team","email","info@metofico.com",
+  "Mnemostack code retrieval at Metofico",
+  """Hi Metofico team,
+
+The problem Metofico is taking on is this: No Code Data Analysis for Life Science Research. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.metofico.com/")
+
+e("CT-0387","Middleware","Middleware team","email","hello@middleware.io",
+  "GroundWorks agent evals at Middleware",
+  """Hi Middleware team,
+
+I have been looking at Middleware: AI-based full stack observability platform. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://middleware.io/contact-us/")
+
+e("CT-0388","Miden","Miden team","email","info@miden.co",
+  "Alpha Engine at Miden",
+  """Hi Miden team,
+
+Your team at Miden is working on this: Card issuer processor and banking stack for businesses in Sub-…. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.miden.co/")
+
+e("CT-0389","Miracle","Miracle team","email","info@miracleml.com",
+  "ScrollEat and RecallRush at Miracle",
+  """Hi Miracle team,
+
+Miracle keeps coming up for me: Accelerate clinical trials with real-time, actionable insights. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.miracleml.com/")
+
+e("CT-0390","Morph","Morph team","email","info@morphllm.com",
+  "GroundWorks agent evals at Morph",
+  """Hi Morph team,
+
+The problem Morph is taking on is this: Fast Models Optimized for Coding Agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.morphllm.com/")
+
+e("CT-0391","NanoCorp","NanoCorp team","email","contact@nanocorp.so",
+  "ScrollEat and RecallRush at NanoCorp",
+  """Hi NanoCorp team,
+
+I have been looking at NanoCorp: Autonomous Companies Run by AI Working While You Sleep. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.nanocorp.so/")
+
+e("CT-0392","Navier AI","Navier AI team","email","careers@navier.ai",
+  "GroundWorks agent evals at Navier AI",
+  """Hi Navier AI team,
+
+Your team at Navier AI is working on this: Agent-Driven Engineering. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://navier.ai:443/")
+
+e("CT-0393","Nuanced","Ayman Nadeem","email","ayman@nuanced.dev",
+  "ScrollEat and RecallRush at Nuanced",
+  """Hi Ayman,
+
+Nuanced keeps coming up for me: the AI coding app for thinking. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.nuanced.dev/")
+
+e("CT-0394","OffDeal","OffDeal team","email","info@offdeal.io",
+  "Alpha Engine at OffDeal",
+  """Hi OffDeal team,
+
+The problem OffDeal is taking on is this: AI-native investment bank for small businesses. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://offdeal.io/")
+
+e("CT-0395","Ohm","Ohm team","email","hello@ohm.ai",
+  "GroundWorks agent evals at Ohm",
+  """Hi Ohm team,
+
+I have been looking at Ohm: Ohm helps engineering teams accelerate hardware development & testing. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.ohm.ai/contact")
+
+e("CT-0396","OneText","OneText team","email","hi@onetext.com",
+  "Alpha Engine at OneText",
+  """Hi OneText team,
+
+Your team at OneText is working on this: Frictionless payments via SMS. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://home.onetext.com")
+
+e("CT-0397","Onyx","Onyx team","email","hello@onyx.app",
+  "ScrollEat and RecallRush at Onyx",
+  """Hi Onyx team,
+
+Onyx keeps coming up for me: Open Source AI Chat. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://onyx.app/contact")
+
+e("CT-0398","Overheard","Overheard team","email","hello@withoverheard.com",
+  "Mnemostack code retrieval at Overheard",
+  """Hi Overheard team,
+
+The problem Overheard is taking on is this: AI-run customer research at scale. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://withoverheard.com/")
+
+e("CT-0399","Panelytic","Panelytic team","email","founders@panelytic.com",
+  "Meter LLM gateway at Panelytic",
+  """Hi Panelytic team,
+
+I have been looking at Panelytic: Payment infrastructure for machines. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://panelytic.com/")
+
+e("CT-0400","ParadeDB","ParadeDB team","email","hello@paradedb.com",
+  "ScrollEat and RecallRush at ParadeDB",
+  """Hi ParadeDB team,
+
+Your team at ParadeDB is working on this: You should just use Postgres. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.paradedb.com/")
+
+e("CT-0401","Persana AI","Persana AI team","email","contact@persana.ai",
+  "GroundWorks agent evals at Persana AI",
+  """Hi Persana AI team,
+
+Persana AI keeps coming up for me: Sales Agents with 100+ data sources to close more deals. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://persana.ai/")
+
+e("CT-0402","Persist AI","Persist AI team","email","info@persist-ai.com",
+  "ScrollEat and RecallRush at Persist AI",
+  """Hi Persist AI team,
+
+The problem Persist AI is taking on is this: Developing long-lasting drug formulations 50% faster. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.persist.ai/")
+
+e("CT-0403","Piramidal","Piramidal team","email","info@piramidal.ai",
+  "Meter LLM gateway at Piramidal",
+  """Hi Piramidal team,
+
+I have been looking at Piramidal: Foundation Models for the Brain. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://piramidal.ai/contact-us/")
+
+e("CT-0404","PointOne","PointOne team","email","team@pointone.com",
+  "ScrollEat and RecallRush at PointOne",
+  """Hi PointOne team,
+
+Your team at PointOne is working on this: AI Time Platform for Law Firms. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://pointone.com/")
+
+e("CT-0405","Portalform","Portalform team","email","team@portalform.com",
+  "ScrollEat and RecallRush at Portalform",
+  """Hi Portalform team,
+
+Portalform keeps coming up for me: Build and host internal tools. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://portalform.com/")
+
+e("CT-0406","refine","refine team","email","info@refine.dev",
+  "ScrollEat and RecallRush at refine",
+  """Hi refine team,
+
+The problem refine is taking on is this: Open-source Retool for enterprise. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://refine.dev/")
+
+e("CT-0407","Reform","Reform team","email","team@reformhq.com",
+  "GroundWorks agent evals at Reform",
+  """Hi Reform team,
+
+I have been looking at Reform: AI Agents for high-stakes work. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.reformhq.com/")
+
+e("CT-0408","Respan","Respan team","email","team@respan.ai",
+  "GroundWorks agent evals at Respan",
+  """Hi Respan team,
+
+Your team at Respan is working on this: Open-source, extensible AI gateway with observability and evals. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.respan.ai/contact")
+
+e("CT-0409","Reworkd","Srijan Subedi","email","srijan@reworkd.ai",
+  "Meter LLM gateway at Reworkd",
+  """Hi Srijan,
+
+Reworkd keeps coming up for me: The simplest way to extract web data at scale. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.reworkd.ai/")
+
+e("CT-0410","rex.fit","rex.fit team","email","hello@rex.fit",
+  "ScrollEat and RecallRush at rex.fit",
+  """Hi rex.fit team,
+
+The problem rex.fit is taking on is this: Automating nutrition tracking. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.rex.fit/")
+
+e("CT-0411","RunLocal AI","RunLocal AI team","email","founders@runlocal.ai",
+  "GroundWorks agent evals at RunLocal AI",
+  """Hi RunLocal AI team,
+
+I have been looking at RunLocal AI: AI agent that optimizes inference for embedded compute like Jetson. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.runlocal.ai/")
+
+e("CT-0412","Ryse","Ryse team","email","contact@rysemarket.com",
+  "ScrollEat and RecallRush at Ryse",
+  """Hi Ryse team,
+
+Your team at Ryse is working on this: The secondary market for real estate leases. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.rysemarket.com/")
+
+e("CT-0413","Sage Care","Sage Care team","email","team@sagecare.ai",
+  "ScrollEat and RecallRush at Sage Care",
+  """Hi Sage Care team,
+
+Sage Care keeps coming up for me: Automating home care agency operations with AI. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.sagecare.ai/")
+
+e("CT-0414","Santé","Santé team","email","hello@santehq.com",
+  "ScrollEat and RecallRush at Santé",
+  """Hi Santé team,
+
+The problem Santé is taking on is this: All-in-one POS for liquor stores. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.santehq.com/")
+
+e("CT-0415","Saphira AI","Akshay Chalana","email","akshay@saphira.ai",
+  "ScrollEat and RecallRush at Saphira AI",
+  """Hi Akshay,
+
+I have been looking at Saphira AI: The Enablement Layer for Physical AI. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.saphira.ai/")
+
+e("CT-0416","Scanbase","Scanbase team","email","careers@scanbase.com",
+  "GroundWorks agent evals at Scanbase",
+  """Hi Scanbase team,
+
+Your team at Scanbase is working on this: The API for Diagnostic Test Analysis (COVID-19, FLU, RSV, STD,…. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.scanbase.com/contact")
+
+e("CT-0417","Scritch","Scritch team","email","team@scritchai.com",
+  "ScrollEat and RecallRush at Scritch",
+  """Hi Scritch team,
+
+Scritch keeps coming up for me: AI operating system for veterinary care. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.scritchai.com/")
+
+e("CT-0418","SID","SID team","email","hello@sid.ai",
+  "Mnemostack code retrieval at SID",
+  """Hi SID team,
+
+The problem SID is taking on is this: AI research center for retrieval. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.sid.ai/")
+
+e("CT-0419","Silimate","Silimate team","email","thomas@silimate.com",
+  "GroundWorks agent evals at Silimate",
+  """Hi Silimate team,
+
+I have been looking at Silimate: Fast, efficient agents for chip design and debug. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.silimate.com/contact")
+
+e("CT-0420","Silurian","Silurian team","email","contact@silurian.ai",
+  "Meter LLM gateway at Silurian",
+  """Hi Silurian team,
+
+Your team at Silurian is working on this: Silurian AI develops AI-driven Earth simulation models, starting with weather forecasting, to enhance decision-making across sectors like energy,. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://silurian.ai/contact")
+
+e("CT-0421","Simbie AI","Simbie AI team","email","founders@simbie.ai",
+  "ScrollEat and RecallRush at Simbie AI",
+  """Hi Simbie AI team,
+
+Simbie AI keeps coming up for me: We get patients to their next appointment. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.simbie.ai/")
+
+e("CT-0423","sizeless","sizeless team","email","founders@sizeless.co",
+  "Meter LLM gateway at sizeless",
+  """Hi sizeless team,
+
+I have been looking at sizeless: The spatial AI to plan, build and maintain the world's infrastructure. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://sizeless.co/")
+
+e("CT-0424","Skyhook","Skyhook team","email","contact@skyhook.io",
+  "GroundWorks agent evals at Skyhook",
+  """Hi Skyhook team,
+
+Your team at Skyhook is working on this: Radar: the missing Kubernetes interface for humans and agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.skyhook.io/")
+
+e("CT-0425","Sonia","Sonia team","email","jobs@soniahealth.com",
+  "ScrollEat and RecallRush at Sonia",
+  """Hi Sonia team,
+
+Sonia keeps coming up for me: Validated mental health support in your pocket, anytime. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://soniahealth.com/")
+
+e("CT-0426","Sorcerer","Sorcerer team","email","team@sorcerer.earth",
+  "ScrollEat and RecallRush at Sorcerer",
+  """Hi Sorcerer team,
+
+The problem Sorcerer is taking on is this: Building a nervous system for the atmosphere. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.sorcerer.earth/")
+
+e("CT-0427","Soundry AI","Soundry AI team","email","founders@soundry.ai",
+  "ScrollEat and RecallRush at Soundry AI",
+  """Hi Soundry AI team,
+
+I have been looking at Soundry AI: Remix any song into any style. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://soundry.ai/")
+
+e("CT-0428","Stardrift","Leila Clark","email","leila@stardrift.ai",
+  "ScrollEat and RecallRush at Stardrift",
+  """Hi Leila,
+
+Your team at Stardrift is working on this: AI travel planner. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://stardrift.ai/about")
+
+e("CT-0429","Strada","Strada team","email","info@getstrada.com",
+  "GroundWorks agent evals at Strada",
+  """Hi Strada team,
+
+Strada keeps coming up for me: AI agents that run insurance operations. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.getstrada.com/")
+
+e("CT-0430","Structured Labs","Structured Labs team","email","founders@structuredlabs.com",
+  "GroundWorks agent evals at Structured Labs",
+  """Hi Structured Labs team,
+
+The problem Structured Labs is taking on is this: The publishing layer for the agentic internet. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://structuredlabs.com/")
+
+e("CT-0431","Superunit","Superunit team","email","hello@superunit.com",
+  "ScrollEat and RecallRush at Superunit",
+  """Hi Superunit team,
+
+I have been looking at Superunit: Faster, more profitable background checks with AI. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.superunit.com/")
+
+e("CT-0432","Synnax","Synnax team","email","info@synnaxlabs.com",
+  "Meter LLM gateway at Synnax",
+  """Hi Synnax team,
+
+Your team at Synnax is working on this: Unified Hardware Control and Data Processing Software. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.synnaxlabs.com/")
+
+e("CT-0433","TableFlow","TableFlow team","email","hey@tableflow.com",
+  "Meter LLM gateway at TableFlow",
+  """Hi TableFlow team,
+
+TableFlow keeps coming up for me: AI Teammates for Data Tasks. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://tableflow.com/")
+
+e("CT-0434","Tekton Dynamics","Tekton Dynamics team","email","careers@tekton-dynamics.com",
+  "ScrollEat and RecallRush at Tekton Dynamics",
+  """Hi Tekton Dynamics team,
+
+The problem Tekton Dynamics is taking on is this: AI control layer for welding robots. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://tekton-dynamics.com/")
+
+e("CT-0435","Truewind","Truewind team","email","hiring@trytruewind.com",
+  "ScrollEat and RecallRush at Truewind",
+  """Hi Truewind team,
+
+I have been looking at Truewind: AI-Powered Accounting. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.truewind.ai/careers")
+
+e("CT-0436","Twine","Twine team","email","john@usetwine.com",
+  "Alpha Engine at Twine",
+  """Hi Twine team,
+
+Your team at Twine is working on this: The AI sales workspace for service businesses. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.usetwine.com/")
+
+e("CT-0437","Type","Type team","email","hello@type.ai",
+  "ScrollEat and RecallRush at Type",
+  """Hi Type team,
+
+Type keeps coming up for me: AI-native storytelling studio. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://type.ai/")
+
+e("CT-0438","Ultra","Ultra team","email","info@ultra.tech",
+  "ScrollEat and RecallRush at Ultra",
+  """Hi Ultra team,
+
+The problem Ultra is taking on is this: Practical, general-purpose robots for repetitive industrial tasks. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://ultra.tech/contact")
+
+e("CT-0439","Understood Care","Understood Care team","email","hello@understoodcare.com",
+  "ScrollEat and RecallRush at Understood Care",
+  """Hi Understood Care team,
+
+I have been looking at Understood Care: Healthcare personal assistants for Medicare patients. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://understoodcare.com/")
+
+e("CT-0440","VectorShift","VectorShift team","email","contact@vectorshift.ai",
+  "ScrollEat and RecallRush at VectorShift",
+  """Hi VectorShift team,
+
+Your team at VectorShift is working on this: AI Operating System for Private Market Investors. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.vectorshift.ai/")
+
+e("CT-0441","Veles","Simon Ooley","email","simon@getveles.com",
+  "GroundWorks agent evals at Veles",
+  """Hi Simon,
+
+Veles keeps coming up for me: CPQ for humans and agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "http://www.getveles.com/")
+
+e("CT-0442","Vendora","Vendora team","email","contact@vendora.io",
+  "ScrollEat and RecallRush at Vendora",
+  """Hi Vendora team,
+
+The problem Vendora is taking on is this: All-in-One Software for the $1T Grocery Industry. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.vendora.io/")
+
+e("CT-0443","Warp","Warp team","email","careers@joinwarp.com",
+  "ScrollEat and RecallRush at Warp",
+  """Hi Warp team,
+
+I have been looking at Warp: AI-native Employee Management Platform for High-Growth Companies. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.warp.co/careers")
+
+e("CT-0444","Yuma AI","Yuma AI team","email","hello@yuma.ai",
+  "GroundWorks agent evals at Yuma AI",
+  """Hi Yuma AI team,
+
+Your team at Yuma AI is working on this: The AI Support Agent for Ecommerce. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://yuma.ai/contact-us")
+
+e("CT-0445","Ångström AI","Ångström AI team","email","info@angstrom-ai.com",
+  "ScrollEat and RecallRush at Ångström AI",
+  """Hi Ångström AI team,
+
+Ångström AI keeps coming up for me: Gen AI molecular simulations that reproduce wetlab results. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://angstrom-ai.com/")
+
+e("CT-0446","222","Keyan Kazemian","email","keyan@222.place",
+  "ScrollEat and RecallRush at 222",
+  """Hi Keyan,
+
+The problem 222 is taking on is this: the AI social facilitator for offline human to human interactions. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=36964880")
+
+e("CT-0447","Agentic Labs","Maksim Ivanov","email","maksim@agenticlabs.com",
+  "ScrollEat and RecallRush at Agentic Labs",
+  """Hi Maksim,
+
+I have been looking at Agentic Labs: AI system design tools for dev teams. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://news.ycombinator.com/item?id=39711602")
+
+e("CT-0448","AiSDR","AiSDR team","email","team@aisdr.com",
+  "Alpha Engine at AiSDR",
+  """Hi AiSDR team,
+
+Your team at AiSDR is working on this: AI that finds the right buyers and books sales meetings. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://aisdr.com/")
+
+e("CT-0449","Autotab","Autotab team","email","founders@autotab.com",
+  "GroundWorks agent evals at Autotab",
+  """Hi Autotab team,
+
+Autotab keeps coming up for me: AI agents reliable enough to do real work. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=40228804")
+
+e("CT-0450","Boundary","Aaron Villalpando Gonzalez","email","aaron@boundaryml.com",
+  "ScrollEat and RecallRush at Boundary",
+  """Hi Aaron,
+
+The problem Boundary is taking on is this: The programming language for AI. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=45803298")
+
+e("CT-0451","Browser Buddy","Jeremy Suh","email","jeremy@browserbuddy.com",
+  "ScrollEat and RecallRush at Browser Buddy",
+  """Hi Jeremy,
+
+I have been looking at Browser Buddy: A recommendation system for the Internet. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://news.ycombinator.com/item?id=46157618")
+
+e("CT-0453","Centralize","Centralize team","email","founders@usecentralize.com",
+  "ScrollEat and RecallRush at Centralize",
+  """Hi Centralize team,
+
+Centralize keeps coming up for me: The relationship intelligence platform for enterprise revenue. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.usecentralize.com/")
+
+e("CT-0454","Clad","Clad team","email","jobs@withclad.com",
+  "Alpha Engine at Clad",
+  """Hi Clad team,
+
+The problem Clad is taking on is this: Billing and project management for utility construction. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=41467886")
+
+e("CT-0455","Credal.ai","Ravin Thambapillai","email","ravin@credal.ai",
+  "Mnemostack code retrieval at Credal.ai",
+  """Hi Ravin,
+
+I have been looking at Credal.ai: Context in, Accurate, cost-efficient agents out. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://news.ycombinator.com/item?id=37745356")
+
+e("CT-0456","Dialtone","Dialtone team","email","contact@usedialtone.com",
+  "GroundWorks agent evals at Dialtone",
+  """Hi Dialtone team,
+
+Your team at Dialtone is working on this: AI Agents for Enterprises. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://www.usedialtone.com/")
+
+e("CT-0458","Firebender","Kevin Tang","email","kevin@firebender.com",
+  "GroundWorks agent evals at Firebender",
+  """Hi Kevin,
+
+The problem Firebender is taking on is this: Most powerful coding agent for Android engineers. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=43270997")
+
+e("CT-0459","Fluently","Fluently team","email","team@getfluently.app",
+  "ScrollEat and RecallRush at Fluently",
+  """Hi Fluently team,
+
+I have been looking at Fluently: AI language tutor for speaking practice with instant feedback. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://getfluently.app/")
+
+e("CT-0461","Frigade","Eric Brownrout","email","eric@frigade.com",
+  "ScrollEat and RecallRush at Frigade",
+  """Hi Eric,
+
+Frigade keeps coming up for me: AI-powered product assistance for modern software teams. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=35253930")
+
+e("CT-0463","Hamming AI","Sumanyu Sharma","email","sumanyu@hamming.ai",
+  "GroundWorks agent evals at Hamming AI",
+  """Hi Sumanyu,
+
+I have been looking at Hamming AI: Complete QA platform for voice agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://news.ycombinator.com/item?id=41258777")
+
+e("CT-0464","Hatchet","Alexander Belanger","email","alexander@hatchet.run",
+  "ScrollEat and RecallRush at Hatchet",
+  """Hi Alexander,
+
+Your team at Hatchet is working on this: The orchestration platform for teams who ship. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://news.ycombinator.com/item?id=48362455")
+
+e("CT-0465","Infisical","Infisical team","email","careers@infisical.com",
+  "GroundWorks agent evals at Infisical",
+  """Hi Infisical team,
+
+Infisical keeps coming up for me: Security infrastructure for developers and agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=47981052")
+
+e("CT-0466","Inkeep","Inkeep team","email","hi@inkeep.com",
+  "Mnemostack code retrieval at Inkeep",
+  """Hi Inkeep team,
+
+The problem Inkeep is taking on is this: Build AI Agent teammates and automations in code or no-code. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=36767894")
+
+e("CT-0467","InspectMind AI","Aakash Prasad","email","aakash@inspectmind.ai",
+  "Mnemostack code retrieval at InspectMind AI",
+  """Hi Aakash,
+
+I have been looking at InspectMind AI: AI agent for construction drawings review. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://news.ycombinator.com/item?id=46249932")
+
+e("CT-0468","K-Scale Labs","K-Scale Labs team","email","ben@kscale.dev",
+  "ScrollEat and RecallRush at K-Scale Labs",
+  """Hi K-Scale Labs team,
+
+Your team at K-Scale Labs is working on this: Open-source humanoid robots. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://news.ycombinator.com/item?id=44024809")
+
+e("CT-0469","Kobalt Labs","Kobalt Labs team","email","hi@kobaltlabs.com",
+  "ScrollEat and RecallRush at Kobalt Labs",
+  """Hi Kobalt Labs team,
+
+Kobalt Labs keeps coming up for me: AI-powered risk and compliance for financial institutions. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://www.kobaltlabs.com/")
+
+e("CT-0470","Million","Million team","email","founders@million.dev",
+  "GroundWorks agent evals at Million",
+  """Hi Million team,
+
+The problem Million is taking on is this: Tools for agent verification. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://million.dev/")
+
+e("CT-0471","Momentic","Jeff An","email","jeff@momentic.ai",
+  "GroundWorks agent evals at Momentic",
+  """Hi Jeff,
+
+I have been looking at Momentic: Mo, the AI QA engineer that bug-bashes your app before every release. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://news.ycombinator.com/item?id=50340863")
+
+e("CT-0472","nCompass Technologies","Diederik Vink","email","diederik.vink@ncompass.tech",
+  "ScrollEat and RecallRush at nCompass Technologies",
+  """Hi Diederik,
+
+Your team at nCompass Technologies is working on this: Optimize performance on GPUs - 10x faster. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://news.ycombinator.com/item?id=42436359")
+
+e("CT-0473","Nowadays","Anna Sun","email","anna@getnowadays.com",
+  "ScrollEat and RecallRush at Nowadays",
+  """Hi Anna,
+
+Nowadays keeps coming up for me: AI-native platform for corporate meetings and events. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=41735487")
+
+e("CT-0474","Numeral","Numeral team","email","jerry@numeralhq.com",
+  "Alpha Engine at Numeral",
+  """Hi Numeral team,
+
+The problem Numeral is taking on is this: The AI-native sales tax solution. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=47606172")
+
+e("CT-0475","Omnistrate","Omnistrate team","email","founders@omnistrate.com",
+  "ScrollEat and RecallRush at Omnistrate",
+  """Hi Omnistrate team,
+
+I have been looking at Omnistrate: Build your control plane to deploy your product in your customer VPC…. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://news.ycombinator.com/item?id=41090349")
+
+e("CT-0476","OpenPipe","Kyle Corbitt","email","kyle@openpipe.ai",
+  "Meter LLM gateway at OpenPipe",
+  """Hi Kyle,
+
+Your team at OpenPipe is working on this: Turn expensive prompts into cheap fine-tuned models. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://news.ycombinator.com/item?id=42922301")
+
+e("CT-0477","Pier","Pier team","email","alex@pier-finance.com",
+  "ScrollEat and RecallRush at Pier",
+  """Hi Pier team,
+
+Pier keeps coming up for me: Stripe for Credit - Trusted Credit Compliance Partner. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=37946244")
+
+e("CT-0478","Pierre","Jacob Thornton","email","jacob@pierre.co",
+  "ScrollEat and RecallRush at Pierre",
+  """Hi Jacob,
+
+The problem Pierre is taking on is this: Pierre is a new, opinionated, git platform. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=47017025")
+
+e("CT-0479","Prosper","Prosper team","email","info@getprosper.ai",
+  "GroundWorks agent evals at Prosper",
+  """Hi Prosper team,
+
+I have been looking at Prosper: AI Phone Agents for Healthcare Operations. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.getprosper.ai/?utm_source=yc&utm_medium=directory&utm_campaign=yc_directory/")
+
+e("CT-0480","Raindrop","Ben Hylak","email","ben@raindrop.ai",
+  "GroundWorks agent evals at Raindrop",
+  """Hi Ben,
+
+Your team at Raindrop is working on this: Sentry for AI Agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://news.ycombinator.com/item?id=49025236")
+
+e("CT-0481","Reflex","Reflex team","email","contact@reflex.dev",
+  "ScrollEat and RecallRush at Reflex",
+  """Hi Reflex team,
+
+Reflex keeps coming up for me: Build the software you wish existed. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://reflex.dev/press/")
+
+e("CT-0482","Relace","Relace team","email","info@relace.ai",
+  "GroundWorks agent evals at Relace",
+  """Hi Relace team,
+
+The problem Relace is taking on is this: Models and infra for coding agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=44111121")
+
+e("CT-0483","Rubbrband","Rubbrband team","email","contact@rubbrband.com",
+  "ScrollEat and RecallRush at Rubbrband",
+  """Hi Rubbrband team,
+
+I have been looking at Rubbrband: A new kind of creative company. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://www.rubbrband.com/")
+
+e("CT-0484","Shortbread","Fengjiao Peng","email","fengjiao@shortbread.ai",
+  "ScrollEat and RecallRush at Shortbread",
+  """Hi Fengjiao,
+
+Your team at Shortbread is working on this: Read romance comics. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://news.ycombinator.com/item?id=37798154")
+
+e("CT-0485","Skyvern","Suchintan Singh","email","suchintan@skyvern.com",
+  "GroundWorks agent evals at Skyvern",
+  """Hi Suchintan,
+
+Skyvern keeps coming up for me: Open Source AI Agent to automate browser workflows via an API. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=45627374")
+
+e("CT-0486","Talc","Talc team","email","max@talc.ai",
+  "Mnemostack code retrieval at Talc",
+  """Hi Talc team,
+
+The problem Talc is taking on is this: Event extraction for Medical Researchers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=39058684")
+
+e("CT-0487","Tamarind Bio","Sherry Liu","email","sherry@tamarind.bio",
+  "Meter LLM gateway at Tamarind Bio",
+  """Hi Sherry,
+
+I have been looking at Tamarind Bio: AI Inference Platform for Drug Discovery. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://news.ycombinator.com/item?id=46484696")
+
+e("CT-0488","Trellis AI","Mac Klinkachorn","email","mac@runtrellis.com",
+  "ScrollEat and RecallRush at Trellis AI",
+  """Hi Mac,
+
+Your team at Trellis AI is working on this: Accelerate Medication Access with AI. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://news.ycombinator.com/item?id=41237546")
+
+e("CT-0489","Trieve","Nick Khami","email","nick.k@trieve.ai",
+  "Mnemostack code retrieval at Trieve",
+  """Hi Nick,
+
+Trieve keeps coming up for me: All-in-one API for search, RAG, & recommendations. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=41437342")
+
+e("CT-0490","Ubicloud","Ubicloud team","email","info@ubicloud.com",
+  "ScrollEat and RecallRush at Ubicloud",
+  """Hi Ubicloud team,
+
+The problem Ubicloud is taking on is this: Open source alternative to AWS. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://www.ubicloud.com/contact-us")
+
+e("CT-0493","Vitalize","Sanketh Andhavarapu","email","sanketh@vitalizecare.co",
+  "ScrollEat and RecallRush at Vitalize",
+  """Hi Sanketh,
+
+Vitalize keeps coming up for me: Transforming how health systems optimize labor. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=42018087")
+
+e("CT-0494","Vocode","Vocode team","email","hiring@vocode.dev",
+  "ScrollEat and RecallRush at Vocode",
+  """Hi Vocode team,
+
+The problem Vocode is taking on is this: Open source Voice AI. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=39219436")
+
+e("CT-0495","Webhound","Webhound team","email","team@webhound.ai",
+  "Mnemostack code retrieval at Webhound",
+  """Hi Webhound team,
+
+I have been looking at Webhound: Long-horizon research agents. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://news.ycombinator.com/item?id=45384436")
+
+e("CT-0496","withHuman","withHuman team","email","hello@withhuman.ai",
+  "GroundWorks agent evals at withHuman",
+  """Hi withHuman team,
+
+Your team at withHuman is working on this: The Approval Layer for AI Agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://withhuman.ai/")
+
+e("CT-0497","Yarn","Jasper Story","email","jasper@yarn.so",
+  "GroundWorks agent evals at Yarn",
+  """Hi Jasper,
+
+Yarn keeps coming up for me: Yarn is the video product for agentic GTM teams. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=39220809")
+
+e("CT-0498","Zelos Cloud","Zelos Cloud team","email","info@zeloscloud.io",
+  "Meter LLM gateway at Zelos Cloud",
+  """Hi Zelos Cloud team,
+
+The problem Zelos Cloud is taking on is this: The Data Platform for Mission‑Critical Systems. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://zeloscloud.io/")
+
+e("CT-0499","Zuni","George Seabridge","email","george@zuni.app",
+  "GroundWorks agent evals at Zuni",
+  """Hi George,
+
+I have been looking at Zuni: AI agents for high-value professional work. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://zuni.app/")
+
+
+# Batch 9: founder emails from site/HN harvest (2026-12-06). needs_review.
+e("CT-0500","10x Dental","Aman Garg","email","aman@10xdental.com",
+  "Alpha Engine at 10x Dental",
+  """Hi Aman,
+
+I have been looking at 10x Dental: AI Sales Teams for Dental Practices. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://10xdental.com/contact")
+
+e("CT-0501","83 Sciences","Ian Naccarella","email","ian@83sciences.ai",
+  "Meter LLM gateway at 83 Sciences",
+  """Hi Ian,
+
+Your team at 83 Sciences is working on this: AI-native materials discovery powered by unpublished experimental data. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://83sciences.ai")
+
+e("CT-0502","A1Base","Pennie Huang","email","pennie@a1base.com",
+  "ScrollEat and RecallRush at A1Base",
+  """Hi Pennie,
+
+A1Base keeps coming up for me: The social network layer for AI apps. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://a1base.com/about")
+
+e("CT-0503","Acyclic Labs","Ram Vinjamuri","email","ram@acyclic.dev",
+  "GroundWorks agent evals at Acyclic Labs",
+  """Hi Ram,
+
+The problem Acyclic Labs is taking on is this: Benchmarks, RL envs and infra for scaling agent swarms. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://acyclic.dev/about")
+
+e("CT-0504","Agentcard","Karen Serfaty","email","karen@agentcard.com",
+  "GroundWorks agent evals at Agentcard",
+  """Hi Karen,
+
+I have been looking at Agentcard: let agents buy anything online. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://agentcard.com/about")
+
+e("CT-0505","Ageospatial","Maaz Sheikh","email","maaz.sheikh@ageospatial.com",
+  "Meter LLM gateway at Ageospatial",
+  """Hi Maaz,
+
+Your team at Ageospatial is working on this: Physical intelligence for properties, land and infrastructure. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://ageospatial.com/about")
+
+e("CT-0506","Anto Biosciences","Arvid E. Gollwitzer","email","arvid@anto.bio",
+  "Meter LLM gateway at Anto Biosciences",
+  """Hi Arvid,
+
+Anto Biosciences keeps coming up for me: A Foundation Model for Microbial Communities. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://anto.bio")
+
+e("CT-0507","AnyAlpha","Jerry Miao","email","jerry@anyalpha.ai",
+  "GroundWorks agent evals at AnyAlpha",
+  """Hi Jerry,
+
+The problem AnyAlpha is taking on is this: The agentic trading platform. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://anyalpha.ai")
+
+e("CT-0508","Arctic Health","Sam Slezek","email","sam@arctic.health",
+  "ScrollEat and RecallRush at Arctic Health",
+  """Hi Sam,
+
+I have been looking at Arctic Health: AI-native credentialing and contracting for healthcare. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://arctic.health")
+
+e("CT-0509","Artil","Alex Tkachenko","email","alex@artil.ai",
+  "GroundWorks agent evals at Artil",
+  """Hi Alex,
+
+Your team at Artil is working on this: Let your agents message teammates and other agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://artil.ai")
+
+e("CT-0510","Ashr","Rohan Kulkarni","email","rohan@ashr.io",
+  "GroundWorks agent evals at Ashr",
+  """Hi Rohan,
+
+Ashr keeps coming up for me: Ashr is the Coding Agent for Machine Learning. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://ashr.io")
+
+e("CT-0511","Aside","Jun Kim","email","jun@aside.com",
+  "ScrollEat and RecallRush at Aside",
+  """Hi Jun,
+
+The problem Aside is taking on is this: The browser built to do real work for you. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://aside.com")
+
+e("CT-0512","awen","Thibault Henriet","email","thibault@awen.ai",
+  "ScrollEat and RecallRush at awen",
+  """Hi Thibault,
+
+I have been looking at awen: awen translates intent into exceptional visuals through conversation. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://awen.ai")
+
+e("CT-0513","Bezel","Kashyap Achar","email","kashyap@trybezel.com",
+  "Meter LLM gateway at Bezel",
+  """Hi Kashyap,
+
+Your team at Bezel is working on this: Digital AI humans that model clothes for e-commerce brands. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://trybezel.com")
+
+e("CT-0514","careCycle","Evan Roubekas","email","evan@carecycle.ai",
+  "ScrollEat and RecallRush at careCycle",
+  """Hi Evan,
+
+careCycle keeps coming up for me: Voice AI teams for medicare agencies. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://carecycle.ai")
+
+e("CT-0515","ChampionEffect","Emre Simdi","email","emre@championeffect.com",
+  "ScrollEat and RecallRush at ChampionEffect",
+  """Hi Emre,
+
+The problem ChampionEffect is taking on is this: An AI coach for every employee!. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://championeffect.com")
+
+e("CT-0516","Codag","Michael Zhou","email","michael@codag.ai",
+  "GroundWorks agent evals at Codag",
+  """Hi Michael,
+
+I have been looking at Codag: The AI gateway for cheaper, faster, permissioned agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://codag.ai")
+
+e("CT-0517","Comena","Jiehua Wu","email","jiehua.wu@comena.ai",
+  "GroundWorks agent evals at Comena",
+  """Hi Jiehua,
+
+Your team at Comena is working on this: AI agents for distributors and manufacturers to automate order entry. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://comena.ai")
+
+e("CT-0518","Constor","Elio Delacour","email","elio@constor.ai",
+  "ScrollEat and RecallRush at Constor",
+  """Hi Elio,
+
+Constor keeps coming up for me: AI native OS for the construction industry. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://constor.ai/contact")
+
+e("CT-0519","Context.dev","Yahia Bakour","email","yahia@context.dev",
+  "GroundWorks agent evals at Context.dev",
+  """Hi Yahia,
+
+The problem Context.dev is taking on is this: Web data API for agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://context.dev")
+
+e("CT-0520","Control Seat","Jack Grodnick","email","jack@controlseat.com",
+  "ScrollEat and RecallRush at Control Seat",
+  """Hi Jack,
+
+I have been looking at Control Seat: AI that runs factories. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://controlseat.com/about")
+
+e("CT-0521","DAIVIN!","Leo Kankkunen","email","leo.kankkunen@daivin.tech",
+  "ScrollEat and RecallRush at DAIVIN!",
+  """Hi Leo,
+
+Your team at DAIVIN! is working on this: Tankless Dive Gear - Breath Autonomy at Sea, Land & Space. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://daivin.tech")
+
+e("CT-0522","Efficient Computation Inc.","Samrath Chadha","email","samrath@ecomp.so",
+  "ScrollEat and RecallRush at Efficient Computation Inc.",
+  """Hi Samrath,
+
+Efficient Computation Inc. keeps coming up for me: building principled reinforcement learning environments. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://ecomp.so")
+
+e("CT-0523","Elip AI","Gaurav Luhariwala","email","gaurav@tryelip.ai",
+  "ScrollEat and RecallRush at Elip AI",
+  """Hi Gaurav,
+
+The problem Elip AI is taking on is this: Good matches have reasons. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://tryelip.ai")
+
+e("CT-0524","Executor","Rhys Sullivan","email","rhys@executor.sh",
+  "Meter LLM gateway at Executor",
+  """Hi Rhys,
+
+I have been looking at Executor: The open source tool gateway. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://executor.sh")
+
+e("CT-0525","Fleety","Ben Zhou","email","ben@usefleety.com",
+  "ScrollEat and RecallRush at Fleety",
+  """Hi Ben,
+
+Your team at Fleety is working on this: Operating system for trades, starting with dispatch. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://usefleety.com")
+
+e("CT-0526","Forge Robotics","Robert Cormican","email","robert@forge-robotics.com",
+  "ScrollEat and RecallRush at Forge Robotics",
+  """Hi Robert,
+
+Forge Robotics keeps coming up for me: A robotics intelligence system for metal fabrication. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://forge-robotics.com")
+
+e("CT-0527","Halmos Labs","Mattias Akke","email","mattias@halmoslabs.com",
+  "Meter LLM gateway at Halmos Labs",
+  """Hi Mattias,
+
+The problem Halmos Labs is taking on is this: One API to any physical experiment. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://halmoslabs.com")
+
+e("CT-0528","Hoplite","Ryan Morrissey","email","ryan@hoplite.sh",
+  "Meter LLM gateway at Hoplite",
+  """Hi Ryan,
+
+I have been looking at Hoplite: Effortlessly deploy cloud software factories. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://hoplite.sh/team")
+
+e("CT-0529","horizontal.","Niklas Marxer","email","niklas@horizontal-tech.com",
+  "GroundWorks agent evals at horizontal.",
+  """Hi Niklas,
+
+Your team at horizontal. is working on this: AI agents that run autonomous factory operations end-to-end. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://horizontal-tech.com")
+
+e("CT-0530","IMPACT Drones","Jasper Lortije","email","jasper@impact-drones.com",
+  "Meter LLM gateway at IMPACT Drones",
+  """Hi Jasper,
+
+IMPACT Drones keeps coming up for me: Air Defense as a Service for Civilian Infrastructure. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://impact-drones.com")
+
+e("CT-0531","InstaAgent","Kyle Wong","email","kyle@instaagent.com",
+  "ScrollEat and RecallRush at InstaAgent",
+  """Hi Kyle,
+
+The problem InstaAgent is taking on is this: Scale marketing campaigns across hundreds of personas. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://instaagent.com")
+
+e("CT-0532","InventoryQuant","Sander Schulhoff","email","sander@inventoryquant.com",
+  "ScrollEat and RecallRush at InventoryQuant",
+  """Hi Sander,
+
+I have been looking at InventoryQuant: We automate the inventory process in insurance. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://inventoryquant.com")
+
+e("CT-0533","Kailash Labs","shubham sharma","email","shubham@kailashlabs.com",
+  "Meter LLM gateway at Kailash Labs",
+  """Hi shubham,
+
+Your team at Kailash Labs is working on this: A factory for small and specialized video reasoning models. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://kailashlabs.com")
+
+e("CT-0534","Keres","Parker Jamieson","email","parker@keresaero.com",
+  "ScrollEat and RecallRush at Keres",
+  """Hi Parker,
+
+Keres keeps coming up for me: Kill the drone, keep the jet. Reusable, unmanned, jet fighters. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://keresaero.com")
+
+e("CT-0535","Lattice Health","Christine Park","email","christine@latticehealthai.com",
+  "GroundWorks agent evals at Lattice Health",
+  """Hi Christine,
+
+The problem Lattice Health is taking on is this: Monitoring and governance for deployed medical imaging AI. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://latticehealthai.com")
+
+e("CT-0536","Laurence","Matthew Chen","email","matthew@laurence.com",
+  "ScrollEat and RecallRush at Laurence",
+  """Hi Matthew,
+
+I have been looking at Laurence: The frontier operating system for marketers. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://laurence.com")
+
+e("CT-0537","Lucent","Alisa Rae","email","alisa@lucenthq.com",
+  "ScrollEat and RecallRush at Lucent",
+  """Hi Alisa,
+
+Your team at Lucent is working on this: Cursor for creators. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://lucenthq.com")
+
+e("CT-0538","LunaBill","Suhail Parry","email","suhail@lunabill.com",
+  "Alpha Engine at LunaBill",
+  """Hi Suhail,
+
+LunaBill keeps coming up for me: AI Voice callers for healthcare billing teams. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://lunabill.com")
+
+e("CT-0539","Mantis","Georgia Witchel","email","georgia@mantisbiotech.com",
+  "ScrollEat and RecallRush at Mantis",
+  """Hi Georgia,
+
+The problem Mantis is taking on is this: Digital Twins of humans. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://mantisbiotech.com")
+
+e("CT-0540","Mireye","Ansh Chokshi","email","ansh@mireye.com",
+  "Mnemostack code retrieval at Mireye",
+  """Hi Ansh,
+
+I have been looking at Mireye: Search Engine for the Physical World. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://mireye.com")
+
+e("CT-0541","Miso Labs","Cassidy Dalva","email","cassidy@misolabs.ai",
+  "Meter LLM gateway at Miso Labs",
+  """Hi Cassidy,
+
+Your team at Miso Labs is working on this: Emotive foundation voice models. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://misolabs.ai")
+
+e("CT-0542","Moonshot","Ojas Kandhare","email","ojas@moonshot.computer",
+  "GroundWorks agent evals at Moonshot",
+  """Hi Ojas,
+
+Moonshot keeps coming up for me: agents for the rest of us. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://moonshot.computer")
+
+e("CT-0543","MSPilot","James Jiang","email","james@mspilot.io",
+  "ScrollEat and RecallRush at MSPilot",
+  """Hi James,
+
+The problem MSPilot is taking on is this: Turn AI adoption into a recurring revenue line. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://mspilot.io/about")
+
+e("CT-0544","Neomatter","Luke Wagner","email","luke.wagner@neomatter.com",
+  "ScrollEat and RecallRush at Neomatter",
+  """Hi Luke,
+
+I have been looking at Neomatter: An AI legal department for every company. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://neomatter.com")
+
+e("CT-0545","Netter","Samuel Ladroue","email","samuel@netter.ai",
+  "Meter LLM gateway at Netter",
+  """Hi Samuel,
+
+Your team at Netter is working on this: AI-powered data platform for business teams. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://netter.ai")
+
+e("CT-0546","Nines","Taerim Eom","email","taerim@ninesrobotics.ai",
+  "Meter LLM gateway at Nines",
+  """Hi Taerim,
+
+Nines keeps coming up for me: Robot pit crew for AI data centers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://ninesrobotics.ai")
+
+e("CT-0547","Oddpool","Avi Arora","email","avi@oddpool.com",
+  "Meter LLM gateway at Oddpool",
+  """Hi Avi,
+
+The problem Oddpool is taking on is this: Institutional infrastructure for prediction markets. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://oddpool.com")
+
+e("CT-0548","Oki","Luofei Chen","email","luofei@okihome.ai",
+  "ScrollEat and RecallRush at Oki",
+  """Hi Luofei,
+
+I have been looking at Oki: The memory computer for your digital life. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://okihome.ai")
+
+e("CT-0549","Omanta","Ranad Humeidi","email","ranad@omanta.com",
+  "Mnemostack code retrieval at Omanta",
+  """Hi Ranad,
+
+Your team at Omanta is working on this: A research lab for one. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://omanta.com")
+
+e("CT-0550","OpenHack","Ananay Arora","email","ananay@openhack.com",
+  "Meter LLM gateway at OpenHack",
+  """Hi Ananay,
+
+OpenHack keeps coming up for me: Always-on AI security engineer. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://openhack.com/contact")
+
+e("CT-0551","Orgo","Spencer Kinney","email","spencer@orgo.ai",
+  "GroundWorks agent evals at Orgo",
+  """Hi Spencer,
+
+The problem Orgo is taking on is this: Computers for Agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://orgo.ai/about")
+
+e("CT-0552","Ovlo","Andrew Malouf","email","andrew@ovlo.ai",
+  "ScrollEat and RecallRush at Ovlo",
+  """Hi Andrew,
+
+I have been looking at Ovlo: Founder led hiring for London startups. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://ovlo.ai")
+
+e("CT-0553","Pacific","Harper Dammann Smith","email","harper@pacificmachines.com",
+  "Meter LLM gateway at Pacific",
+  """Hi Harper,
+
+Your team at Pacific is working on this: Robotic factories to mass produce data centers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://pacificmachines.com")
+
+e("CT-0554","Paratus Health","Pablo Bermudez-Canete","email","pablo@paratushealth.com",
+  "ScrollEat and RecallRush at Paratus Health",
+  """Hi Pablo,
+
+Paratus Health keeps coming up for me: healthcare AI. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://paratushealth.com")
+
+e("CT-0555","Petrichor","Wilhelm Hedenskog","email","wilhelm@petrichorbio.com",
+  "Meter LLM gateway at Petrichor",
+  """Hi Wilhelm,
+
+The problem Petrichor is taking on is this: Data to make models better scientists. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://petrichorbio.com")
+
+e("CT-0556","Physical Turing","Adith Reddi","email","adith@physicalturing.ai",
+  "ScrollEat and RecallRush at Physical Turing",
+  """Hi Adith,
+
+I have been looking at Physical Turing: Next generation robot deployer. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://physicalturing.ai")
+
+e("CT-0557","Reconero","Riwan Azeroual","email","riwan@reconero.com",
+  "ScrollEat and RecallRush at Reconero",
+  """Hi Riwan,
+
+Your team at Reconero is working on this: Reconero helps police officers automate their workflows with AI. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://reconero.com/about")
+
+e("CT-0558","RightNow","Osama Jaber","email","jaber@rightnowai.co",
+  "Meter LLM gateway at RightNow",
+  """Hi Osama,
+
+RightNow keeps coming up for me: Automated GPU kernel tuning and hosting for any AI model. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://rightnowai.co")
+
+e("CT-0559","Rystic","Evan Whitehouse","email","evan@rystic.ai",
+  "Mnemostack code retrieval at Rystic",
+  """Hi Evan,
+
+The problem Rystic is taking on is this: Test agents and code changes in high-fidelity simulated environments. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://rystic.ai/about")
+
+e("CT-0560","Sapien","Saif Elhager","email","saif@asksapien.ai",
+  "ScrollEat and RecallRush at Sapien",
+  """Hi Saif,
+
+I have been looking at Sapien: Synthetic populations for decisions. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://asksapien.ai")
+
+e("CT-0561","Servo7","Pieter Becking","email","pieter@servo7.com",
+  "ScrollEat and RecallRush at Servo7",
+  """Hi Pieter,
+
+Your team at Servo7 is working on this: Container unloading robots for warehouses. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://servo7.com")
+
+e("CT-0562","Sherpa","Ethan Kinnan","email","ethan@withsherpa.ai",
+  "Alpha Engine at Sherpa",
+  """Hi Ethan,
+
+Sherpa keeps coming up for me: Sherpa provides perfectly personalised insurance in one simple account for one payment. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://withsherpa.ai")
+
+e("CT-0563","Shire Intelligence","Alex Tabaku","email","alex@shireintelligence.com",
+  "ScrollEat and RecallRush at Shire Intelligence",
+  """Hi Alex,
+
+The problem Shire Intelligence is taking on is this: We automate everything in restaurants except hospitality. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://shireintelligence.com")
+
+e("CT-0564","Silica","Enrico Milletti","email","enrico@silicamachines.com",
+  "ScrollEat and RecallRush at Silica",
+  """Hi Enrico,
+
+I have been looking at Silica: Actuators for Physical AI. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://silicamachines.com/about")
+
+e("CT-0565","Spectre Intelligence","Michelle Li","email","michelle@spectreintelligence.ai",
+  "ScrollEat and RecallRush at Spectre Intelligence",
+  """Hi Michelle,
+
+Your team at Spectre Intelligence is working on this: We are a multi-strategy trading firm that trains AI traders. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://spectreintelligence.ai")
+
+e("CT-0566","Spott","Manu Vanderveeren","email","manu@spott.io",
+  "Alpha Engine at Spott",
+  """Hi Manu,
+
+Spott keeps coming up for me: AI-native ATS/CRM for recruiting firms. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://spott.io/about")
+
+e("CT-0567","Stilta","Oskar Block","email","oskar@stilta.com",
+  "GroundWorks agent evals at Stilta",
+  """Hi Oskar,
+
+The problem Stilta is taking on is this: Agentic AI for intellectual property. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://stilta.com/contact")
+
+e("CT-0568","The Agentic Data Co.","Matias Voldby Drejer","email","matias@theagenticdatacompany.com",
+  "Meter LLM gateway at The Agentic Data Co.",
+  """Hi Matias,
+
+I have been looking at The Agentic Data Co.: Training data for speech models. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://theagenticdatacompany.com")
+
+e("CT-0569","The Token Company","Otso Veisterä","email","otso@thetokencompany.com",
+  "ScrollEat and RecallRush at The Token Company",
+  """Hi Otso,
+
+Your team at The Token Company is working on this: Continual Learning. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://thetokencompany.com")
+
+e("CT-0570","Theora","Larissa Tyagi","email","larissa@theorahq.com",
+  "GroundWorks agent evals at Theora",
+  """Hi Larissa,
+
+Theora keeps coming up for me: Building medical school for AI Agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://theorahq.com")
+
+e("CT-0571","Tilo","Xaver Emmerling","email","xaver@tilo.so",
+  "GroundWorks agent evals at Tilo",
+  """Hi Xaver,
+
+The problem Tilo is taking on is this: The Microsoft of the AI era: the operating system for AI agents. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://tilo.so/about")
+
+e("CT-0572","Tire Swing","Lucas Irvine","email","lucas@gettireswing.com",
+  "ScrollEat and RecallRush at Tire Swing",
+  """Hi Lucas,
+
+I have been looking at Tire Swing: AI Property Management starting with Affordable Housing. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://gettireswing.com")
+
+e("CT-0573","Trope","Matthew Chow","email","matthew@trope.ai",
+  "GroundWorks agent evals at Trope",
+  """Hi Matthew,
+
+Your team at Trope is working on this: AI FDE that deploys custom AI agents into ERPs. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://trope.ai")
+
+e("CT-0574","TrueMile","Harpreet Dhaliwal","email","harpreet@truemile.ai",
+  "GroundWorks agent evals at TrueMile",
+  """Hi Harpreet,
+
+TrueMile keeps coming up for me: AI agents for small trucking companies and independent truckers. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://truemile.ai")
+
+e("CT-0575","Uncommon Therapeutics","Noah Auerhahn","email","noah@uncommontherapeutics.com",
+  "ScrollEat and RecallRush at Uncommon Therapeutics",
+  """Hi Noah,
+
+The problem Uncommon Therapeutics is taking on is this: A Disease Focused Biotech, Building Multiple Billion Dollar Drugs. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://uncommontherapeutics.com")
+
+e("CT-0576","Userlens","Hai Ta","email","hai@userlens.io",
+  "GroundWorks agent evals at Userlens",
+  """Hi Hai,
+
+I have been looking at Userlens: Let agents talk to your customers. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://userlens.io")
+
+e("CT-0577","Veriad","Rohan Mahendraker","email","rohan@veriad.com",
+  "ScrollEat and RecallRush at Veriad",
+  """Hi Rohan,
+
+Your team at Veriad is working on this: AI operating system for advertising. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://veriad.com")
+
+e("CT-0578","Verno","Oliver Wesche","email","oliver@verno-ai.com",
+  "ScrollEat and RecallRush at Verno",
+  """Hi Oliver,
+
+Verno keeps coming up for me: AI that executes engineering for chip fabs, energy, and power plants. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://verno-ai.com")
+
+e("CT-0579","Vetnio","Arman Karégar","email","arman@vetnio.com",
+  "ScrollEat and RecallRush at Vetnio",
+  """Hi Arman,
+
+The problem Vetnio is taking on is this: AI Copilot that automates admin work for veterinary professionals. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://vetnio.com/blog")
+
+e("CT-0580","Wayco","Iqbol Temirkhojaev","email","iqbol@wayco.ai",
+  "ScrollEat and RecallRush at Wayco",
+  """Hi Iqbol,
+
+I have been looking at Wayco: AI operator for medlegal cases. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://wayco.ai")
+
+e("CT-0581","9 Mothers","Roman Khomenko","email","roman@9mothers.com",
+  "Alpha Engine at 9 Mothers",
+  """Hi Roman,
+
+Your team at 9 Mothers is working on this: Counter Drone Systems. $1.6m sales. We delivered for the DoW. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://news.ycombinator.com/item?id=47607188")
+
+e("CT-0582","Amika","Dylan Mikus","email","dylan@amika.dev",
+  "GroundWorks agent evals at Amika",
+  """Hi Dylan,
+
+Amika keeps coming up for me: Turn any spare computer into agent devboxes or CI runners. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=47774230")
+
+e("CT-0583","Channel3","George Lawrence","email","george@trychannel3.com",
+  "Meter LLM gateway at Channel3",
+  """Hi George,
+
+The problem Channel3 is taking on is this: Database of every product on the internet. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=44966000")
+
+e("CT-0584","Chert","Gary Gao","email","gary@trychert.com",
+  "Meter LLM gateway at Chert",
+  """Hi Gary,
+
+I have been looking at Chert: iMessage infrastructure for business. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://news.ycombinator.com/item?id=50693002")
+
+e("CT-0585","CleverDeck","Justin Cannon","email","justin@cleverdeck.com",
+  "ScrollEat and RecallRush at CleverDeck",
+  """Hi Justin,
+
+Your team at CleverDeck is working on this: Collaborate with an artist to commission original artwork you'll live…. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://news.ycombinator.com/item?id=8332310")
+
+e("CT-0586","EdotEnv","Michael Zhang","email","michael.zhang@edotenv.com",
+  "Alpha Engine at EdotEnv",
+  """Hi Michael,
+
+EdotEnv keeps coming up for me: Building quant finance environments and services. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=49177383")
+
+e("CT-0587","Exec","Justin Kan","email","justin@iamexec.com",
+  "ScrollEat and RecallRush at Exec",
+  """Hi Justin,
+
+The problem Exec is taking on is this: Exec is a house cleaning service that users can book from their…. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=3649767")
+
+e("CT-0588","FamilyLeaf","Wesley Zhao","email","wesley@familyleaf.com",
+  "ScrollEat and RecallRush at FamilyLeaf",
+  """Hi Wesley,
+
+I have been looking at FamilyLeaf: Provider of a social networking web site that allows users to share information with family members. The company enables users to create a private. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://news.ycombinator.com/item?id=3773331")
+
+e("CT-0589","Interfaze","Yoeven D Khemlani","email","yoeven@interfaze.ai",
+  "Meter LLM gateway at Interfaze",
+  """Hi Yoeven,
+
+Your team at Interfaze is working on this: AI model built for high accuracy deterministic tasks. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://news.ycombinator.com/item?id=48102095")
+
+e("CT-0590","Karsa","Shahryar Hasnani","email","shahryar@gokarsa.com",
+  "Alpha Engine at Karsa",
+  """Hi Shahryar,
+
+Karsa keeps coming up for me: Stablecoin neobank for emerging markets. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=42893349")
+
+e("CT-0591","Lotas","Jorge Guerra","email","jorgeguerra@lotas.ai",
+  "ScrollEat and RecallRush at Lotas",
+  """Hi Jorge,
+
+The problem Lotas is taking on is this: AI for quantitative trading. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=44641352")
+
+e("CT-0592","Minefold","Dave Newman","email","dave@minefold.com",
+  "ScrollEat and RecallRush at Minefold",
+  """Hi Dave,
+
+I have been looking at Minefold: Simple multiplayer game servers. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://news.ycombinator.com/item?id=3696650")
+
+e("CT-0593","Miniswap","Zak Singh","email","zak@miniswap.gg",
+  "ScrollEat and RecallRush at Miniswap",
+  """Hi Zak,
+
+Your team at Miniswap is working on this: The Marketplace for Complex Hobbies. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://news.ycombinator.com/item?id=46196475")
+
+e("CT-0594","Notte","Andrea Pinto","email","andrea@notte.cc",
+  "GroundWorks agent evals at Notte",
+  """Hi Andrea,
+
+Notte keeps coming up for me: Browser infra for AI agents: sessions, auth, proxies, payments. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=44829017")
+
+e("CT-0595","Onlook","Daniel Farrell","email","daniel@onlook.com",
+  "ScrollEat and RecallRush at Onlook",
+  """Hi Daniel,
+
+The problem Onlook is taking on is this: The Developer tool for Designers. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=50565327")
+
+e("CT-0596","OpenSpec","Tabish Bidiwale","email","tabish@openspec.dev",
+  "ScrollEat and RecallRush at OpenSpec",
+  """Hi Tabish,
+
+I have been looking at OpenSpec: Plan mode for complex features. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://news.ycombinator.com/item?id=49736908")
+
+e("CT-0597","Outlit","Leo Paz","email","leo@outlit.ai",
+  "ScrollEat and RecallRush at Outlit",
+  """Hi Leo,
+
+Your team at Outlit is working on this: Protect and Grow Long-tail Revenue. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://news.ycombinator.com/item?id=41112013")
+
+e("CT-0598","Pango","Steve Rahimi","email","steve@pango.ai",
+  "GroundWorks agent evals at Pango",
+  """Hi Steve,
+
+Pango keeps coming up for me: Agentic OS for e-commerce operations. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=49711313")
+
+e("CT-0599","Pixelapse","Shravan Reddy","email","shravan@pixelapse.com",
+  "ScrollEat and RecallRush at Pixelapse",
+  """Hi Shravan,
+
+The problem Pixelapse is taking on is this: Github for designers. We automatically keep track of revisions of…. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=3573993")
+
+e("CT-0600","Rise Reforming","Jona van Oord","email","jona@rise-reforming.com",
+  "ScrollEat and RecallRush at Rise Reforming",
+  """Hi Jona,
+
+I have been looking at Rise Reforming: Catalytic process that transforms plastic waste into carbon-negative dimethyl ether (DME), serving as a sustainable alternative fuel. This method. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://news.ycombinator.com/item?id=49078876")
+
+e("CT-0601","Risely AI","Sadia Saifuddin","email","sadia@risely.ai",
+  "GroundWorks agent evals at Risely AI",
+  """Hi Sadia,
+
+Your team at Risely AI is working on this: AI agents that automate administrative work across college campuses. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://news.ycombinator.com/item?id=45119081")
+
+e("CT-0602","Sourcebot","Brendan Kellam","email","brendan@sourcebot.dev",
+  "Mnemostack code retrieval at Sourcebot",
+  """Hi Brendan,
+
+Sourcebot keeps coming up for me: Helping humans and AI agents understand massive codebases. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=41713121")
+
+e("CT-0603","Specific Labs","Janak Sunil","email","janak@withspecific.com",
+  "Meter LLM gateway at Specific Labs",
+  """Hi Janak,
+
+The problem Specific Labs is taking on is this: Real World Environments and Data for AI. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=49680959")
+
+e("CT-0604","superglue","Stefan Faistenauer","email","stefan@superglue.ai",
+  "GroundWorks agent evals at superglue",
+  """Hi Stefan,
+
+I have been looking at superglue: AI agents that run ERP implementations for consultants. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://news.ycombinator.com/item?id=44765861")
+
+e("CT-0605","Tasklet","Andrew Lee","email","andrew@tasklet.ai",
+  "GroundWorks agent evals at Tasklet",
+  """Hi Andrew,
+
+Your team at Tasklet is working on this: Agents that own the work. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://news.ycombinator.com/item?id=49159942")
+
+e("CT-0606","The Subvocal Company","Aarush Yadav","email","aarush@subvocal.company",
+  "ScrollEat and RecallRush at The Subvocal Company",
+  """Hi Aarush,
+
+The Subvocal Company keeps coming up for me: Talk to your computer without making a sound. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=50361712")
+
+e("CT-0607","Unsiloed AI","Adnan Abbas","email","adnan@unsiloed.ai",
+  "GroundWorks agent evals at Unsiloed AI",
+  """Hi Adnan,
+
+The problem Unsiloed AI is taking on is this: AI agents for unstructured financial data. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. Before that I built RecallRush, a Next.js and Supabase study app where I coordinated five student developers.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to pointing me to the right person on the team?""",
+  "https://news.ycombinator.com/item?id=48272643")
+
+e("CT-0608","Voltair","Avi Gotskind","email","avi@voltairlabs.com",
+  "GroundWorks agent evals at Voltair",
+  """Hi Avi,
+
+I have been looking at Voltair: Autonomous Drones for Earth Observation. In GroundWorks at UIUC I ran perturbation-based agent evaluations: 30 operators, 1,040 paired runs across five agents, and about 47% failure on the perturbed versions, usually while the agent still reported success. I built Meter, a FastAPI LLM gateway with reservation and ledger accounting, streaming SSE parsing, a circuit breaker, and per-run cost tracking. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would you be open to a short conversation about where a student engineer could help this summer?""",
+  "https://news.ycombinator.com/item?id=46577870")
+
+e("CT-0609","VOYGR","Yarik Markov","email","yarik@voygr.tech",
+  "ScrollEat and RecallRush at VOYGR",
+  """Hi Yarik,
+
+Your team at VOYGR is working on this: The real-world intelligence and action layer. I built ScrollEat, a React Native and Expo app with a FastAPI and PostgreSQL backend, and RecallRush, a Next.js and Supabase product where I coordinated five student developers. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I also built Alpha Engine, a deterministic research engine with 22 analyzers and 1,009 tests.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Is your team considering Summer 2027 interns?""",
+  "https://news.ycombinator.com/item?id=49925202")
+
+e("CT-0610","ZeroEntropy","Ghita Houir Alami","email","ghita@zeroentropy.dev",
+  "Mnemostack code retrieval at ZeroEntropy",
+  """Hi Ghita,
+
+ZeroEntropy keeps coming up for me: AI retrieval for AI agents and RAG applications. I built Mnemostack, a code-retrieval system that parses a repo with tree-sitter and serves hybrid search through eight MCP tools, with 150+ tests. I built Alpha Engine, a deterministic research engine with 22 analyzers, no-lookahead backtesting, and 1,009 tests. I also spent a semester as a CS 124 course assistant, so explaining tradeoffs clearly is part of how I work.
+
+I'm a CS sophomore at UIUC (May 2028), applying for Summer 2027 engineering internships. Happy to share my resume and GitHub if useful. Would it be worth a short call to see whether there is a fit?""",
+  "https://news.ycombinator.com/item?id=44162256")
 
 FIELDS = ["email_id","contact_id","company_id","company_name","person_name","to_email_or_channel",
           "subject_line","complete_email","personalization_source_url","company_hook",

@@ -1,6 +1,100 @@
 # Summer 2027 Outreach Engine — Research Progress
 
-Last updated: 2026-12-05
+Last updated: 2026-12-06
+
+## Batch 8 (2026-12-06): harvested public emails
+
+Goal was at least 100 usable published addresses. Two resumable harvesters were
+added and run: `harvest_emails.py` (520 company sites, homepage plus contact,
+about, team, careers, jobs, and press pages, including Cloudflare-obfuscated
+addresses) and `harvest_hn.py` (500 Hacker News comment searches for
+company-domain addresses). Raw output is in `email_harvest.csv` (302 rows) and
+`email_harvest_hn.csv` (71 rows); `select_harvest.py` reduces it to one
+reviewable candidate per company in `batch8_selection.csv`.
+
+- 189 harvested addresses became rows. Two belonged to people already in the
+  sheet (Daniel Lenton at Unify, Daksh Gupta at Greptile); those legacy rows
+  were upgraded from LinkedIn-only to email instead of adding duplicates. Nine
+  more were dropped for company-name collisions (below). 178 new rows remain:
+  143 site-published and 35 from Hacker News comments. Net new email routes:
+  180. The sheet now holds 270 unique addresses, well past the 100 target.
+- 37 of the 178 are named founders (`firstname@company` from the site or an HN
+  comment); 141 are shared inboxes (`hello@`, `founders@`, `careers@`,
+  `hiring@`, `team@`, `contact@`, `info@`). Support, sales, security, legal,
+  press, billing, and placeholder addresses were excluded.
+- Nine harvested candidates were dropped for company-name collisions: the
+  address came from a different company that shares the name in `all.csv`
+  (Contour, Elevate, Fuse, Simplex, Carma, Fern, Focal, Vellum, Latent). The
+  eight batch-added company rows for those names were removed too. Alternate
+  domains that were confirmed as the same company were kept (for example
+  `truewind.ai` for trytruewind.com and `numeralhq.com` for numeral.com).
+- 178 drafts (CT-0311 onward, minus the dropped rows) are in
+  `outreach_emails.csv`, 124-157 words, unique bodies, `needs_review` /
+  `not_sent`. They are personalized with the company's own one-line
+  description and a matched project, but share scaffolding; copy-review before
+  sending. Sources are SRC-086 (company sites) and SRC-087 (HN comments).
+- Coverage: 442 of 22,248 unique names in `all.csv` have at least one contact.
+  The 60 legacy contacts without drafts are unchanged. No email has been sent.
+- Not verified: the 35 HN-sourced addresses are public but the comment dates
+  were not rechecked; deliverability was not tested for any address.
+
+## Batch 9 (2026-12-06): founder emails from site/HN harvest
+
+Priority was named founders rather than shared inboxes. A new harvester
+`harvest_founders.py` scanned 1,200 uncontacted YC companies (recent batches
+first) against their own about/team/founders/press pages and Hacker News
+comments, matching local parts against listed founder names. Output:
+`founder_harvest.csv` (126 rows, 111 unique companies); `select_founders.py`
+deduped to one founder per company in `founder_selection.csv`.
+
+- 111 founder addresses integrated as new contacts (CT-0500..CT-0610), all
+  email-channel. 81 read from company sites (verified_public), 30 from HN
+  comments (publicly_listed_unconfirmed). Zero duplicates with existing sheet.
+- Every contact is a named founder (`firstname@company`) with a LinkedIn URL
+  where available. 111 drafts, 123-166 words, unique bodies, `needs_review`.
+- Source rows: SRC-087 (company sites, 81), SRC-088 (HN comments, 30).
+- Coverage: 553 of 22,248 unique names in `all.csv` now have at least one
+  contact. 228 companies have a named founder with email; 380 have any email.
+  The 60 legacy contacts without drafts are unchanged. No email has been sent.
+- Not verified: the 30 HN-sourced addresses are public but comment dates were
+  not rechecked; deliverability was not tested for any address.
+
+## Batch 7 (2026-12-06): recent YC AI/dev-infrastructure companies
+
+Nine companies and sixteen contacts were added from `outreach/all.csv` (YC F25
+through F26 rows, United States, founder data present): Lemma, Promptless,
+Mirrors, Autosana, Hyperspell, traceroot, Dedalus Labs, Ambral, Attune.
+Every company site was read directly on 2026-12-06; the specific facts used in
+drafts are in `company_research.csv` and SRC-077..085.
+
+- Public professional emails (6): `jerry@uselemma.ai` (Lemma site),
+  `prithvi@gopromptless.ai` (founder's Launch HN comment),
+  `founders@autosana.ai` (site), `hello@hyperspell.com` (site),
+  `team@attunehq.com` (site), plus `founders@promptless.ai` on the Promptless
+  jobs page. The last three are shared inboxes, not personal addresses.
+- LinkedIn-only (11): Cole Gawin, Frances Liu, Aryan Singhal, Aditya Gupta,
+  Jason Steinberg, Manu Ebert, Xinwei He, Cathy Di, Windsor Nguyen,
+  Sam Brickman, Jack Stettner. No personal address was found, so none was
+  guessed.
+- 16 individual drafts (CT-0295..CT-0310) live in `outreach_emails.csv` as
+  `needs_review` / `not_sent`. Four use email, twelve use LinkedIn.
+- No 2027 internship posting was found at any of the nine companies. All are
+  speculative outreach and two (Mirrors, Ambral) have no careers page.
+- `Workers IO` was dropped from this batch: the site returns 403, so no product
+  claim could be verified.
+- `merge_research.py` now lets hand-researched `priority_tier` and
+  `overall_score` win over tracker-derived values. This re-ranked 13 earlier
+  researched companies (for example Quadrillion Labs Tier 3 → Tier 1,
+  Roblox Tier 2 → Tier 3) and fixed Dedalus Labs' stale Tier 4 row.
+- Coverage is still small: 9 of 21,858 unique names in `all.csv`. The 60
+  contacts without drafts are legacy rows from before this batch and are
+  unchanged. No email has been sent.
+
+**Next queue (verified candidate list, not yet researched):** Proliferate,
+Floot, Autoresearch Inc., Luminal, Manufact, Nessie, Onlook, Sourcebot,
+screenpipe, AgentMail, Context.dev, Folsom AI, HUD, Salus, Paradev. Selection
+rule: YC 2025-2026, US, hiring=true, AI/devtools tags, founder LinkedIn
+present, not already in `companies.csv`.
 
 ## Batch 6 (2026-12-05): official Summer 2027 postings
 
@@ -64,12 +158,12 @@ restarting. Read this first, then the CSVs.
 | `candidate_profile.md` | — | Verified profile from the Dec 2, 2026 full CV |
 | `project_industry_mapping.md` | — | Project → industry/employer mapping |
 | `outreach_template.md` | — | Voice, structure, and rules for outreach |
-| `companies.csv` | 1,733 | Tracker-derived and researched companies, deduplicated |
-| `contacts.csv` | 294 | Public professional channels and contact research |
+| `companies.csv` | 2,026 | Tracker-derived and researched companies, deduplicated |
+| `contacts.csv` | 599 | Public professional channels and contact research |
 | `opportunities.csv` | 6,203 | Tracker leads plus six newly researched official postings, with three URL overlaps replaced |
-| `outreach_emails.csv` | 234 | Unique-contact drafts; currently all `not_sent` |
-| `outreach_tracker.csv` | 294 | One row per contact, currently all `not_contacted` |
-| `research_sources.csv` | 20 | SRC-001..020 with URLs, dates, quality |
+| `outreach_emails.csv` | 539 | Unique-contact drafts; currently all `not_sent` |
+| `outreach_tracker.csv` | 599 | One row per contact, currently all `not_contacted` |
+| `research_sources.csv` | 89 | SRC-001..089 with URLs, dates, quality |
 | `companies_base.csv`, `company_research.csv`, `contacts_research.csv` | — | Intermediate inputs to `merge_research.py` |
 | `build_seed.py` | — | Regenerates opportunities/companies_base from the two trackers |
 | `gen_company_research.py` | — | Source of truth for hand-researched company rows → `company_research.csv` |

@@ -1,0 +1,303 @@
+company,email,kind,person_guess,source_url,found_via
+Finn,support@getfinn.us,role,,https://getfinn.us/,page
+Infisical,team@infisical.com,role,,https://infisical.com/,cloudflare
+Infisical,sales@infisical.com,role,,https://infisical.com/,cloudflare
+Infisical,security@infisical.com,other,,https://infisical.com/,page
+Rubbrband,contact@rubbrband.com,role,,https://www.rubbrband.com/,cloudflare
+Sameday,sales@gosameday.com,role,,https://sameday.ai/,page
+Sameday,support@gosameday.com,role,,https://sameday.ai/,page
+Unify,hello@unify.ai,role,,https://unify.ai/,page
+MSPilot,support@mspilot.io,role,,https://www.mspilot.io/,cloudflare
+Miracle,info@miracleml.com,role,,https://www.miracleml.com/,page
+Linum,hello@linum.ai,role,,https://www.linum.ai/contact,page
+OneText,hi@onetext.com,role,,https://home.onetext.com,page
+Middleware,hello@middleware.io,role,,https://middleware.io/contact-us/,page
+Middleware,u003ehello@middleware.io,other,,https://middleware.io/contact-us/,page
+Magic Patterns,support@magicpatterns.com,role,,https://www.magicpatterns.com/,page
+Layup,hello@layuplabs.ai,role,,https://layuplabs.ai/,page
+Rollstack,security@rollstack.com,other,,https://www.rollstack.com/,page
+Blyss,founders@blyss.dev,role,,https://blyss.dev/,page
+Blyss,security@blyss.dev,other,,https://blyss.dev/,page
+Backdrop,hello@backdropagent.com,role,,https://www.backdropagent.com/,page
+Trackstar,support@trackstarhq.com,role,,https://trackstarhq.com/,page
+Latent,hiring@latenthealth.com,role,,https://www.latenthealth.com/careers,page
+Ohm,hello@ohm.ai,role,,https://www.ohm.ai/contact,page
+Reflex,contact@reflex.dev,role,,https://reflex.dev/press/,cloudflare
+Versive,support@getversive.com,role,,https://www.getversive.com/,page
+Double – Coding Copilot,help@double.bot,role,,https://docs.double.bot/introduction,page
+Dataglade,press@dataglade.com,role,,https://dataglade.com/,page
+Dataglade,enterprise@dataglade.com,other,,https://dataglade.com/,page
+Dataglade,support@dataglade.com,role,,https://dataglade.com/,page
+Omnistrate,hello@omnistrate.com,role,,https://omnistrate.com/,cloudflare
+LaunchFlow,josh@launchflow.com,other,,https://www.launchflow.com/,page
+Coperniq,support@coperniq.io,role,,https://coperniq.io/,page
+Scanbase,info@scanbase.com,role,,https://www.scanbase.com/contact,page
+Scanbase,careers@scanbase.com,role,,https://www.scanbase.com/contact,page
+Repacket,support@repacket.com,role,,https://www.repacket.com/,page
+Chart,info@trychart.com,role,,https://www.trychart.com/,page
+Gooseworks,help@gooseworks.ai,role,,https://gooseworks.ai/,page
+Gooseworks,goose@gooseworks.ai,other,,https://gooseworks.ai/,page
+Frigade,founders@frigade.com,role,,https://frigade.com/,page
+Bluedot,info@thebluedot.co,role,,https://www.thebluedot.co/,page
+Extend,support@extend.ai,role,,https://www.extend.ai/,page
+Relace,eborgnia@relace.ai,other,,https://relace.ai/,page
+Relace,pzhou@relace.ai,other,,https://relace.ai/,page
+TableFlow,hey@tableflow.com,role,,https://tableflow.com/,page
+TableFlow,support@tableflow.com,role,,https://tableflow.com/,page
+Wild Moose,support@wildmoose.ai,role,,https://www.wildmoose.ai/contact,page
+Teclada,suppport@teclada.com,other,,https://www.teclada.com/,page
+IcePanel,mail@icepanel.io,other,,https://icepanel.io/,page
+Helicone,contact@helicone.ai,role,,https://www.helicone.ai/,page
+1stCollab,hello@1stcollab.com,role,,https://www.1stcollab.com/,page
+Portalform,team@portalform.com,role,,https://portalform.com/,page
+Propexo,press@propexo.com,role,,https://propexo.com/company/press/,cloudflare
+Hadrius,hello@hadrius.com,role,,https://www.hadrius.com/,page
+Variance,press@variance.com,role,,https://www.variance.com/press,page
+Fairway Health,moses@fairwayhealth.co,personal,Moses Im,https://www.fairwayhealth.co/contact-us,page
+Finic,sales@finic.ai,role,,https://finic.ai/,page
+Finic,support@finic.ai,role,,https://finic.ai/,page
+Truewind,hiring@trytruewind.com,role,,https://www.truewind.ai/careers,page
+Hippo Scribe,hello@gethipposcribe.com,role,,https://gethipposcribe.com/,page
+222,contact@222.place,role,,https://careers.222.place/,page
+Shortbread,founders@shortbread.ai,role,,https://shortbread.ai/about,page
+CombineHealth,info@combinehealth.ai,role,,https://www.combinehealth.ai/,page
+Hona,support@hona.com,role,,https://www.hona.com/contact,page
+Koywe,sales@koywe.com,role,,https://www.koywe.com/es/contact,cloudflare
+Koywe,soporte@koywe.com,other,,https://www.koywe.com/es/contact,cloudflare
+Coldreach,shen@coldreach.ai,other,,https://coldreach.ai/,page
+inBuild,support@inbuild.ai,role,,https://www.inbuild.ai/contact/contact-us,page
+inBuild,marketing@inbuild.ai,other,,https://www.inbuild.ai/contact/contact-us,page
+inBuild,sales@inbuild.ai,role,,https://www.inbuild.ai/contact/contact-us,page
+Boundary,vbv@boundaryml.com,other,,https://github.com/BoundaryML/baml/tree/canary/jobs,page
+Common Paper,team@commonpaper.com,role,,https://commonpaper.com/,page
+Hindsight,reports@usehindsight.com,other,,https://www.usehindsight.com/,cloudflare
+Rivet,support@rivet.dev,role,,https://rivet.dev/,page
+Fern,support@buildwithfern.com,role,,https://buildwithfern.com/,page
+Fern,sales@buildwithfern.com,role,,https://buildwithfern.com/,page
+Persist AI,info@persist-ai.com,role,,https://www.persist.ai/,page
+Berry,sales@berryai.com,role,,https://berryai.com/,page
+rex.fit,hello@rex.fit,role,,https://www.rex.fit/,page
+Benchmark,hello@withbenchmark.com,role,,https://www.withbenchmark.com/,page
+Vellum,support@vellum.ai,role,,https://www.vellum.ai/,page
+Vector,support@vector.co,role,,https://www.vector.co/,page
+Metal,sales@metal.ai,role,,https://www.metal.ai/,page
+Metal,support@metal.ai,role,,https://www.metal.ai/,page
+Skyhook,contact@skyhook.io,role,,https://www.skyhook.io/,page
+Persana AI,contact@persana.ai,role,,https://persana.ai/,page
+Type,hello@type.ai,role,,https://type.ai/,page
+Lightski,founders@lightski.com,role,,https://www.lightski.com/,page
+Vendora,contact@vendora.io,role,,https://www.vendora.io/,page
+Adri AI,founders@getadri.ai,role,,https://www.getadri.ai/,page
+SpecCheck,support@speccheckrx.com,role,,https://www.speccheckrx.com/contact,cloudflare
+Warp,careers@joinwarp.com,role,,https://www.warp.co/careers,page
+Pierre,pierre@pierre.co,other,,https://pierre.computer,page
+Artie,hi@artie.com,role,,https://www.artie.com/,page
+HockeyStack,sales@hockeystack.com,role,,https://www.hockeystack.com/,page
+Kino AI,hello@kino.ai,role,,https://kino.ai/,page
+Yuma AI,hello@yuma.ai,role,,https://yuma.ai/contact-us,page
+withHuman,hello@withhuman.ai,role,,https://withhuman.ai/,cloudflare
+Reworkd,srijan@reworkd.ai,other,,https://www.reworkd.ai/,page
+Clearest Health,legal@clearesthealth.com,other,,https://clearesthealth.com/,page
+Magic Loops,humans@magicloops.dev,other,,https://magicloops.dev/,page
+Magic Loops,support@magicloops.dev,role,,https://magicloops.dev/,page
+Zelos Cloud,info@zeloscloud.io,role,,https://zeloscloud.io/,cloudflare
+Readily,press@readily.ai,role,,https://www.readily.ai/,page
+Prosper,info@getprosper.ai,role,,https://www.getprosper.ai/?utm_source=yc&utm_medium=directory&utm_campaign=yc_directory/,cloudflare
+Contour,hello@trycontour.com,role,,https://trycontour.com/,page
+Cedana,contact@cedana.ai,role,,https://cedana.com/,page
+SID,hello@sid.ai,role,,https://www.sid.ai/,page
+SID,support@sid.ai,role,,https://www.sid.ai/,page
+Punchcard,support@punchcard.com,role,,https://www.punchcard.com/,page
+Punchcard,security@punchcard.com,other,,https://www.punchcard.com/,page
+Arcimus,hussein@arcimus.com,other,,https://www.arcimus.com/,page
+Docsum,support@docsum.ai,role,,https://www.docsum.ai/contact,page
+Terminal,sales@withterminal.com,role,,https://www.withterminal.com/contact,page
+Terminal,support@withterminal.com,role,,https://www.withterminal.com/contact,page
+Terminal,partnerships@withterminal.com,other,,https://www.withterminal.com/contact,page
+Terminal,security@withterminal.com,other,,https://www.withterminal.com/contact,page
+Repaint,support@repaint.com,role,,https://repaint.com/,page
+Dialtone,support@usedialtone.com,role,,https://www.usedialtone.com/,cloudflare
+Dialtone,contact@usedialtone.com,role,,https://www.usedialtone.com/,cloudflare
+Cardinal Gray,muhammad@cardinalgray.com,other,,https://www.cardinalgray.com/,page
+Surface Labs,support@withsurface.com,role,,https://www.withsurface.com/,page
+refine,info@refine.dev,role,,https://refine.dev/,page
+Metalware,info@metalware.com,role,,https://www.metalware.com/,page
+AgentCollect,j@agentcollect.com,other,,https://www.agentcollect.com/,page
+Empirical Health,hello@empirical.health,role,,https://www.empirical.health/contact,page
+Apoxy,sales@apoxy.dev,role,,https://apoxy.dev/,page
+sizeless,founders@sizeless.co,role,,https://sizeless.co/,page
+sizeless,info@sizeless.co,role,,https://sizeless.co/,page
+Kobalt Labs,hi@kobaltlabs.com,role,,https://www.kobaltlabs.com/,cloudflare
+Trainy,support@trainy.ai,role,,https://www.trainy.ai,page
+Trainy,sales@trainy.ai,role,,https://www.trainy.ai,page
+Bolto,info@bolto.com,role,,https://www.bolto.com/,page
+Slicker,security@slickerhq.com,other,,https://www.slickerhq.com/,page
+Rankai,support@rankai.ai,role,,https://rankai.ai/,page
+Energent AI,support@energent.ai,role,,https://www.energent.ai/en,page
+Energent AI,admin@energent.ai,role,,https://www.energent.ai/en,page
+Automorphic,founders@automorphic.ai,role,,https://automorphic.ai/,page
+Flint,support@flintk12.com,role,,https://flintk12.com/contact-us,page
+Flint,trevor@flintk12.com,other,,https://flintk12.com/contact-us,page
+Flint,sales@flintk12.com,role,,https://flintk12.com/contact-us,page
+VectorShift,contact@vectorshift.ai,role,,https://www.vectorshift.ai/,page
+Silimate,thomas@silimate.com,other,,https://www.silimate.com/contact,page
+Santé,hello@santehq.com,role,,https://www.santehq.com/,page
+Santé,support@santehq.com,role,,https://www.santehq.com/,page
+Cedalio,info@cedalio.com,role,,https://www.cedalio.com/,page
+Fiber AI,adi@fiber.ai,other,,https://www.fiber.ai/integrations#apis,page
+Strada,info@getstrada.com,role,,https://www.getstrada.com/,page
+ParadeDB,hello@paradedb.com,role,,https://www.paradedb.com/,page
+ParadeDB,support@paradedb.com,role,,https://www.paradedb.com/,page
+ParadeDB,sales@paradedb.com,role,,https://www.paradedb.com/,page
+Trayd,support@buildtrayd.com,role,,https://www.buildtrayd.com/,page
+Roame,support@roame.travel,role,,https://roame.travel/contact,page
+Roame,partnerships@roame.travel,other,,https://roame.travel/contact,page
+Roame,press@roame.travel,role,,https://roame.travel/contact,page
+AiSDR,team@aisdr.com,role,,https://aisdr.com/,cloudflare
+Simbie AI,founders@simbie.ai,role,,https://www.simbie.ai/,page
+Structured Labs,founders@structuredlabs.com,role,,https://structuredlabs.com/,page
+Twine,john@usetwine.com,other,,https://www.usetwine.com/,page
+Morph,info@morphllm.com,role,,https://www.morphllm.com/,page
+Glide,founders@buildwithglide.com,role,,https://buildwithglide.com/,page
+Cognitio Labs,hello@cognitioiq.com,role,,https://www.cognitioiq.com/,page
+Constructable,support@constructable.ai,role,,https://constructable.ai/contact,page
+Constructable,press@constructable.ai,role,,https://constructable.ai/contact,page
+Constructable,info@constructable.ai,role,,https://constructable.ai/contact,page
+Nowadays,events@nowadays.ai,other,,https://www.nowadays.ai/,page
+Autotab,record@autotab.com,other,,https://www.autotab.com/,page
+Autotab,enterprise@autotab.com,other,,https://www.autotab.com/,page
+Autotab,contact@autotab.com,role,,https://www.autotab.com/,page
+Cembla,contact@cembla.com,role,,https://www.cembla.com/,page
+Letterbook,hello@letterbook.ai,role,,https://www.letterbook.ai/contact,page
+Gumloop,support@gumloop.com,role,,https://www.gumloop.com/,page
+Gumloop,agent@gumloop.com,other,,https://www.gumloop.com/,page
+Navier AI,careers@navier.ai,role,,https://navier.ai:443/,page
+Lantern,support@lantern.dev,role,,https://lantern.dev/,cloudflare
+Scritch,team@scritchai.com,role,,https://www.scritchai.com/,page
+Onyx,hello@onyx.app,role,,https://onyx.app/contact,page
+DryMerge,support@drymerge.com,role,,https://drymerge.com/contact,page
+DryMerge,founders@drymerge.com,role,,https://drymerge.com/contact,page
+Duckie,hello@duckie.ai,role,,https://duckie.ai/,page
+Ubicloud,info@ubicloud.com,role,,https://www.ubicloud.com/contact-us,cloudflare
+Tekton Dynamics,careers@tekton-dynamics.com,role,,https://tekton-dynamics.com/,page
+Sonia,info@soniahealth.com,role,,https://soniahealth.com/,page
+Sonia,jobs@soniahealth.com,role,,https://soniahealth.com/,page
+Aren,support@aren.com,role,,https://www.aren.com/,page
+Happenstance,security@happenstance.ai,other,,https://happenstance.ai/contact,page
+Nuanced,ayman@nuanced.dev,other,,https://www.nuanced.dev/,page
+Poka Labs,sales@pokalabs.com,role,,https://www.pokalabs.com/,page
+Momentic,support@momentic.ai,role,,https://momentic.ai/,page
+Tuesday Labs,orders@tuesdaylabs.com,other,,https://tuesdaylabs.com/,page
+Saga AI,support@usesaga.ai,role,,https://www.usesaga.ai/,page
+Reducto,support@reducto.ai,role,,https://reducto.ai/,page
+Garage,support@shopgarage.com,role,,https://www.shopgarage.com/,page
+Pivot Robotics,sales@pivotrobotics.com,role,,https://www.pivotrobotics.com/,page
+Breez Labs,founders@breezlabs.com,role,,https://www.breezlabs.com/,page
+AveryIQ,support@averyiq.com,role,,https://averyiq.com/,cloudflare
+PointOne,team@pointone.com,role,,https://pointone.com/,page
+Arini,sales@arini.ai,role,,https://www.arini.ai/,cloudflare
+SuretyNow,bonds@withsuretynow.com,other,,https://suretynow.com/,page
+Artisan,hello@artisan.co,role,,https://www.artisan.co/contact-us,page
+Trellis AI,support@runtrellis.com,role,,https://runtrellis.com/,page
+Trellis AI,founders@runtrellis.com,role,,https://runtrellis.com/,page
+Panelytic,founders@panelytic.com,role,,https://panelytic.com/,page
+Simplex,founders@simplex.sh,role,,https://www.simplex.sh/,page
+Copper Health,hello@copperhealth.co,role,,https://copperhealth.co/,page
+Attunement,partners@attunement.ai,other,,https://attunementclinical.com,page
+Zaymo,sales@zaymo.com,role,,https://www.zaymo.com/,page
+Monumint,support@monumint.com,role,,https://monumint.com/,page
+Guide Labs,info@guidelabs.ai,role,,https://www.guidelabs.ai/,page
+Speck,support@speck.sh,role,,https://speck.sh/contact,page
+Speck,sales@speck.sh,role,,https://speck.sh/contact,page
+Speck,enterprise@speck.sh,other,,https://speck.sh/contact,page
+Speck,legal@speck.sh,other,,https://speck.sh/contact,page
+Consul,hello@onconsul.com,role,,https://onconsul.com/,page
+Respan,support@respan.ai,role,,https://www.respan.ai/contact,page
+Respan,team@respan.ai,role,,https://www.respan.ai/contact,page
+LemonSlice,support@lemonslice.com,role,,https://lemonslice.com/,page
+GloGlo,press@gloglo.com,role,,https://gloglo.com/,page
+GloGlo,partnerships@gloglo.com,other,,https://gloglo.com/,page
+GloGlo,contact@gloglo.com,role,,https://gloglo.com/,page
+Fuse,founders@fuseinsight.com,role,,https://www.fuseinsight.com/,page
+Tamarind Bio,info@tamarind.bio,role,,https://www.tamarind.bio/contact,page
+Firebender,help@firebender.com,role,,https://firebender.com/,cloudflare
+Centralize,founders@usecentralize.com,role,,https://www.usecentralize.com/,cloudflare
+Feldy,zayne@feldy.ai,other,,https://feldy.ai/about,page
+Draftaid,contactus@draftaid.io,role,,https://draftaid.io/,page
+NanoCorp,contact@nanocorp.so,role,,https://www.nanocorp.so/,page
+Ellipsis,team@ellipsis.dev,role,,https://www.ellipsis.dev/support,page
+Metofico,info@metofico.com,role,,https://www.metofico.com/,page
+Carma,support@joincarma.com,role,,https://www.joincarma.com/,page
+Bilanc,hello@bilanc.co,role,,https://bilanc.co/,page
+Soundry AI,founders@soundry.ai,role,,https://soundry.ai/,page
+Aftercare,support@getaftercare.com,role,,https://www.getaftercare.com/,page
+Andy AI,hello@with-andy.com,role,,https://with-andy.com/,page
+Hazel,press@hazelai.com,role,,https://www.hazelai.com/,page
+OffDeal,info@offdeal.io,role,,https://offdeal.io/,page
+Centauri AI,contact@centauri-ai.tech,role,,https://centauri-ai.tech/,page
+Clarum,anton@clarum.ai,other,,https://clarum.ai/,page
+Raindrop,sales@raindrop.ai,role,,https://www.raindrop.ai/,page
+Diana,support@getdiana.com,role,,https://www.getdiana.com/,page
+Diana,sales@getdiana.com,role,,https://www.getdiana.com/,page
+Risotto,support@tryrisotto.com,role,,https://www.tryrisotto.com/,page
+Circleback,startups@circleback.ai,other,,https://circleback.ai/,page
+Givefront,support@givefront.com,role,,https://givefront.com/contact,page
+Focal,founders@focalml.com,role,,https://focalml.com/,cloudflare
+Lumetric,founders@lumetric.ai,role,,https://www.lumetric.ai/,page
+Alai,founders@getalai.com,role,,https://getalai.com/,page
+Openmart,sales@openmart.com,role,,https://www.openmart.com/,page
+Hatchet,contact@hatchet.run,role,,https://hatchet.run/,page
+Stacksync,security@stacksync.com,other,,https://www.stacksync.com/,page
+Downlink,hello@downlink.dev,role,,https://downlink.dev/,page
+Retell AI,support@retellai.com,role,,https://www.retellai.com/,page
+Rove,support@rove.com,role,,https://www.rove.com/,cloudflare
+Adapted,hello@adapted.app,role,,https://adapted.app/,page
+Ocular AI,sales@useocular.com,role,,https://www.useocular.com/,page
+Ocular AI,research@useocular.com,other,,https://www.useocular.com/,page
+Miden,info@miden.co,role,,https://www.miden.co/,page
+Veles,simon@getveles.com,other,,http://www.getveles.com/,page
+Fluently,support@getfluently.app,role,,https://getfluently.app/,cloudflare
+Fluently,team@getfluently.app,role,,https://getfluently.app/,cloudflare
+Ryse,contact@rysemarket.com,role,,https://www.rysemarket.com/,page
+Overheard,hello@withoverheard.com,role,,https://withoverheard.com/,page
+Reform,team@reformhq.com,role,,https://www.reformhq.com/,page
+Piramidal,info@piramidal.ai,role,,https://piramidal.ai/contact-us/,page
+Healia,info@healiahealth.com,role,,https://healiahealth.com/,page
+Forge,hello@forgehq.com,role,,https://www.forgehq.com/,page
+kater.ai,support@kater.ai,role,,https://www.kater.ai/,page
+InspectMind AI,support@inspectmind.ai,role,,https://www.inspectmind.ai/,page
+Million,founders@million.dev,role,,https://million.dev/,cloudflare
+Ångström AI,info@angstrom-ai.com,role,,https://angstrom-ai.com/,page
+Coval,brooke@coval.dev,other,,https://www.coval.ai/,page
+Ultra,info@ultra.tech,role,,https://ultra.tech/contact,page
+Undermind,support@undermind.ai,role,,https://www.undermind.ai/,page
+Superunit,hello@superunit.com,role,,https://www.superunit.com/,page
+Understood Care,hello@understoodcare.com,role,,https://understoodcare.com/,page
+Cheers,info@cheers.tech,role,,https://www.cheers.tech/,page
+Mem0,support@mem0.ai,role,,https://mem0.ai/,page
+Synnax,info@synnaxlabs.com,role,,https://www.synnaxlabs.com/,page
+Saphira AI,contact@saphira.ai,role,,https://www.saphira.ai/,page
+Saphira AI,support@saphira.ai,role,,https://www.saphira.ai/,page
+Saphira AI,akshay@saphira.ai,other,,https://www.saphira.ai/,page
+Hamming AI,contact@hamming.ai,role,,https://hamming.ai/,page
+Hamming AI,sales@hamming.ai,role,,https://hamming.ai/,page
+ProhostAI,support@prohost.ai,role,,https://prohost.ai/,page
+Educato,hey@educato.com,role,,https://www.educato.com/lang/en,page
+ClaimSorted,info@claimsorted.com,role,,https://claimsorted.com/,page
+DigitalCarbon,founders@digitalcarbon.ai,role,,https://www.digitalcarbon.ai/,page
+Unsloth AI,support@unsloth.ai,role,,https://unsloth.ai/,page
+Hexclave,team@hexclave.com,role,,https://www.hexclave.com/,page
+Sage Care,team@sagecare.ai,role,,https://www.sagecare.ai/,page
+ideate.xyz,founders@ideate.xyz,role,,https://ideate.xyz/,page
+Sorcerer,team@sorcerer.earth,role,,https://www.sorcerer.earth/,page
+Stardrift,leila@stardrift.ai,other,,https://stardrift.ai/about,page
+Cloudglue,hello@cloudglue.dev,role,,https://cloudglue.dev/,page
+Zuni,george@zuni.app,other,,https://zuni.app/,cloudflare
+Silurian,contact@silurian.ai,role,,https://silurian.ai/contact,page
+Lucible,info@luciblefi.com,role,,https://www.luciblefi.com/,page
+Elevate,hello@useelevate.dev,role,,https://useelevate.dev/contact/,page
+RunLocal AI,founders@runlocal.ai,role,,https://www.runlocal.ai/,page
+Dodo,founders@dodo.ai,role,,https://dodo.ai/contact/,page
+Dodo,privacy@dodo.ai,other,,https://dodo.ai/contact/,page
+camfer,founders@camfer.dev,role,,https://camfer.dev/,page
+Gauge,company@withgauge.com,other,,https://www.withgauge.com/,page

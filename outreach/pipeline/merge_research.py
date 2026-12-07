@@ -75,7 +75,8 @@ def main():
                     "uiuc_connection","uiuc_connection_details","company_stage",
                     "funding_amount","latest_funding_round","latest_funding_year",
                     "investors","accelerator","relevant_project","research_notes",
-                    "recommended_outreach_strategy","careers_page","company_status")):
+                    "recommended_outreach_strategy","careers_page","company_status",
+                    "priority_tier","overall_score")):
                     target[k] = v
             # append research notes
             note = f"[research {TODAY}] {r.get('research_notes','')}"
