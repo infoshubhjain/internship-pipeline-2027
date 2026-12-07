@@ -77,6 +77,12 @@
     "site": "sourcing_event",
     "tenant": "allstate"
   },
+  "ally|wd1|ally": {
+    "company": "Ally",
+    "datacenter": "wd1",
+    "site": "Ally",
+    "tenant": "ally"
+  },
   "altera|wd1|altera": {
     "company": "Altera",
     "datacenter": "wd1",
