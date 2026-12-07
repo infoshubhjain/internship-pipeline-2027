@@ -39,6 +39,7 @@ jobs:
         # Offline and fast. Running them first means a broken parser or
         # classifier cannot commit bad data over a tracker holding real history.
         run: |
+          cd applications/online_apps
           python test_tracker.py
           python test_international.py
 
@@ -46,20 +47,20 @@ jobs:
         # Scrape, merge, discover boards, refresh H-1B if a new year exists,
         # ATS enrich, sync history and urgency. Aborts before the merge if the
         # scrape fails, so a bad upstream day leaves the tracker untouched.
-        run: python update_all.py
+        run: cd applications/online_apps && python update_all.py
 
       - name: Update international tracker
         # Independent of the US pipeline: one failing must not block the other.
         if: always()
-        run: python intl_tracker.py
+        run: cd applications/online_apps && python intl_tracker.py
 
       - name: Check deadlines
         if: always()
-        run: python master_integration.py deadlines
+        run: cd applications/online_apps && python master_integration.py deadlines
 
       - name: Report new priority listings
         if: always()
-        run: python master_integration.py alerts
+        run: cd applications/online_apps && python master_integration.py alerts
         env:
           TRACKER_EMAIL: ${{ secrets.TRACKER_EMAIL }}
           TRACKER_EMAIL_PASSWORD: ${{ secrets.TRACKER_EMAIL_PASSWORD }}
@@ -67,16 +68,16 @@ jobs:
       - name: Score calibration report
         # Prints "not enough data yet" until enough applications have outcomes.
         if: always()
-        run: python calibrate.py
+        run: cd applications/online_apps && python calibrate.py
 
       - name: Commit and push changes
         if: always()
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add -- Summer2027_SWE_Tracker.csv enhanced_scraped_internships.csv \
-                     Summer2027_Intl_Tracker.csv INTERNATIONAL_REPORT.md \
-                     discovered_boards.json workday_tenants.json \
-                     h1b_sponsors.json.gz
+          git add -- applications/online_apps/Summer2027_SWE_Tracker.csv applications/online_apps/enhanced_scraped_internships.csv \
+                     applications/online_apps/Summer2027_Intl_Tracker.csv applications/online_apps/INTERNATIONAL_REPORT.md \
+                     applications/online_apps/discovered_boards.json applications/online_apps/workday_tenants.json \
+                     applications/online_apps/h1b_sponsors.json.gz
           git diff --staged --quiet || git commit -m "Update internship trackers [skip ci]"
           git push

@@ -1,5 +1,13 @@
 # Summer 2027 Internship Tracker
 
+## Repository layout
+
+- [`applications/online_apps/`](applications/online_apps/) — US and international trackers, update scripts, dashboard, and tests.
+- [`applications/planning/`](applications/planning/) and [`applications/guides/`](applications/guides/) — search plans and application guidance.
+- [`outreach/pipeline/`](outreach/pipeline/) — researched companies, contacts, draft emails, and the combined contact sheet.
+- [`outreach/drafts/`](outreach/drafts/), [`outreach/pending/`](outreach/pending/), [`outreach/research/`](outreach/research/), and [`outreach/legacy/`](outreach/legacy/) — message drafts, research, and earlier shortlists.
+- [`profile/context/`](profile/context/), [`profile/source/`](profile/source/), [`profile/tailored_resumes/`](profile/tailored_resumes/), [`profile/resume_archive/`](profile/resume_archive/), and [`profile/cover_letters/`](profile/cover_letters/) — candidate facts and application materials.
+
 Two trackers, one rule: **the tracker is yours, and no automated run overwrites what you put in it.**
 
 **🇺🇸 US tracker** — 851 opportunities from 4 community repos, scored and ranked, with sponsorship backed by real USCIS H-1B filing data.
@@ -13,6 +21,7 @@ cd internship-search
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 
+cd applications/online_apps
 python3 update_all.py        # refresh the US tracker
 python3 intl_tracker.py      # refresh the international tracker + report
 streamlit run dashboard.py   # browse and apply
@@ -21,17 +30,17 @@ python3 urgency.py           # what is running out of time
 python3 calibrate.py         # are the scores actually predicting responses?
 ```
 
-Run everything from the repo root.
+Run tracker commands from `applications/online_apps/`; run `pip install -r requirements.txt` from the repo root.
 
 ### Application assistant (OpenCode)
 
 Run `opencode` from the repo root, connect a provider with `/connect`, select a browser-capable model, and enter `/apply-jobs` (optionally name a company or role). The command loads the repo-local `.opencode/skills/job-application/SKILL.md` workflow. OpenCode discovers the skill automatically from this checkout.
 
-Jobright or another aggregator is used for discovery only; applications are completed on the verified employer careers site or its ATS. The workflow uses `shubhinterncontext.md` and the resume paths listed there, asks about unknown required facts, and reports only submissions confirmed by the employer site. It does not store passwords or edit tracker CSVs directly. CAPTCHA, applicant certifications, and blocked resume uploads are handed back for your action.
+Jobright or another aggregator is used for discovery only; applications are completed on the verified employer careers site or its ATS. The workflow uses `profile/context/shubhinterncontext.md` and the resume paths listed there, asks about unknown required facts, and reports only submissions confirmed by the employer site. It does not store passwords or edit tracker CSVs directly. CAPTCHA, applicant certifications, and blocked resume uploads are handed back for your action.
 
 ## Your data
 
-`Summer2027_SWE_Tracker.csv` and `Summer2027_Intl_Tracker.csv` are the files that matter. Open them in Excel, Sheets, or the dashboard.
+`applications/online_apps/Summer2027_SWE_Tracker.csv` and `applications/online_apps/Summer2027_Intl_Tracker.csv` are the files that matter. Open them in Excel, Sheets, or the dashboard.
 
 These columns are **yours**. Nothing automated writes over them:
 
@@ -95,7 +104,7 @@ Pay that isn't published is scored as *unknown*, not unpaid — most employers s
 
 ### Output
 
-`INTERNATIONAL_REPORT.md` organizes everything into four buckets:
+`applications/online_apps/INTERNATIONAL_REPORT.md` organizes everything into four buckets:
 
 - **🔥 Apply Immediately** — open, category A, scoring 65+
 - **👀 Investigate Further** — strong, but visa eligibility unstated
@@ -205,7 +214,7 @@ A gitignored `.env` works too. Alerts report exactly the listings the last merge
 ## Tests
 
 ```bash
-python3 test_tracker.py        # 53 tests
+python3 test_tracker.py        # 56 tests
 python3 test_international.py  # 31 tests
 ```
 
@@ -216,4 +225,4 @@ Fully offline — no network, so they're a valid CI gate even when a company boa
 - Apply 5–10 per day, weekends included. Work down from the top of the file — it's sorted best-first.
 - For international roles, category B is not a dead end. A short email asking whether they can host an intern on a training/exchange visa resolves it faster than guessing.
 - Check work authorization before investing time; it's the binding constraint.
-- See [`RECOMMENDATIONS.md`](RECOMMENDATIONS.md) for the longer strategy write-up.
+- See [`RECOMMENDATIONS.md`](applications/guides/RECOMMENDATIONS.md) for the longer strategy write-up.

@@ -9,18 +9,19 @@ Two internship trackers sharing one set of machinery:
 - **US tracker** (`Summer2027_SWE_Tracker.csv`) — aggregated from community GitHub repos.
 - **International tracker** (`Summer2027_Intl_Tracker.csv`) — built by querying company job-board APIs directly, filtered to CS internships outside the US, with visa classification and a 0–100 match score.
 
-Flat modules at the repo root, no packages. Scripts use hardcoded relative filenames, so **run everything from the repo root**.
+Flat tracker modules and their CSVs live in `applications/online_apps/`. Scripts use relative filenames, so run tracker commands from that directory. Outreach lives in `outreach/`; context and resumes live in `profile/`.
 
 ## Commands
 
 ```bash
 pip install -r requirements.txt
+cd applications/online_apps
 
 python3 update_all.py          # US pipeline, 6 steps (see below)
 python3 intl_tracker.py        # international agent: boards + Workday -> classify -> score -> report
 streamlit run dashboard.py     # UI for both trackers
 
-python3 test_tracker.py        # 53 tests, offline
+python3 test_tracker.py        # 56 tests, offline
 python3 test_international.py  # 31 tests, offline
 
 python3 enrich.py --limit 200         # ATS enrichment alone
