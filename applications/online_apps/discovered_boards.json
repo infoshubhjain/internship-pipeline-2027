@@ -494,6 +494,11 @@
     "discovered_on": "2026-09-06",
     "jobs_at_discovery": 88
   },
+  "ashby:terranova": {
+    "company": "Terranova",
+    "discovered_on": "2026-12-12",
+    "jobs_at_discovery": 14
+  },
   "ashby:tessera-labs": {
     "company": "Tessera Labs",
     "discovered_on": "2026-10-15",
@@ -738,6 +743,11 @@
     "company": "DV Group",
     "discovered_on": "2026-09-06",
     "jobs_at_discovery": 57
+  },
+  "greenhouse:echodyneinternships": {
+    "company": "Internships at Echodyne",
+    "discovered_on": "2026-12-12",
+    "jobs_at_discovery": 5
   },
   "greenhouse:ecjobb": {
     "company": "CarGurus",
